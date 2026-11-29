@@ -16,3 +16,7 @@
 ## 每日更新格式
 
 GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代码、表格和公开参考来源。Google Drive：PDF 阅读版及十讲合订 PDF。
+
+## 最新讲义
+
+- 2026-11-30 · [第048讲：符号技能契约](lectures/048-symbolic-skill-contracts.md)
