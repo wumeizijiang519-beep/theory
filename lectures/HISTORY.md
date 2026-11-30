@@ -1,0 +1,38 @@
+# 历史讲义逐讲索引
+
+以下 001–030 为既有合订本的逐讲拆分，并非恢复完整原始 Markdown。
+
+- [第001讲｜POMDP 与 Belief State：为什么具身智能需要记忆](001-pomdp-belief-state.md)
+- [第002讲｜SE(3) 李群与李代数：三维刚体动作的统一语言](002-se3-lie-groups.md)
+- [第003讲｜Jacobian 与微分运动学：关节速度如何转为末端运动](003-jacobian.md)
+- [第004讲｜阻抗与导纳控制：接触时如何兼顾精度与柔顺](004-differential-impedance-control.md)
+- [第005讲｜Behavior Cloning、Covariate Shift 与 DAgger](005-behavior-cloning-dagger.md)
+- [第006讲｜Diffusion Policy：条件扩散动作序列生成](006-diffusion-policy.md)
+- [第007讲｜Flow Matching：从噪声到连续机器人动作](007-flow-matching.md)
+- [第008讲｜Advantage Function 与 GAE：为什么 RL 要比较相对好坏](008-advantage-gae.md)
+- [第009讲｜Offline RL：如何利用已有机器人数据改进策略](009-offline-rl.md)
+- [第010讲｜Sim-to-Real 与 Domain Randomization](010-sim-to-real.md)
+- [第011讲｜System Identification：用真机轨迹估计动力学参数](011-system-identification.md)
+- [第012讲｜Latent Dynamics：在潜在空间预测未来](012-latent-dynamics.md)
+- [第013讲｜RSSM：同时维护历史记忆与随机状态](013-rssm.md)
+- [第014讲｜KL Divergence 与 Posterior Collapse](014-kl-posterior-collapse.md)
+- [第015讲｜JEPA 与 VICReg：如何防止不预测像素的表征坍缩](015-jepa-vicreg.md)
+- [第016讲｜MPC 与 CEM：利用世界模型优化动作](016-mpc-cem.md)
+- [第017讲｜MPPI：基于路径积分的采样式控制](017-mppi.md)
+- [第018讲｜风险敏感控制：CVaR 与 Belief-Space MPPI](018-risk-sensitive-control.md)
+- [第019讲｜Dual Control：通过试探主动获得信息](019-dual-control.md)
+- [第020讲｜任务充分记忆：信息瓶颈与长时序 VLA](020-task-sufficient-memory.md)
+- [第021讲｜长时序层级强化学习：Options、SMDP 与过程奖励](021-options-smdp.md)
+- [第022讲｜Q-Guided Flow：价值梯度如何训练动作生成](022-q-guided-flow.md)
+- [第023讲｜频域动作建模：DCT、谱匹配与频率预算](023-frequency-domain-actions.md)
+- [第024讲｜SE(3) 流匹配与跨本体灵巧手操作](024-se3-flow-matching.md)
+- [第025讲｜接触力学与触觉 Sim-to-Real](025-tactile-sim-to-real.md)
+- [第026讲｜冻结 VLA 的残差强化学习与潜空间迁移](026-residual-rl.md)
+- [第027讲｜控制屏障函数与 VLA 全身安全过滤](027-control-barrier-functions.md)
+- [第028讲｜VLA 认知不确定性与主动数据采集](028-epistemic-uncertainty.md)
+- [第029讲｜长时序任务依赖修复与反事实干预价值](029-recovery-planning.md)
+- [第030讲｜世界模型的决策充分性与规划–学习闭环](030-decision-sufficiency.md)
+
+- 031–046：待恢复原文
+- [047（部分原文）](2026-11-29/047-partial.md)
+- [048](048-symbolic-skill-contracts.md)
