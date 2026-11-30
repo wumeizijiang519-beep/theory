@@ -20,3 +20,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 ## 最新讲义
 
 - 2026-11-30 · [第048讲：符号技能契约](lectures/048-symbolic-skill-contracts.md)
+- 2026-12-01 · [第049讲：共形预测与世界模型校准](lectures/049-conformal-world-model-calibration.md)
