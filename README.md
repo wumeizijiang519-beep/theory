@@ -4,6 +4,8 @@
 
 ## 历史讲义
 
+[逐讲索引（001–030）](lectures/HISTORY.md)
+
 | 讲次 | 阅读入口 | 状态 |
 | --- | --- | --- |
 | 001–015 | [Markdown](archive/001-015-pdf-transcription.md) | PDF 可提取文本 |
@@ -21,3 +23,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 
 - 2026-11-30 · [第048讲：符号技能契约](lectures/048-symbolic-skill-contracts.md)
 - 2026-12-01 · [第049讲：共形预测与世界模型校准](lectures/049-conformal-world-model-calibration.md)
+- 2026-12-02 · [第050讲：路径时间参数化 TOPP](lectures/050-time-optimal-path-parameterization.md)
