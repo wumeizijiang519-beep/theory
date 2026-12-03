@@ -4,16 +4,16 @@
 
 ## 历史讲义
 
-[逐讲索引（001–030）](lectures/HISTORY.md)
+[逐讲索引（001–047）](lectures/HISTORY.md)
 
 | 讲次 | 阅读入口 | 状态 |
 | --- | --- | --- |
 | 001–015 | [Markdown](archive/001-015-pdf-transcription.md) | PDF 可提取文本 |
 | 010–020 | [Markdown](archive/010-020-pdf-transcription.md) | PDF 可提取文本 |
 | 021–030 | [Markdown](archive/021-030-pdf-transcription.md) | PDF 可提取文本 |
-| 031–047 | 待恢复 | 尚未取得可完整归档的文件 |
+| 031–047 | [逐讲 Markdown](lectures/HISTORY.md#031047原讲义正文恢复) | 从原始讲义恢复；部分图组与引文未恢复 |
 
-历史 Markdown 是现存合订本的转录，图片式公式和图表可能缺失，不是原聊天逐字记录。历史论文信息未重新核实。
+001–030 来自合订 PDF 转录，部分公式和图表可能缺失。031–047 来自原始讲义正文，保留公式、代码、可恢复插图和公开参考文献，并将交互图转成数据表。历史论文信息未逐条复核。
 
 ## 每日更新格式
 

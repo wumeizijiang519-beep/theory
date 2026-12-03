@@ -1,6 +1,8 @@
 # 历史讲义逐讲索引
 
-以下 001–030 为既有合订本的逐讲拆分，并非恢复完整原始 Markdown。
+## 001–030：合订本转录
+
+以下为既有合订本的逐讲拆分，部分图片式公式和图表可能缺失。
 
 - [第001讲｜POMDP 与 Belief State：为什么具身智能需要记忆](001-pomdp-belief-state.md)
 - [第002讲｜SE(3) 李群与李代数：三维刚体动作的统一语言](002-se3-lie-groups.md)
@@ -33,6 +35,28 @@
 - [第029讲｜长时序任务依赖修复与反事实干预价值](029-recovery-planning.md)
 - [第030讲｜世界模型的决策充分性与规划–学习闭环](030-decision-sufficiency.md)
 
-- 031–046：待恢复原文
-- [047（部分原文）](2026-11-29/047-partial.md)
-- [048](048-symbolic-skill-contracts.md)
+## 031–047：原讲义正文恢复
+
+保留原讲义正文、公式、代码和公开参考文献。交互图改为数据表；未恢复的原对话图组在各讲中标注。
+
+- [第031讲｜主动感知与双重控制](031-active-perception-dual-control.md)
+- [第032讲｜VLA 实时闭环控制](032-vla-real-time-closed-loop-control.md)
+- [第033讲｜世界模型的鲁棒决策](033-robust-world-model-decisions.md)
+- [第034讲｜在线系统辨识](034-online-system-identification.md)
+- [第035讲｜长时序信用分配](035-long-horizon-credit-assignment.md)
+- [第036讲｜可微接触动力学](036-differentiable-contact-dynamics.md)
+- [第037讲｜真机 Offline-to-Online RL](037-offline-to-online-robot-rl.md)
+- [第038讲｜层次强化学习与时间抽象](038-hierarchical-rl-temporal-abstraction.md)
+- [第039讲｜时序逻辑与运行时验证](039-temporal-logic-runtime-verification.md)
+- [第040讲｜SE(3) 等变性与物体中心控制](040-se3-equivariance-object-centric-control.md)
+- [第041讲｜阻抗控制与柔顺 VLA](041-robot-impedance-compliant-vla.md)
+- [第042讲｜抓取稳定性与触觉滑移](042-grasp-stability-tactile-slip.md)
+- [第043讲｜双臂闭链运动学与协同控制](043-bimanual-closed-chain-control.md)
+- [第044讲｜共形预测与机器人风险校准](044-conformal-prediction-risk-calibration.md)
+- [第045讲｜Successor Features 与零样本强化学习](045-successor-features-zero-shot-rl.md)
+- [第046讲｜逆强化学习、最大熵与偏好学习](046-maxent-inverse-rl-preference-learning.md)
+- [第047讲｜混合动力学与 Saltation Matrix](047-hybrid-dynamics-saltation-matrix.md)
+
+第 047 讲的[早期部分转录](2026-11-29/047-partial.md)保留。第 044 讲和[第 049 讲](049-conformal-world-model-calibration.md)共享分割共形校准机制，但论文案例不同。
+
+- [048｜符号技能契约](048-symbolic-skill-contracts.md)
