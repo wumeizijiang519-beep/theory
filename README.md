@@ -26,3 +26,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 - 2026-12-02 · [第050讲：路径时间参数化 TOPP](lectures/050-time-optimal-path-parameterization.md)
 
 - 2026-12-03 · [第051讲：混合力位控制](lectures/051-hybrid-force-position-control.md)
+- 2026-12-04 · [第052讲：高置信策略改进](lectures/052-high-confidence-policy-improvement.md)
