@@ -1,0 +1,309 @@
+# 学术人物与师承关系图谱
+
+以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
+
+**首版核验日期：2026年12月4日。** 已建立 **14份核心人物档案、53条已证实关系、4项待核实记录、9项研究成果索引**。其中6项是历史代表成果，3项是近期预印本；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入14份完整人物档案。
+
+# 最近更新
+
+**2026年12月4日 首版建库**
+
+- 建立机器人学习、视觉与空间智能、国内具身团队三组人物档案，并绘制四张局部关系图。
+- 分清 Levine 的博士导师 Koltun 与博士后指导 Abbeel；记录 Finn 的两位博士导师；记录 Tony Zhao 于2024年退出博士项目。
+- 为最新任职保留事件日期：AMD 对 World Labs 的交割发生于2026年11月13日，任职公告发布于11月16日。[S10](https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs) [S11](https://ir.amd.com/financial-information/sec-filings/content/0001193125-26-462340/d105780d8ka.htm)
+- 从三份当期任务分别接入 MemE-WAM、SageVLA-D0 与 LongContextVLA，并回到原文建立合作及成果记录。
+
+| 输入任务 | 已读取的当期结果 | 入库内容 |
+| --- | --- | --- |
+| 具身智能领域人物工作经历介绍 | 2026-12-04 第55期，可访问部分 | 教育、指导关系、人才经历；本期连接 MemE-WAM 作者 |
+| 具身智能核心实验室每日介绍 | 2026-12-04 第52期，可访问部分 | 实验室与项目负责人；本期连接 SageVLA-D0 |
+| 国内外具身智能行业情报汇总 | 2026-12-04 第58期，可访问部分 | 企业与研究进展；本期连接 LongContextVLA |
+
+**历史覆盖范围：** 三项任务的本次返回均有截断，既往所有期数尚未全量回填。本库从2026年12月4日建立独立去重基线；后续补入旧资料一律标为“历史补录”，不会算成当日新成果。
+
+# 核心人物档案
+
+现职以2026年12月4日所核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+
+## 机器人学习
+
+| 人物 | 教育与师承 | 实验室与研究方向 | 企业与创业关系 | 证据 |
+| --- | --- | --- | --- | --- |
+| Pieter Abbeel | KU Leuven 本硕；Stanford 计算机博士 2008；博士导师 Andrew Ng。 | UC Berkeley 教授；RLL 主任、BAIR 联合主任。深度强化学习、模仿学习与迁移学习。 | Amazon Scholar、FAR 共同负责人；Covariant、Gradescope 为历史创业关系。 | [S01](https://www.amazon.science/author/pieter-abbeel) [S02](https://www2.eecs.berkeley.edu/Faculty/Homepages/a.html) |
+| Sergey Levine | Stanford 本硕 2009、博士 2014；博士导师 Vladlen Koltun；2014–2016 随 Abbeel 做博士后。 | UC Berkeley 副教授；RAIL。面向决策与控制的深度 RL、逆强化学习、视觉运动策略。 | Physical Intelligence 联合创办人；学术与企业身份分别记录。 | [S03](https://people.eecs.berkeley.edu/~svlevine/) [S04](https://people.eecs.berkeley.edu/~svlevine/SergeyLevineCV.pdf) [S40](https://rdi.berkeley.edu/events/agentic-ai-summit-2026) |
+| Chelsea Finn | MIT EECS 本科 2014；Berkeley 博士 2018；Abbeel 与 Levine 共同指导。 | Stanford CS/EE 助理教授；IRIS，关联 SAIL。交互学习、元学习、通用机器人。 | Physical Intelligence 联合创办人，2024起；Google Brain/DeepMind 研究科学家为2018–2024历史任职。 | [S05](https://ai.stanford.edu/~cbfinn/_files/cv.pdf) [S06](https://neuroscience.stanford.edu/sites/default/files/finn_cv.pdf) [S44](https://ai.stanford.edu/~cbfinn/) |
+| Karol Hausman | 华沙理工机电本硕 2012；TUM 机器人硕士 2013，导师 Daniel Cremers；USC 博士 2018，导师 Gaurav Sukhatme。 | USC RESL 为博士训练背景；通用机器人技能与决策基础模型。 | Physical Intelligence 联合创办人；Google DeepMind 与 Stanford Adjunct Professor 在本人主页中列为创业前经历。 | [S07](https://karolhausman.github.io/cv.pdf) [S08](https://karolhausman.github.io/) |
+
+## 视觉与操作
+
+| 人物 | 教育与师承 | 实验室与研究方向 | 企业与创业关系 | 证据 |
+| --- | --- | --- | --- | --- |
+| 李飞飞 Fei-Fei Li | Princeton 物理学士 1999；Caltech EE 硕士 2003、博士 2005；主要导师 Pietro Perona，次要导师 Christof Koch。 | Stanford SVL 页面列 Sequoia Professor；视觉识别、机器人学习与空间智能。 | World Labs 联合创始人及原 CEO；2026-11-16 官方公告加入 AMD，任执行副总裁兼首席科学家。 | [S09](https://cap.stanford.edu/profiles/viewCV?facultyId=15052&name=Fei-Fei+Li) [S10](https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs) [S39](https://svl.stanford.edu/people/) [S45](https://www.amd.com/en/corporate/leadership/fei-fei-li.html) |
+| Silvio Savarese | Naples Federico II 电气工程 Laurea 1998；Caltech 硕士 2001、博士 2005；博士导师 Pietro Perona。 | Stanford SVL 列 Adjunct Professor；历史上为 Stanford 终身副教授。视觉、机器人感知、生成式与智能体 AI。 | Salesforce AI Research 执行副总裁兼首席科学家。 | [S12](https://cvgl.stanford.edu/silvio/) [S13](https://www.salesforce.com/blog/author/silvio-savarese/) [S38](https://thesis.caltech.edu/2002/) [S39](https://svl.stanford.edu/people/) |
+| Shuran Song | HKUST 计算机 BEng 2013；Princeton 计算机博士；Thomas Funkhouser 博士指导。早期指导线索另列待核实。 | Stanford EE 副教授；REAL Lab。机器人感知、交互学习与操作；此前在 Columbia 任教。 | 已证实学生迟宬创业 Sunday；未据此为 Song 添加公司任职。 | [S14](https://shurans.github.io/) [S15](https://students.dartmouth.edu/surfd/events/event?event=50261) [S20](https://www.sunday.ai/company) [S43](https://engineering.stanford.edu/people/shuran-song) |
+| Yuke Zhu | 浙江大学与 Simon Fraser 双学士 2013；Stanford 硕士 2015、博士 2019；Fei-Fei Li 与 Savarese 共同指导。 | UT Austin CS 副教授、RPL 主任。机器人感知与决策、通用自主性。 | NVIDIA Research Director and Distinguished Research Scientist；与 Jim Fan 共同领导 GEAR。 | [S16](https://yukezhu.me/documents/yukez.pdf) [S17](https://yukezhu.me/) [S18](https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/ece-seminar-series/spring-2019-seminars) [S37](https://research.nvidia.com/labs/gear/) |
+| Tony Z. Zhao | Berkeley EECS 本科 2021；本科研究指导 Levine、Dan Klein；Stanford 博士阶段由 Finn 指导，2024 退出项目，非博士毕业。 | ALOHA、ACT、Mobile ALOHA 的历史学术作者；不沿用旧主页的在读标签。 | Sunday 联合创始人兼 CEO；与迟宬共同创业。 | [S19](https://tonyzhaozh.github.io/) [S20](https://www.sunday.ai/company) |
+| 迟宬 Cheng Chi | Michigan 计算机学士；Columbia 计算机博士，导师 Shuran Song；曾为 Stanford SNF。 | Diffusion Policy、UMI；视觉运动策略与机器人数据采集。 | Sunday 联合创始人兼 CTO；与 Tony Zhao 共同创业。 | [S20](https://www.sunday.ai/company) [S21](https://cheng-chi.github.io/) [S32](https://diffusion-policy.cs.columbia.edu/) [S33](https://umi-gripper.github.io/) |
+
+## 国内团队
+
+| 人物 | 教育与师承 | 实验室与研究方向 | 企业与创业关系 | 证据 |
+| --- | --- | --- | --- | --- |
+| 王鹤 He Wang | 清华学士 2014；Stanford 博士 2021；导师 Leonidas J. Guibas。 | 北大 CFCS 助理教授；EPIC Lab 创办人与负责人。三维视觉、可泛化操作与具身模型。 | GALBOT 创始人兼 CTO；北大官网列北大—银河通用联合实验室任职。 | [S22](https://cfcs.pku.edu.cn/english/people/faculty/hewang/index.htm) [S23](https://cs.pku.edu.cn/info/1230/2030.htm) |
+| 赵行 Hang Zhao | 浙江大学学士 2013；MIT 博士 2019；导师 Antonio Torralba。 | 清华交叉信息院助理教授、MARS Lab PI。多模态学习、机器人与自动驾驶。 | Galaxea 星海图联合创始人；Waymo Research Scientist 为2019–2020历史任职。 | [S24](https://hangzhaomit.github.io/) [S25](https://iiis.tsinghua.edu.cn/info/1018/5011.htm) |
+| 朱松纯 Song-Chun Zhu | 中国科大学士 1991；Harvard 硕博，博士1996；导师 David Mumford；Brown 博士后1996–1997。 | BIGAI 创建者及院长；官方履历列北大、清华任职。统计视觉、认知与通用人工智能。 | 2017 创办 DMAI 为历史事实；具体当前经营职务待核实。2020 回国创建 BIGAI。 | [S26](https://www.bigai.ai/song-chun-zhu/) |
+| 黄思远 Siyuan Huang | 清华自动化学士；UCLA 统计学博士2021；导师朱松纯。 | BIGAI Research Scientist、具身 AI 与机器人中心负责人。三维理解、通用机器人、人形与灵巧操作。 | 博士期间曾在 DeepMind、Facebook Reality Lab 实习；以历史实习记录。 | [S26](https://www.bigai.ai/song-chun-zhu/) [S27](https://www.zhusongchun.net/collaborators/) [S28](https://siyuanhuang.com/) |
+
+# 关系图谱
+
+实线表示已证实关系；箭头方向为指导者或任职者指向学生或机构，边上明确写出关系类型。待核实关系留在单独队列。图是关键路径视图，完整关系及时间见下方证据明细。
+
+## 机器人学习与通用策略
+
+```mermaid
+flowchart TD
+  NG["Andrew Ng"] -->|"博士指导"| PA["Pieter Abbeel"]
+  VK["Vladlen Koltun"] -->|"博士指导"| SL["Sergey Levine"]
+  PA -->|"博士后指导 2014至2016"| SL
+  PA -->|"博士共同指导"| CF["Chelsea Finn"]
+  SL -->|"博士共同指导"| CF
+  GS["Gaurav Sukhatme"] -->|"博士指导"| KH["Karol Hausman"]
+  SL -->|"联合创办"| PI["Physical Intelligence"]
+  CF -->|"联合创办"| PI
+  KH -->|"联合创办"| PI
+  PA -->|"共同领导"| FAR["Amazon FAR"]
+```
+
+图中关系证据：[S01](https://www.amazon.science/author/pieter-abbeel) [S04](https://people.eecs.berkeley.edu/~svlevine/SergeyLevineCV.pdf) [S05](https://ai.stanford.edu/~cbfinn/_files/cv.pdf) [S06](https://neuroscience.stanford.edu/sites/default/files/finn_cv.pdf) [S07](https://karolhausman.github.io/cv.pdf) [S08](https://karolhausman.github.io/) [S40](https://rdi.berkeley.edu/events/agentic-ai-summit-2026)。
+
+## 视觉与空间智能
+
+```mermaid
+flowchart TD
+  PP["Pietro Perona"] -->|"博士主要指导"| FL["李飞飞"]
+  CK["Christof Koch"] -->|"博士次要指导"| FL
+  PP -->|"博士指导"| SS["Silvio Savarese"]
+  FL -->|"博士共同指导"| YZ["Yuke Zhu"]
+  SS -->|"博士共同指导"| YZ
+  YZ -->|"共同领导"| GEAR["NVIDIA GEAR"]
+  FL -->|"共同创办"| WL["World Labs"]
+  AMD["AMD"] -->|"2026年11月完成收购"| WL
+  FL -->|"执行副总裁兼首席科学家"| AMD
+```
+
+图中关系证据：[S09](https://cap.stanford.edu/profiles/viewCV?facultyId=15052&name=Fei-Fei+Li) [S10](https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs) [S11](https://ir.amd.com/financial-information/sec-filings/content/0001193125-26-462340/d105780d8ka.htm) [S18](https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/ece-seminar-series/spring-2019-seminars) [S37](https://research.nvidia.com/labs/gear/) [S38](https://thesis.caltech.edu/2002/) [S45](https://www.amd.com/en/corporate/leadership/fei-fei-li.html)。
+
+## 模仿学习与学生创业
+
+```mermaid
+flowchart TD
+  TF["Thomas Funkhouser"] -->|"博士指导"| SH["Shuran Song"]
+  SH -->|"博士指导"| CC["迟宬 Cheng Chi"]
+  CF["Chelsea Finn"] -->|"博士阶段指导"| TZ["Tony Zhao"]
+  CC -->|"共同作者"| DP["Diffusion Policy 与 UMI"]
+  TZ -->|"共同作者"| ACT["ALOHA 与 ACT"]
+  CC -->|"联合创始人兼CTO"| SUN["Sunday"]
+  TZ -->|"联合创始人兼CEO"| SUN
+```
+
+图中关系证据：[S15](https://students.dartmouth.edu/surfd/events/event?event=50261) [S19](https://tonyzhaozh.github.io/) [S20](https://www.sunday.ai/company) [S21](https://cheng-chi.github.io/) [S32](https://diffusion-policy.cs.columbia.edu/) [S33](https://umi-gripper.github.io/)。
+
+## 国内团队与国际师承
+
+```mermaid
+flowchart TD
+  LG["Leonidas Guibas"] -->|"博士指导"| HW["王鹤"]
+  AT["Antonio Torralba"] -->|"博士指导"| HZ["赵行"]
+  DM["David Mumford"] -->|"博士指导"| SZ["朱松纯"]
+  SZ -->|"博士指导"| SYH["黄思远"]
+  HW -->|"创始人兼CTO"| GAL["GALBOT"]
+  HZ -->|"联合创办"| GX["Galaxea 星海图"]
+  SZ -->|"2017年创办"| DMAI["DMAI"]
+  SZ -->|"2020年创建"| BIGAI["BIGAI"]
+  SYH -->|"研究科学家及中心负责人"| BIGAI
+```
+
+图中关系证据：[S22](https://cfcs.pku.edu.cn/english/people/faculty/hewang/index.htm) [S23](https://cs.pku.edu.cn/info/1230/2030.htm) [S24](https://hangzhaomit.github.io/) [S25](https://iiis.tsinghua.edu.cn/info/1018/5011.htm) [S26](https://www.bigai.ai/song-chun-zhu/) [S27](https://www.zhusongchun.net/collaborators/) [S28](https://siyuanhuang.com/)。
+
+# 学术路线与跨团队合作
+
+这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
+
+| 研究路线 | 代表网络 | 可观察的连续性与交叉 |
+| --- | --- | --- |
+| 机器人学习与通用策略 | Abbeel、Levine、Finn、Hausman | 模仿学习和RL → 元学习与泛化 → 通用机器人基础模型。MAML提供具体共著锚点。[S03](https://people.eecs.berkeley.edu/~svlevine/) [S08](https://karolhausman.github.io/) [S31](https://proceedings.mlr.press/v70/finn17a.html) |
+| 视觉与空间表征 | Perona、李飞飞、Savarese、Yuke Zhu | 视觉理解 → 感知与决策 → 具身智能和空间模型；通过GEAR、World Labs等产业节点扩展。[S09](https://cap.stanford.edu/profiles/viewCV?facultyId=15052&name=Fei-Fei+Li) [S13](https://www.salesforce.com/blog/author/silvio-savarese/) [S17](https://yukezhu.me/) [S37](https://research.nvidia.com/labs/gear/) |
+| 示教数据与操作策略 | Finn—Tony Zhao；Song—迟宬 | ACT与DP/UMI是不同论文支线；两位学生通过共同创办Sunday产生新的产业连接。[S19](https://tonyzhaozh.github.io/) [S20](https://www.sunday.ai/company) [S32](https://diffusion-policy.cs.columbia.edu/) [S33](https://umi-gripper.github.io/) |
+| 三维几何与国内机器人操作 | Guibas—王鹤；Torralba—赵行 | NOCS把王鹤连接到Song；Robot Parkour Learning把赵行连接到Finn。[S22](https://cfcs.pku.edu.cn/english/people/faculty/hewang/index.htm) [S24](https://hangzhaomit.github.io/) [S29](https://geometry.stanford.edu/projects/NOCS_CVPR2019/) [S30](https://robot-parkour.github.io/) |
+| 统计视觉与认知具身智能 | Mumford—朱松纯—黄思远 | 统计与结构化视觉 → 三维场景交互 → 通用具身模型；关联BIGAI的人才培养与研究。[S26](https://www.bigai.ai/song-chun-zhu/) [S27](https://www.zhusongchun.net/collaborators/) [S28](https://siyuanhuang.com/) |
+
+# 研究成果索引
+
+## 近期成果与本次新增连接
+
+| 成果与日期 | 人物及机构连接 | 方法增量与实验口径 | 原始来源 |
+| --- | --- | --- | --- |
+| MemE-WAM；2026-12-02；预印本 | Mingxin Wang、Yingdong Hu、Houde Liu。论文署名：Mingxin Wang为Tsinghua和Spirit AI；Yingdong Hu为Spirit AI；Houde Liu为Tsinghua。 | 多尺度历史压缩加训练期潜在转移监督；推理移除辅助分支。 Baseline：LingBot-VA 60.0% → 76.7%，+16.7个百分点。三项真机任务，每项20次，使用相同预设初始位置；Table 3。 | [S34](https://arxiv.org/html/2612.03426v1) |
+| SageVLA-D0；2026-12-01；预印本 | Weinan Zhang、Shiquan Wang、Cewu Lu。上海人工智能实验室 Physical Intelligence Team；论文项目贡献角色，不推定所有作者的劳动关系。 | 10Hz任务规划加40Hz力反馈修正；加入接触感知System 0。 Baseline：System 1 45.71% → 85.71%，+40.00个百分点。六项真机任务、七种设置；增加模块与力反馈，非等传感信息比较；Table 1。 | [S35](https://arxiv.org/html/2612.02556v1) |
+| LongContextVLA；2026-12-02；预印本 | Ji Woong Kim、Ke Wang、Chelsea Finn。Stanford；Kim与Ke Wang共同一作；不推断师承。 | 在Qwen3.5-4B上加入历史事件推理监督、缓存与并行分组解码。 Baseline：SimpleMemVLA 44.4% → 74.4%，+30.0个百分点。三种真机测试条件各30次：五/六次换杯及抽屉归位；不混入仿真或独立延迟测试。 | [S36](https://arxiv.org/html/2612.03534v1) |
+
+**机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
+
+## 历史代表成果
+
+| 成果 | 代表性关系 | 用途 | 来源 |
+| --- | --- | --- | --- |
+| MAML；ICML 2017 | Chelsea Finn、Pieter Abbeel、Sergey Levine | 元学习初始化与少样本适应；连接两位导师与 Finn 的具体合作。 | [S31](https://proceedings.mlr.press/v70/finn17a.html) |
+| NOCS；CVPR 2019 | 王鹤 He Wang、Shuran Song、Leonidas J. Guibas | 类别级三维位姿与尺寸估计，连接几何表征与机器人感知网络。 | [S29](https://geometry.stanford.edu/projects/NOCS_CVPR2019/) |
+| ALOHA / ACT；RSS 2023 | Tony Z. Zhao、Vikash Kumar、Sergey Levine、Chelsea Finn | 低成本双臂操作示教与动作分块策略；作者关系不延伸为 UMI 共著。 | [S19](https://tonyzhaozh.github.io/) |
+| Diffusion Policy；RSS 2023；IJRR 2024扩展 | 迟宬 Cheng Chi、Shuran Song | 条件动作扩散与滚动时域执行；不同版本作者表分别保留。 | [S32](https://diffusion-policy.cs.columbia.edu/) |
+| UMI；RSS 2024 | 迟宬 Cheng Chi、Shuran Song | 手持夹爪示教与可部署策略接口；Tony Zhao 不在该论文作者表。 | [S33](https://umi-gripper.github.io/) |
+| Robot Parkour Learning；CoRL 2023 | 赵行 Hang Zhao、Chelsea Finn | 视觉四足跑酷策略与仿真到真实迁移；建立论文共著连接。 | [S30](https://robot-parkour.github.io/) |
+
+# 关系证据明细
+
+以下53条为首次建库时的已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+
+## 教育与指导
+
+| 起点 | 关系 | 终点 | 发生时间或适用范围 | 证据 |
+| --- | --- | --- | --- | --- |
+| Andrew Ng | 博士指导 | Pieter Abbeel | 2008毕业 | [S01](https://www.amazon.science/author/pieter-abbeel) |
+| Vladlen Koltun | 博士指导 | Sergey Levine | 2009–2014 | [S04](https://people.eecs.berkeley.edu/~svlevine/SergeyLevineCV.pdf) |
+| Pieter Abbeel | 博士后指导 | Sergey Levine | 2014–2016 | [S04](https://people.eecs.berkeley.edu/~svlevine/SergeyLevineCV.pdf) |
+| Pieter Abbeel | 博士共同指导 | Chelsea Finn | 2014–2018 | [S06](https://neuroscience.stanford.edu/sites/default/files/finn_cv.pdf) |
+| Sergey Levine | 博士共同指导 | Chelsea Finn | 2014–2018 | [S06](https://neuroscience.stanford.edu/sites/default/files/finn_cv.pdf) |
+| Daniel Cremers | 硕士指导 | Karol Hausman | TUM；2013毕业 | [S07](https://karolhausman.github.io/cv.pdf) |
+| Gaurav Sukhatme | 博士指导 | Karol Hausman | USC；2018毕业 | [S07](https://karolhausman.github.io/cv.pdf) |
+| Pietro Perona | 博士主要指导 | 李飞飞 Fei-Fei Li | 2001–2005 | [S09](https://cap.stanford.edu/profiles/viewCV?facultyId=15052&name=Fei-Fei+Li) |
+| Christof Koch | 博士次要指导 | 李飞飞 Fei-Fei Li | 2001–2005 | [S09](https://cap.stanford.edu/profiles/viewCV?facultyId=15052&name=Fei-Fei+Li) |
+| Pietro Perona | 博士指导 | Silvio Savarese | 2005毕业 | [S38](https://thesis.caltech.edu/2002/) |
+| 李飞飞 Fei-Fei Li | 博士共同指导 | Yuke Zhu | 2015–2019 | [S09](https://cap.stanford.edu/profiles/viewCV?facultyId=15052&name=Fei-Fei+Li) [S18](https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/ece-seminar-series/spring-2019-seminars) |
+| Silvio Savarese | 博士共同指导 | Yuke Zhu | Stanford博士阶段 | [S18](https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/ece-seminar-series/spring-2019-seminars) |
+| Thomas Funkhouser | 博士指导 | Shuran Song | 2018-03 官方报告简介 | [S15](https://students.dartmouth.edu/surfd/events/event?event=50261) |
+| Shuran Song | 博士指导 | 迟宬 Cheng Chi | 2021起的博士阶段 | [S20](https://www.sunday.ai/company) [S21](https://cheng-chi.github.io/) |
+| Chelsea Finn | 博士阶段指导 | Tony Z. Zhao | 2024退出博士项目之前 | [S19](https://tonyzhaozh.github.io/) [S20](https://www.sunday.ai/company) |
+| Sergey Levine | 本科研究指导 | Tony Z. Zhao | 至2021 | [S19](https://tonyzhaozh.github.io/) |
+| Dan Klein | 本科研究指导 | Tony Z. Zhao | 至2021 | [S19](https://tonyzhaozh.github.io/) |
+| Leonidas J. Guibas | 博士指导 | 王鹤 He Wang | 2021毕业 | [S22](https://cfcs.pku.edu.cn/english/people/faculty/hewang/index.htm) |
+| Antonio Torralba | 博士指导 | 赵行 Hang Zhao | 2019毕业 | [S24](https://hangzhaomit.github.io/) |
+| David Mumford | 博士指导 | 朱松纯 Song-Chun Zhu | 1992–1996 | [S26](https://www.bigai.ai/song-chun-zhu/) |
+| 朱松纯 Song-Chun Zhu | 博士指导 | 黄思远 Siyuan Huang | 2021毕业 | [S27](https://www.zhusongchun.net/collaborators/) |
+
+## 企业任职与创业
+
+| 起点 | 关系 | 终点 | 发生时间或适用范围 | 证据 |
+| --- | --- | --- | --- | --- |
+| Pieter Abbeel | Amazon Scholar及共同领导 | Amazon FAR | 官网现列；核验2026-12-04 | [S01](https://www.amazon.science/author/pieter-abbeel) |
+| Sergey Levine | 联合创办 | Physical Intelligence | 2026-08 官方活动资料 | [S40](https://rdi.berkeley.edu/events/agentic-ai-summit-2026) |
+| Chelsea Finn | 联合创办 | Physical Intelligence | 2024起 | [S05](https://ai.stanford.edu/~cbfinn/_files/cv.pdf) |
+| Karol Hausman | 联合创办 | Physical Intelligence | 本人现行主页 | [S08](https://karolhausman.github.io/) |
+| 李飞飞 Fei-Fei Li | 联合创办及历史CEO | World Labs | 收购前 | [S45](https://www.amd.com/en/corporate/leadership/fei-fei-li.html) |
+| 李飞飞 Fei-Fei Li | 执行副总裁兼首席科学家 | AMD | 2026-11-16公告 | [S10](https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs) |
+| AMD | 完成收购 | World Labs | 2026-11-13交割；11-16公告 | [S10](https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs) [S11](https://ir.amd.com/financial-information/sec-filings/content/0001193125-26-462340/d105780d8ka.htm) |
+| Silvio Savarese | 执行副总裁兼首席科学家 | Salesforce AI Research | 官网现列；核验2026-12-04 | [S13](https://www.salesforce.com/blog/author/silvio-savarese/) |
+| Yuke Zhu | 共同领导 | NVIDIA GEAR | 官网现列；核验2026-12-04 | [S37](https://research.nvidia.com/labs/gear/) |
+| Jim Fan | 共同领导 | NVIDIA GEAR | 官网现列；核验2026-12-04 | [S37](https://research.nvidia.com/labs/gear/) |
+| Tony Z. Zhao | 联合创始人兼CEO | Sunday | 官网现列；核验2026-12-04 | [S20](https://www.sunday.ai/company) |
+| 迟宬 Cheng Chi | 联合创始人兼CTO | Sunday | 官网现列；核验2026-12-04 | [S20](https://www.sunday.ai/company) [S21](https://cheng-chi.github.io/) |
+| 王鹤 He Wang | 创始人兼CTO | GALBOT | 官网现列；核验2026-12-04 | [S23](https://cs.pku.edu.cn/info/1230/2030.htm) |
+| 赵行 Hang Zhao | 联合创办 | Galaxea 星海图 | 2026-09-28官方再确认 | [S24](https://hangzhaomit.github.io/) [S25](https://iiis.tsinghua.edu.cn/info/1018/5011.htm) |
+| 朱松纯 Song-Chun Zhu | 创办 | DMAI 暗物智能 | 2017；历史创业 | [S26](https://www.bigai.ai/song-chun-zhu/) |
+| 朱松纯 Song-Chun Zhu | 创建 | BIGAI | 2020 | [S26](https://www.bigai.ai/song-chun-zhu/) |
+| 黄思远 Siyuan Huang | 研究科学家与中心负责人 | BIGAI | 本人现行主页 | [S28](https://siyuanhuang.com/) |
+
+## 论文合作与项目角色
+
+| 起点 | 关系 | 终点 | 发生时间或适用范围 | 证据 |
+| --- | --- | --- | --- | --- |
+| Chelsea Finn | 共同作者 | Pieter Abbeel | MAML；ICML2017 | [S31](https://proceedings.mlr.press/v70/finn17a.html) |
+| Chelsea Finn | 共同作者 | Sergey Levine | MAML；ICML2017 | [S31](https://proceedings.mlr.press/v70/finn17a.html) |
+| 王鹤 He Wang | 共同作者 | Shuran Song | NOCS；CVPR2019 | [S29](https://geometry.stanford.edu/projects/NOCS_CVPR2019/) |
+| 赵行 Hang Zhao | 共同作者 | Chelsea Finn | Robot Parkour Learning；CoRL2023 | [S30](https://robot-parkour.github.io/) |
+| 迟宬 Cheng Chi | 共同作者 | Shuran Song | Diffusion Policy；RSS2023 | [S32](https://diffusion-policy.cs.columbia.edu/) |
+| 迟宬 Cheng Chi | 共同作者 | Shuran Song | UMI；RSS2024 | [S33](https://umi-gripper.github.io/) |
+| Tony Z. Zhao | 共同作者 | Chelsea Finn | ALOHA/ACT；RSS2023 | [S19](https://tonyzhaozh.github.io/) |
+| Tony Z. Zhao | 共同作者 | Sergey Levine | ALOHA/ACT；RSS2023 | [S19](https://tonyzhaozh.github.io/) |
+| Mingxin Wang | 共同作者 | Yingdong Hu | MemE-WAM；arXiv:2612.03426 | [S34](https://arxiv.org/html/2612.03426v1) |
+| Mingxin Wang | 共同作者 | Houde Liu | MemE-WAM；arXiv:2612.03426 | [S34](https://arxiv.org/html/2612.03426v1) |
+| Ji Woong Kim | 共同第一作者 | Ke Wang | LongContextVLA；arXiv:2612.03534 | [S36](https://arxiv.org/html/2612.03534v1) |
+| Ji Woong Kim | 共同作者 | Chelsea Finn | LongContextVLA；arXiv:2612.03534 | [S36](https://arxiv.org/html/2612.03534v1) |
+| Weinan Zhang | 项目负责人 | SageVLA-D0 | 论文§10；2026-12-01 | [S35](https://arxiv.org/html/2612.02556v1) |
+| Shiquan Wang | 研究方向负责人 | SageVLA-D0 | 论文§10；2026-12-01 | [S35](https://arxiv.org/html/2612.02556v1) |
+| Cewu Lu | 研究方向负责人 | SageVLA-D0 | 论文§10；2026-12-01 | [S35](https://arxiv.org/html/2612.02556v1) |
+
+# 待核实关系与字段
+
+下列条目只作为核查问题，不纳入已证实边和实线图。证据补齐后更新原记录，并记录“状态升级”；不能作为第二条新关系重复计数。
+
+| 待核实对象 | 已有线索 | 补证条件 | 来源 |
+| --- | --- | --- | --- |
+| Jianxiong Xiao—Shuran Song：博士早期指导 | Princeton 2015-04-01 官方新闻检索正文有明确线索，但原页全文复开受限。 | 补到可回读原页、CV或学位材料，确认阶段和起止。 | [S41](https://www.cs.princeton.edu/news/shuran-song-wins-facebook-fellowship) |
+| EPIC 中 CASIA 博士生成员—王鹤：正式或联合导师 | EPIC 名册可证明成员归属；跨机构成员不等于正式博士导师关系。 | 具名学生主页、学位论文或院校导师名单。 | [S42](https://pku-epic.github.io/) |
+| 朱松纯—DMAI：2026当前经营职务 | 官方履历只确认2017创办。 | 企业现行管理层名单或近期正式任命。 | [S26](https://www.bigai.ai/song-chun-zhu/) |
+| 黄思远—TongProgram学生：具名联合博士指导 | 本人主页确认联合指导机制，但未逐一明确所有学生的正式导师。 | 学生本人或院校的具名指导证据。 | [S28](https://siyuanhuang.com/) |
+
+# 每日维护与存档
+
+每天北京时间10:00汇总三项来源任务，并检索相关公开一手材料。日更只报告新增人物、新关系、重要任职变化、新研究成果和已知错误修正；通常保留3–6项关键增量，可靠内容不足时不凑数。
+
+- **就地更新：** 人物主档和关系表只保留一份当前记录，历史任职用时间区间表示；保留用户补充的内容。
+- **跨期去重：** 同人别名归一；同名异人用机构和本人主页区分。关系按人物、类型、对象及时间判断；论文优先使用DOI或不带版本号的arXiv ID。
+- **有变化才重报：** 证据升级、论文实质修订、代码发布、任职生效可以记增量；重复转载、换标题和重复引用不增加条目。
+- **事实与推断：** 研究路线归纳明确标注；导师、雇佣、创办与共同作者须分别有相应证据；预印本不写成已接收。
+- **日志长度：** 页面只保留最近30次简短更新记录，较早日志保留于日期存档；去重台账继续保留全部作品及关系键。
+- **无新增日：** 仅记核查日期及“无可靠新增”，不重复人物简介，也不制造新关系。
+- **双份存档：** GitHub保存累计Markdown、日期增量Markdown和结构化去重台账；Google Drive保存同一份完整正文、当天增量和台账。累计文件原位更新，日期增量一天一份。
+- **同步核验：** 保存后回读核对；失败明确记录在哪一端，后续按原日期补档，不重复创建。
+
+# 来源索引
+
+核验日期统一为2026年12月4日。来源时间是发布或材料版本时间，不等于本次核验日期。旧CV不支持现任判断；S41仅支持待核实线索。
+
+| 编号与原始材料 | 来源时间 | 支持范围 |
+| --- | --- | --- |
+| [S01 Amazon 官方 Abbeel 简介](https://www.amazon.science/author/pieter-abbeel) | 未署更新日 | 教育、Andrew Ng 博士指导、Amazon Scholar 与 FAR |
+| [S02 Berkeley 官方 Abbeel 简介](https://www2.eecs.berkeley.edu/Faculty/Homepages/a.html) | 未署更新日 | 博士年份、RLL/BAIR、历史创业 |
+| [S03 Levine 本人主页](https://people.eecs.berkeley.edu/~svlevine/) | 现行主页 | Berkeley 任职、RAIL、方向 |
+| [S04 Levine 历史 CV](https://people.eecs.berkeley.edu/~svlevine/SergeyLevineCV.pdf) | 历史履历 | Koltun 博士指导、Abbeel 博士后指导；不用于判断现职 |
+| [S05 Finn 本人主页及现行 CV](https://ai.stanford.edu/~cbfinn/_files/cv.pdf) | 含 2026 条目 | 教育、PI 联合创办、Google 任职起止 |
+| [S06 Finn 历史 CV](https://neuroscience.stanford.edu/sites/default/files/finn_cv.pdf) | 2018 时期 | Abbeel 与 Levine 双博士导师 |
+| [S07 Hausman CV](https://karolhausman.github.io/cv.pdf) | 历史履历 | 学位、Cremers 与 Sukhatme 指导；不沿用旧 present |
+| [S08 Hausman 本人主页](https://karolhausman.github.io/) | 现行主页 | PI 联合创办、此前 Google 和 Stanford 经历 |
+| [S09 李飞飞 Stanford CV](https://cap.stanford.edu/profiles/viewCV?facultyId=15052&name=Fei-Fei+Li) | 2020-10 | 教育及 Perona/Koch 指导；只用于历史 |
+| [S10 AMD 完成收购官方公告](https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs) | 2026-11-16 | World Labs、李飞飞加入 AMD 任 EVP/Chief Scientist |
+| [S11 AMD 8-K/A](https://ir.amd.com/financial-information/sec-filings/content/0001193125-26-462340/d105780d8ka.htm) | 2026-11-16 | 实际交割日期为 2026-11-13 |
+| [S12 Savarese 历史学术主页](https://cvgl.stanford.edu/silvio/) | 历史履历 | 教育、历史 Stanford 任职 |
+| [S13 Salesforce 官方 Savarese 简介](https://www.salesforce.com/blog/author/silvio-savarese/) | 含 2026 信息 | EVP/Chief Scientist、研究方向 |
+| [S14 Song 本人主页](https://shurans.github.io/) | 现行主页 | Stanford 副教授、REAL Lab 与研究方向 |
+| [S15 Dartmouth 官方 Song 报告简介](https://students.dartmouth.edu/surfd/events/event?event=50261) | 2018-03-26 | HKUST 本科、Funkhouser 博士指导 |
+| [S16 Yuke Zhu CV](https://yukezhu.me/documents/yukez.pdf) | 含 2026 条目 | 双学士、Stanford 硕博、2025 晋升 |
+| [S17 Yuke Zhu 本人主页](https://yukezhu.me/) | 现行主页 | UT Austin、RPL、NVIDIA 现职 |
+| [S18 NYU 官方 Yuke Zhu 报告简介](https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/ece-seminar-series/spring-2019-seminars) | 2019-03-25 | Fei-Fei Li 与 Savarese 双博士导师 |
+| [S19 Tony Zhao 本人主页](https://tonyzhaozh.github.io/) | 现行页与明确标记的旧学术页 | Sunday CEO、本科及博士阶段指导、ACT 作者 |
+| [S20 Sunday 官方团队](https://www.sunday.ai/company) | 现行公司页 | Tony 与 Cheng 职务、教育；Tony 2024 退博 |
+| [S21 Cheng Chi 本人主页](https://cheng-chi.github.io/) | 含 2025-11 公告 | 迟宬姓名、Song 指导、Sunday CTO |
+| [S22 北大 CFCS 王鹤简介](https://cfcs.pku.edu.cn/english/people/faculty/hewang/index.htm) | 未署更新日 | 清华 2014、Stanford 2021、Guibas 导师、EPIC |
+| [S23 北大计算机学院王鹤简介](https://cs.pku.edu.cn/info/1230/2030.htm) | 未署更新日 | EPIC、GALBOT 创始人兼 CTO |
+| [S24 赵行本人主页](https://hangzhaomit.github.io/) | 现行主页 | 浙大、MIT/Torralba、MARS、Galaxea、Waymo 历史 |
+| [S25 清华官方赵行获奖介绍](https://iiis.tsinghua.edu.cn/info/1018/5011.htm) | 2026-09-28 | 中文名、学术任职、星海图联合创业 |
+| [S26 BIGAI 官方朱松纯履历](https://www.bigai.ai/song-chun-zhu/) | 含 2023 事件 | 教育、Mumford、回国任职、DMAI 与 BIGAI |
+| [S27 朱松纯本人博士学生名单](https://www.zhusongchun.net/collaborators/) | 未署更新日 | 具名博士指导与毕业年份 |
+| [S28 黄思远本人主页](https://siyuanhuang.com/) | 现行主页 | 教育、BIGAI、历史实习、研究方向 |
+| [S29 NOCS 原始项目页](https://geometry.stanford.edu/projects/NOCS_CVPR2019/) | CVPR 2019 | 王鹤、Song、Guibas 共著 |
+| [S30 Robot Parkour Learning 原始项目页](https://robot-parkour.github.io/) | CoRL 2023 | 赵行与 Finn 等共同作者 |
+| [S31 MAML 原始出版页](https://proceedings.mlr.press/v70/finn17a.html) | ICML 2017 | Finn、Abbeel、Levine 共著 |
+| [S32 Diffusion Policy 原始项目页](https://diffusion-policy.cs.columbia.edu/) | RSS 2023 和 IJRR 2024 | Cheng Chi、Song 等作者；版本分别记录 |
+| [S33 UMI 原始项目页](https://umi-gripper.github.io/) | RSS 2024 | Cheng Chi、Song 等作者，Tony 不在作者表 |
+| [S34 MemE-WAM 论文正文](https://arxiv.org/html/2612.03426v1) | 2026-12-02 | 署名机构、方法、Table 3 真机比较 |
+| [S35 SageVLA-D0 论文正文](https://arxiv.org/html/2612.02556v1) | 2026-12-01 | 贡献角色、上海 AI Lab 团队、Table 1 |
+| [S36 LongContextVLA 论文正文](https://arxiv.org/html/2612.03534v1) | 2026-12-02 | 作者与机构、共同一作、真机评测 |
+| [S37 NVIDIA GEAR 官方页](https://research.nvidia.com/labs/gear/) | 现行团队页 | Jim Fan 与 Yuke Zhu 共同领导 |
+| [S38 Caltech 学位论文库](https://thesis.caltech.edu/2002/) | 2005 | Savarese 博士及 Perona 导师 |
+| [S39 Stanford SVL 人员页](https://svl.stanford.edu/people/) | 现行人员页 | 李飞飞与 Savarese 学术归属 |
+| [S40 Berkeley RDI 2026 活动页](https://rdi.berkeley.edu/events/agentic-ai-summit-2026) | 2026-08-01 至 02 | Levine 为 PI 联合创办人 |
+| [S41 Princeton Song 获奖新闻](https://www.cs.princeton.edu/news/shuran-song-wins-facebook-fellowship) | 2015-04-01 | 早期 Xiao 指导线索；原页全文尚待补核 |
+| [S42 EPIC 官方人员页](https://pku-epic.github.io/) | 现行人员页 | CASIA 等跨机构成员，不能直接推出正式导师 |
+| [S43 Stanford Engineering Song 简介](https://engineering.stanford.edu/people/shuran-song) | 现行简介 | HKUST 本科、Princeton 博士；页首现职与旧 Bio 不同步 |
+| [S44 Finn 本人主页](https://ai.stanford.edu/~cbfinn/) | 现行主页 | IRIS、Stanford 职位、研究方向 |
+| [S45 AMD 李飞飞领导页](https://www.amd.com/en/corporate/leadership/fei-fei-li.html) | 现行企业页 | World Labs 联创及前 CEO、AMD 现职 |
