@@ -27,3 +27,5 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 
 - 2026-12-03 · [第051讲：混合力位控制](lectures/051-hybrid-force-position-control.md)
 - 2026-12-04 · [第052讲：高置信策略改进](lectures/052-high-confidence-policy-improvement.md)
+
+- 2026-12-05 · [第053讲：多任务梯度冲突与梯度手术](lectures/053-gradient-conflict-multitask.md)
