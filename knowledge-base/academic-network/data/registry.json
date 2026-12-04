@@ -5,11 +5,11 @@
   "updated_at": "2026-12-04",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 14,
-    "verified_relations": 53,
+    "core_profiles": 17,
+    "verified_relations": 60,
     "pending_items": 4,
     "works": 9,
-    "source_references": 45,
+    "source_references": 48,
     "history_scope": "自2026-12-04建立独立基线；三项任务当前可访问内容已接入，历史未全量回填。"
   },
   "identity_rules": [
@@ -553,10 +553,11 @@
       "aliases": [
         "Mingxin Wang"
       ],
-      "profile_level": "relationship_anchor",
-      "identity_scope": "limited to the cited relationship or paper; verify before merging new records",
+      "profile_level": "core",
+      "identity_scope": "verified by personal homepage",
       "sources": [
-        "S34"
+        "S34",
+        "S46"
       ]
     },
     {
@@ -566,10 +567,11 @@
       "aliases": [
         "Yingdong Hu"
       ],
-      "profile_level": "relationship_anchor",
-      "identity_scope": "limited to the cited relationship or paper; verify before merging new records",
+      "profile_level": "core",
+      "identity_scope": "verified by personal homepage",
       "sources": [
-        "S34"
+        "S34",
+        "S47"
       ]
     },
     {
@@ -674,6 +676,59 @@
       "identity_scope": "limited to the cited relationship or paper; verify before merging new records",
       "sources": [
         "S19"
+      ]
+    },
+    {
+      "id": "person:cem-gokmen",
+      "type": "person",
+      "name": "Cem Gokmen",
+      "aliases": [
+        "Cem Gokmen"
+      ],
+      "profile_level": "core",
+      "identity_scope": "verified by personal homepage",
+      "sources": [
+        "S48"
+      ]
+    },
+    {
+      "id": "person:yang-gao",
+      "type": "person",
+      "name": "高阳 Yang Gao",
+      "aliases": [
+        "高阳 Yang Gao"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "limited to cited evidence",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "org:spirit-ai",
+      "type": "organization",
+      "name": "千寻智能 Spirit AI",
+      "aliases": [
+        "千寻智能 Spirit AI"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "limited to cited evidence",
+      "sources": [
+        "S46",
+        "S47"
+      ]
+    },
+    {
+      "id": "org:google-deepmind",
+      "type": "organization",
+      "name": "Google DeepMind",
+      "aliases": [
+        "Google DeepMind"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "limited to cited evidence",
+      "sources": [
+        "S48"
       ]
     }
   ],
@@ -964,6 +1019,62 @@
       "aliases": [
         "Siyuan Huang",
         "黄思远"
+      ]
+    },
+    {
+      "id": "mingxin-wang",
+      "name": "Mingxin Wang",
+      "group": "国内团队",
+      "home": "https://thu-wangmx.github.io/",
+      "education": "南京航空航天大学机器人工程本科2025；2025-09起清华人工智能硕士，导师 Houde Liu。",
+      "academic": "清华 AI & Robot Lab；WAM、长时序记忆与机器人操作。",
+      "industry": "2026-09起千寻智能研究实习，Yingdong Hu 指导。",
+      "sources": [
+        "S46",
+        "S34"
+      ],
+      "checked_at": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "profile_status": "core",
+      "aliases": [
+        "Mingxin Wang"
+      ]
+    },
+    {
+      "id": "yingdong-hu",
+      "name": "Yingdong Hu",
+      "group": "国内团队",
+      "home": "https://yingdong-hu.github.io/",
+      "education": "北京邮电大学本科；清华交叉信息研究院博士，导师高阳 Yang Gao；毕业年份未核实。",
+      "academic": "具身智能、机器人基础模型、数据 Scaling Law 与全身操作。",
+      "industry": "千寻智能前沿技术探索负责人；具体任职起始时间未核实。",
+      "sources": [
+        "S47",
+        "S34"
+      ],
+      "checked_at": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "profile_status": "core",
+      "aliases": [
+        "Yingdong Hu"
+      ]
+    },
+    {
+      "id": "cem-gokmen",
+      "name": "Cem Gokmen",
+      "group": "视觉与操作",
+      "home": "https://www.cemgokmen.com/",
+      "education": "Georgia Tech 计算机本科；Stanford 计算机博士2026，导师李飞飞。",
+      "academic": "Stanford SVL 为博士训练背景；OmniGibson、BEHAVIOR-1K、长时序家庭任务与 Sim-to-Real。",
+      "industry": "2026年加入 Google DeepMind 任高级研究科学家。",
+      "sources": [
+        "S48"
+      ],
+      "checked_at": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "profile_status": "core",
+      "aliases": [
+        "Cem Gokmen"
       ]
     }
   ],
@@ -1768,6 +1879,111 @@
       "last_verified": "2026-12-04",
       "subject_id": "person:cewu-lu",
       "object_id": "work:sagevla-d0"
+    },
+    {
+      "key": "高阳 Yang Gao|博士指导|Yingdong Hu|清华 IIIS 博士阶段",
+      "subject": "高阳 Yang Gao",
+      "relation": "博士指导",
+      "object": "Yingdong Hu",
+      "period": "清华 IIIS 博士阶段",
+      "status": "verified",
+      "sources": [
+        "S47"
+      ],
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "subject_id": "person:yang-gao",
+      "object_id": "person:yingdong-hu"
+    },
+    {
+      "key": "Houde Liu|硕士指导|Mingxin Wang|2025-09起硕士阶段",
+      "subject": "Houde Liu",
+      "relation": "硕士指导",
+      "object": "Mingxin Wang",
+      "period": "2025-09起硕士阶段",
+      "status": "verified",
+      "sources": [
+        "S46"
+      ],
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "subject_id": "person:houde-liu",
+      "object_id": "person:mingxin-wang"
+    },
+    {
+      "key": "Yingdong Hu|企业实习指导|Mingxin Wang|2026-09起；千寻智能",
+      "subject": "Yingdong Hu",
+      "relation": "企业实习指导",
+      "object": "Mingxin Wang",
+      "period": "2026-09起；千寻智能",
+      "status": "verified",
+      "sources": [
+        "S46"
+      ],
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "subject_id": "person:yingdong-hu",
+      "object_id": "person:mingxin-wang"
+    },
+    {
+      "key": "李飞飞 Fei-Fei Li|博士指导|Cem Gokmen|Stanford；2026毕业",
+      "subject": "李飞飞 Fei-Fei Li",
+      "relation": "博士指导",
+      "object": "Cem Gokmen",
+      "period": "Stanford；2026毕业",
+      "status": "verified",
+      "sources": [
+        "S48"
+      ],
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "subject_id": "person:fei-fei-li",
+      "object_id": "person:cem-gokmen"
+    },
+    {
+      "key": "Mingxin Wang|研究实习|千寻智能 Spirit AI|2026-09起",
+      "subject": "Mingxin Wang",
+      "relation": "研究实习",
+      "object": "千寻智能 Spirit AI",
+      "period": "2026-09起",
+      "status": "verified",
+      "sources": [
+        "S46"
+      ],
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "subject_id": "person:mingxin-wang",
+      "object_id": "org:spirit-ai"
+    },
+    {
+      "key": "Yingdong Hu|前沿技术探索负责人|千寻智能 Spirit AI|现行主页；起始时间未核实",
+      "subject": "Yingdong Hu",
+      "relation": "前沿技术探索负责人",
+      "object": "千寻智能 Spirit AI",
+      "period": "现行主页；起始时间未核实",
+      "status": "verified",
+      "sources": [
+        "S47"
+      ],
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "subject_id": "person:yingdong-hu",
+      "object_id": "org:spirit-ai"
+    },
+    {
+      "key": "Cem Gokmen|高级研究科学家|Google DeepMind|2026年入职",
+      "subject": "Cem Gokmen",
+      "relation": "高级研究科学家",
+      "object": "Google DeepMind",
+      "period": "2026年入职",
+      "status": "verified",
+      "sources": [
+        "S48"
+      ],
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "subject_id": "person:cem-gokmen",
+      "object_id": "org:google-deepmind"
     }
   ],
   "pending": [
@@ -2415,6 +2631,33 @@
       "evidence": "World Labs 联创及前 CEO、AMD 现职",
       "checked_at": "2026-12-04",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S46",
+      "title": "Mingxin Wang 本人主页",
+      "url": "https://thu-wangmx.github.io/",
+      "published": "现行主页；2026-12动态",
+      "evidence": "硕士导师、教育、千寻智能实习指导及时间",
+      "checked_at": "2026-12-04",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S47",
+      "title": "Yingdong Hu 本人主页",
+      "url": "https://yingdong-hu.github.io/",
+      "published": "现行主页；2026-10动态",
+      "evidence": "博士导师高阳、教育、千寻智能职务及研究方向",
+      "checked_at": "2026-12-04",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S48",
+      "title": "Cem Gokmen 本人主页",
+      "url": "https://www.cemgokmen.com/",
+      "published": "现行主页；2026年入职记录",
+      "evidence": "博士导师李飞飞、学历、DeepMind任职、仿真研究",
+      "checked_at": "2026-12-04",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -2427,6 +2670,16 @@
       "new_works": 9,
       "recent_works": 3,
       "description": "首次入库，不将历史事实宣称为当日发生。"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "same_day_manual_backfill",
+      "new_core_profiles": 3,
+      "new_verified_relations": 7,
+      "new_pending_items": 0,
+      "new_works": 0,
+      "new_sources": 3,
+      "description": "同一上游批次补录；两辅助人物节点升级为核心档案；无新论文重复入库。"
     }
   ]
 }
