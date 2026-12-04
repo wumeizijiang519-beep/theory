@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **14份核心人物档案、53条已证实关系、4项待核实记录、9项研究成果索引**。其中6项是历史代表成果，3项是近期预印本；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入14份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **17份核心人物档案、60条已证实关系、4项待核实记录、9项研究成果索引**。其中6项是历史代表成果，3项是近期预印本；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入17份完整人物档案。
 
 # 最近更新
+
+**2026年12月4日 同日试运行（补录）**
+
+- 三项上游结果仍为第55/52/58期，均有截断；本次未将其计为新一期。核验已有线索，升级两位论文辅助节点为核心人物，新增 Cem Gokmen 核心档案。
+- 新增7条已证实关系：高阳—Yingdong Hu博士指导、Houde Liu—Mingxin Wang硕士指导、Hu—Wang企业实习指导、李飞飞—Cem博士指导，以及三条企业任职/实习关系。[S46](https://thu-wangmx.github.io/) [S47](https://yingdong-hu.github.io/) [S48](https://www.cemgokmen.com/)
+- 新增2张局部图与3份一手来源。既有论文不重复录入，4条原待核实记录不变。
 
 **2026年12月4日 首版建库**
 
@@ -44,6 +50,7 @@
 | Yuke Zhu | 浙江大学与 Simon Fraser 双学士 2013；Stanford 硕士 2015、博士 2019；Fei-Fei Li 与 Savarese 共同指导。 | UT Austin CS 副教授、RPL 主任。机器人感知与决策、通用自主性。 | NVIDIA Research Director and Distinguished Research Scientist；与 Jim Fan 共同领导 GEAR。 | [S16](https://yukezhu.me/documents/yukez.pdf) [S17](https://yukezhu.me/) [S18](https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/ece-seminar-series/spring-2019-seminars) [S37](https://research.nvidia.com/labs/gear/) |
 | Tony Z. Zhao | Berkeley EECS 本科 2021；本科研究指导 Levine、Dan Klein；Stanford 博士阶段由 Finn 指导，2024 退出项目，非博士毕业。 | ALOHA、ACT、Mobile ALOHA 的历史学术作者；不沿用旧主页的在读标签。 | Sunday 联合创始人兼 CEO；与迟宬共同创业。 | [S19](https://tonyzhaozh.github.io/) [S20](https://www.sunday.ai/company) |
 | 迟宬 Cheng Chi | Michigan 计算机学士；Columbia 计算机博士，导师 Shuran Song；曾为 Stanford SNF。 | Diffusion Policy、UMI；视觉运动策略与机器人数据采集。 | Sunday 联合创始人兼 CTO；与 Tony Zhao 共同创业。 | [S20](https://www.sunday.ai/company) [S21](https://cheng-chi.github.io/) [S32](https://diffusion-policy.cs.columbia.edu/) [S33](https://umi-gripper.github.io/) |
+| Cem Gokmen | Georgia Tech 计算机本科；Stanford 计算机博士2026，导师李飞飞。 | Stanford SVL 为博士训练背景；OmniGibson、BEHAVIOR-1K、长时序家庭任务与 Sim-to-Real。 | 2026年加入 Google DeepMind 任高级研究科学家。 | [S48](https://www.cemgokmen.com/) |
 
 ## 国内团队
 
@@ -53,6 +60,8 @@
 | 赵行 Hang Zhao | 浙江大学学士 2013；MIT 博士 2019；导师 Antonio Torralba。 | 清华交叉信息院助理教授、MARS Lab PI。多模态学习、机器人与自动驾驶。 | Galaxea 星海图联合创始人；Waymo Research Scientist 为2019–2020历史任职。 | [S24](https://hangzhaomit.github.io/) [S25](https://iiis.tsinghua.edu.cn/info/1018/5011.htm) |
 | 朱松纯 Song-Chun Zhu | 中国科大学士 1991；Harvard 硕博，博士1996；导师 David Mumford；Brown 博士后1996–1997。 | BIGAI 创建者及院长；官方履历列北大、清华任职。统计视觉、认知与通用人工智能。 | 2017 创办 DMAI 为历史事实；具体当前经营职务待核实。2020 回国创建 BIGAI。 | [S26](https://www.bigai.ai/song-chun-zhu/) |
 | 黄思远 Siyuan Huang | 清华自动化学士；UCLA 统计学博士2021；导师朱松纯。 | BIGAI Research Scientist、具身 AI 与机器人中心负责人。三维理解、通用机器人、人形与灵巧操作。 | 博士期间曾在 DeepMind、Facebook Reality Lab 实习；以历史实习记录。 | [S26](https://www.bigai.ai/song-chun-zhu/) [S27](https://www.zhusongchun.net/collaborators/) [S28](https://siyuanhuang.com/) |
+| Mingxin Wang | 南京航空航天大学机器人工程本科2025；2025-09起清华人工智能硕士，导师 Houde Liu。 | 清华 AI & Robot Lab；WAM、长时序记忆与机器人操作。 | 2026-09起千寻智能研究实习，Yingdong Hu 指导。 | [S46](https://thu-wangmx.github.io/) [S34](https://arxiv.org/html/2612.03426v1) |
+| Yingdong Hu | 北京邮电大学本科；清华交叉信息研究院博士，导师高阳 Yang Gao；毕业年份未核实。 | 具身智能、机器人基础模型、数据 Scaling Law 与全身操作。 | 千寻智能前沿技术探索负责人；具体任职起始时间未核实。 | [S47](https://yingdong-hu.github.io/) [S34](https://arxiv.org/html/2612.03426v1) |
 
 # 关系图谱
 
@@ -125,6 +134,31 @@ flowchart TD
 
 图中关系证据：[S22](https://cfcs.pku.edu.cn/english/people/faculty/hewang/index.htm) [S23](https://cs.pku.edu.cn/info/1230/2030.htm) [S24](https://hangzhaomit.github.io/) [S25](https://iiis.tsinghua.edu.cn/info/1018/5011.htm) [S26](https://www.bigai.ai/song-chun-zhu/) [S27](https://www.zhusongchun.net/collaborators/) [S28](https://siyuanhuang.com/)。
 
+## 清华—千寻智能：世界动作模型
+
+```mermaid
+flowchart TD
+  YG["高阳 Yang Gao"] -->|"博士指导"| YH["Yingdong Hu"]
+  HL["Houde Liu"] -->|"硕士指导"| MW["Mingxin Wang"]
+  YH -->|"企业实习指导"| MW
+  YH -->|"前沿技术探索负责人"| SP["千寻智能"]
+  MW -->|"研究实习"| SP
+  YH -->|"共同作者"| ME["MemE-WAM"]
+  MW -->|"共同作者"| ME
+```
+
+图中指导与企业关系证据：[S46](https://thu-wangmx.github.io/) [S47](https://yingdong-hu.github.io/)；论文共同署名：[S34](https://arxiv.org/html/2612.03426v1)。
+
+## Stanford—DeepMind：仿真与长时序操作
+
+```mermaid
+flowchart TD
+  FL["李飞飞"] -->|"博士指导"| CG["Cem Gokmen"]
+  CG -->|"2026年入职；高级研究科学家"| GD["Google DeepMind"]
+```
+
+图中关系证据：[S48](https://www.cemgokmen.com/)。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -136,6 +170,8 @@ flowchart TD
 | 示教数据与操作策略 | Finn—Tony Zhao；Song—迟宬 | ACT与DP/UMI是不同论文支线；两位学生通过共同创办Sunday产生新的产业连接。[S19](https://tonyzhaozh.github.io/) [S20](https://www.sunday.ai/company) [S32](https://diffusion-policy.cs.columbia.edu/) [S33](https://umi-gripper.github.io/) |
 | 三维几何与国内机器人操作 | Guibas—王鹤；Torralba—赵行 | NOCS把王鹤连接到Song；Robot Parkour Learning把赵行连接到Finn。[S22](https://cfcs.pku.edu.cn/english/people/faculty/hewang/index.htm) [S24](https://hangzhaomit.github.io/) [S29](https://geometry.stanford.edu/projects/NOCS_CVPR2019/) [S30](https://robot-parkour.github.io/) |
 | 统计视觉与认知具身智能 | Mumford—朱松纯—黄思远 | 统计与结构化视觉 → 三维场景交互 → 通用具身模型；关联BIGAI的人才培养与研究。[S26](https://www.bigai.ai/song-chun-zhu/) [S27](https://www.zhusongchun.net/collaborators/) [S28](https://siyuanhuang.com/) |
+| WAM 与历史记忆 | 高阳、Houde Liu、Yingdong Hu、Mingxin Wang | 清华学位指导与企业实习指导通过共同论文交叉；属于主题归纳，不代表正式派系。 |
+| 仿真与长时序家庭操作 | 李飞飞、Cem Gokmen、Google DeepMind | 高校仿真研究人才进入企业研发；具体项目贡献与学位指导分别记录。 |
 
 # 研究成果索引
 
@@ -162,7 +198,7 @@ flowchart TD
 
 # 关系证据明细
 
-以下53条为首次建库时的已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下60条为截至本次试运行的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -189,6 +225,10 @@ flowchart TD
 | Antonio Torralba | 博士指导 | 赵行 Hang Zhao | 2019毕业 | [S24](https://hangzhaomit.github.io/) |
 | David Mumford | 博士指导 | 朱松纯 Song-Chun Zhu | 1992–1996 | [S26](https://www.bigai.ai/song-chun-zhu/) |
 | 朱松纯 Song-Chun Zhu | 博士指导 | 黄思远 Siyuan Huang | 2021毕业 | [S27](https://www.zhusongchun.net/collaborators/) |
+| 高阳 Yang Gao | 博士指导 | Yingdong Hu | 清华 IIIS 博士阶段 | [S47](https://yingdong-hu.github.io/) |
+| Houde Liu | 硕士指导 | Mingxin Wang | 2025-09起硕士阶段 | [S46](https://thu-wangmx.github.io/) |
+| Yingdong Hu | 企业实习指导 | Mingxin Wang | 2026-09起；千寻智能 | [S46](https://thu-wangmx.github.io/) |
+| 李飞飞 Fei-Fei Li | 博士指导 | Cem Gokmen | Stanford；2026毕业 | [S48](https://www.cemgokmen.com/) |
 
 ## 企业任职与创业
 
@@ -211,6 +251,9 @@ flowchart TD
 | 朱松纯 Song-Chun Zhu | 创办 | DMAI 暗物智能 | 2017；历史创业 | [S26](https://www.bigai.ai/song-chun-zhu/) |
 | 朱松纯 Song-Chun Zhu | 创建 | BIGAI | 2020 | [S26](https://www.bigai.ai/song-chun-zhu/) |
 | 黄思远 Siyuan Huang | 研究科学家与中心负责人 | BIGAI | 本人现行主页 | [S28](https://siyuanhuang.com/) |
+| Mingxin Wang | 研究实习 | 千寻智能 Spirit AI | 2026-09起 | [S46](https://thu-wangmx.github.io/) |
+| Yingdong Hu | 前沿技术探索负责人 | 千寻智能 Spirit AI | 现行主页；起始时间未核实 | [S47](https://yingdong-hu.github.io/) |
+| Cem Gokmen | 高级研究科学家 | Google DeepMind | 2026年入职 | [S48](https://www.cemgokmen.com/) |
 
 ## 论文合作与项目角色
 
@@ -307,3 +350,6 @@ flowchart TD
 | [S43 Stanford Engineering Song 简介](https://engineering.stanford.edu/people/shuran-song) | 现行简介 | HKUST 本科、Princeton 博士；页首现职与旧 Bio 不同步 |
 | [S44 Finn 本人主页](https://ai.stanford.edu/~cbfinn/) | 现行主页 | IRIS、Stanford 职位、研究方向 |
 | [S45 AMD 李飞飞领导页](https://www.amd.com/en/corporate/leadership/fei-fei-li.html) | 现行企业页 | World Labs 联创及前 CEO、AMD 现职 |
+| [S46 Mingxin Wang 本人主页](https://thu-wangmx.github.io/) | 现行主页；2026-12动态 | 硕士导师、教育、千寻智能实习指导及时间 |
+| [S47 Yingdong Hu 本人主页](https://yingdong-hu.github.io/) | 现行主页；2026-10动态 | 博士导师高阳、教育、千寻智能职务及研究方向 |
+| [S48 Cem Gokmen 本人主页](https://www.cemgokmen.com/) | 现行主页；2026年入职记录 | 博士导师李飞飞、学历、DeepMind任职、仿真研究 |
