@@ -29,3 +29,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 - 2026-12-04 · [第052讲：高置信策略改进](lectures/052-high-confidence-policy-improvement.md)
 
 - 2026-12-05 · [第053讲：多任务梯度冲突与梯度手术](lectures/053-gradient-conflict-multitask.md)
+- 2026-12-06 · [第054讲：因果注意力与训练期未来监督](lectures/054-causal-attention-wam.md)
