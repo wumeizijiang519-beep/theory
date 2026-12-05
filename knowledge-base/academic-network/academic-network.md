@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **17份核心人物档案、60条已证实关系、4项待核实记录、9项研究成果索引**。其中6项是历史代表成果，3项是近期预印本；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入17份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **20份核心人物档案、74条已证实关系、4项待核实记录、11项研究成果索引**。其中7项为历史代表成果或补录，4项为近期预印本；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入20份完整人物档案。
 
 # 最近更新
+
+**2026年12月5日 增量核验**
+
+- 历史补录三份核心档案：Yishu Li、Ziwei Wang、Jan Peters；新增14条有一手证据的关系、9份来源。区分正式导师、研究合作、论文委员会、机构职务。
+- 历史成果 SCOUT（CoRL 2026；9月28日预印本）；近期成果 LoopEngine（12月3日预印本）。FLEXOO于12月4日公告Jan Peters担任首席科学家；非12月5日发生。[S50](https://liy1shu.github.io/SCOUT/) [S54](https://arxiv.org/html/2612.06147v1) [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/)
+- 三项上游第56/53/59期为新批次，均只返回可访问部分；4项原待核实记录不变，未返回内容与历史仍待补齐。
 
 **2026年12月4日 同日试运行（补录）**
 
@@ -21,15 +27,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-04 第55期，可访问部分 | 教育、指导关系、人才经历；本期连接 MemE-WAM 作者 |
-| 具身智能核心实验室每日介绍 | 2026-12-04 第52期，可访问部分 | 实验室与项目负责人；本期连接 SageVLA-D0 |
-| 国内外具身智能行业情报汇总 | 2026-12-04 第58期，可访问部分 | 企业与研究进展；本期连接 LongContextVLA |
+| 具身智能领域人物工作经历介绍 | 2026-12-05 第56期，可访问部分 | Yishu Li及SCOUT；历史MemE-WAM保留 |
+| 具身智能核心实验室每日介绍 | 2026-12-05 第53期，可访问部分 | Ziwei Wang及LoopEngine；历史SageVLA-D0保留 |
+| 国内外具身智能行业情报汇总 | 2026-12-05 第59期，可访问部分 | Jan Peters任职公告；历史LongContextVLA保留 |
 
-**历史覆盖范围：** 三项任务的本次返回均有截断，既往所有期数尚未全量回填。本库从2026年12月4日建立独立去重基线；后续补入旧资料一律标为“历史补录”，不会算成当日新成果。
+**历史覆盖范围：** 截至2026年12月5日已读取第56/53/59期可访问部分，三项均有截断；既往所有期数及当期未返回部分尚未全量回填。本库从2026年12月4日建立独立去重基线；旧资料标为“历史补录”，不会算成当日新成果。
 
 # 核心人物档案
 
-现职以2026年12月4日所核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–5日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -39,6 +45,8 @@
 | Sergey Levine | Stanford 本硕 2009、博士 2014；博士导师 Vladlen Koltun；2014–2016 随 Abbeel 做博士后。 | UC Berkeley 副教授；RAIL。面向决策与控制的深度 RL、逆强化学习、视觉运动策略。 | Physical Intelligence 联合创办人；学术与企业身份分别记录。 | [S03](https://people.eecs.berkeley.edu/~svlevine/) [S04](https://people.eecs.berkeley.edu/~svlevine/SergeyLevineCV.pdf) [S40](https://rdi.berkeley.edu/events/agentic-ai-summit-2026) |
 | Chelsea Finn | MIT EECS 本科 2014；Berkeley 博士 2018；Abbeel 与 Levine 共同指导。 | Stanford CS/EE 助理教授；IRIS，关联 SAIL。交互学习、元学习、通用机器人。 | Physical Intelligence 联合创办人，2024起；Google Brain/DeepMind 研究科学家为2018–2024历史任职。 | [S05](https://ai.stanford.edu/~cbfinn/_files/cv.pdf) [S06](https://neuroscience.stanford.edu/sites/default/files/finn_cv.pdf) [S44](https://ai.stanford.edu/~cbfinn/) |
 | Karol Hausman | 华沙理工机电本硕 2012；TUM 机器人硕士 2013，导师 Daniel Cremers；USC 博士 2018，导师 Gaurav Sukhatme。 | USC RESL 为博士训练背景；通用机器人技能与决策基础模型。 | Physical Intelligence 联合创办人；Google DeepMind 与 Stanford Adjunct Professor 在本人主页中列为创业前经历。 | [S07](https://karolhausman.github.io/cv.pdf) [S08](https://karolhausman.github.io/) |
+| Yishu Li | 清华计算机工学与统计学理学双学位；CMU Robotics 硕士；UC Berkeley 计算机博士在读，由 Sergey Levine 指导。 | 研究交互历史驱动的机器人操作与快速在线适应；CMU阶段与 David Held 合作，清华阶段与 Li Yi、Yongjin Liu 合作（不据此认定正式导师）。 | 企业任职未核实。 | [S49](https://liy1shu.github.io/) [S50](https://liy1shu.github.io/SCOUT/) [S51](https://arxiv.org/abs/2609.36107) |
+| Jan Peters | Hagen 计算机 Diplom 2000；TUM 电气工程 Diplom（CV与简介年份有差异，暂不定年）；USC计算机与航空航天/机械硕士，计算机博士2007。论文委员会含 Stefan Schaal、Gaurav Sukhatme、Firdaus Udwadia、Chris Atkeson。 | 2011起TU Darmstadt IAS教授；2022起DFKI SAIROL负责人；此前MPI机器人学习研究组领导经历。研究机器人技能学习与强化学习。 | FLEXOO于2026-12-04公告其加入任首席科学家；具体生效日未公开。 | [S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) [S56](https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters) [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) |
 
 ## 视觉与操作
 
@@ -62,6 +70,7 @@
 | 黄思远 Siyuan Huang | 清华自动化学士；UCLA 统计学博士2021；导师朱松纯。 | BIGAI Research Scientist、具身 AI 与机器人中心负责人。三维理解、通用机器人、人形与灵巧操作。 | 博士期间曾在 DeepMind、Facebook Reality Lab 实习；以历史实习记录。 | [S26](https://www.bigai.ai/song-chun-zhu/) [S27](https://www.zhusongchun.net/collaborators/) [S28](https://siyuanhuang.com/) |
 | Mingxin Wang | 南京航空航天大学机器人工程本科2025；2025-09起清华人工智能硕士，导师 Houde Liu。 | 清华 AI & Robot Lab；WAM、长时序记忆与机器人操作。 | 2026-09起千寻智能研究实习，Yingdong Hu 指导。 | [S46](https://thu-wangmx.github.io/) [S34](https://arxiv.org/html/2612.03426v1) |
 | Yingdong Hu | 北京邮电大学本科；清华交叉信息研究院博士，导师高阳 Yang Gao；毕业年份未核实。 | 具身智能、机器人基础模型、数据 Scaling Law 与全身操作。 | 千寻智能前沿技术探索负责人；具体任职起始时间未核实。 | [S47](https://yingdong-hu.github.io/) [S34](https://arxiv.org/html/2612.03426v1) |
+| Ziwei Wang | 清华物理系本科2018，自动化系博士2023，导师 Jiwen Lu；其后在 CMU Robotics Institute 随 Changliu Liu 做博士后。 | NTU EEE 助理教授、PINE Lab 主任；机器人操作基础模型、视觉与机器学习。 | 企业正式任职未核实；LoopEngine 与 GigaAI 署名合作不等于雇佣。 | [S52](https://ziweiwangthu.github.io/) [S53](https://pine-lab-ntu.github.io/team.html) [S54](https://arxiv.org/html/2612.06147v1) |
 
 # 关系图谱
 
@@ -159,6 +168,33 @@ flowchart TD
 
 图中关系证据：[S48](https://www.cemgokmen.com/)。
 
+## 策略适应与部署后训练（补充）
+
+```mermaid
+flowchart TD
+  SL["Sergey Levine"] -->|"博士指导"| YL["Yishu Li"]
+  YL ---|"CMU硕士阶段研究合作；SCOUT共著"| DH["David Held"]
+  JL["Jiwen Lu"] -->|"博士指导"| ZW["Ziwei Wang"]
+  CL["Changliu Liu"] -->|"博士后指导"| ZW
+  ZW -->|"主任"| PINE["NTU PINE"]
+  ZW ---|"LoopEngine共著"| BJ["Bofang Jia"]
+```
+
+证据：[S49](https://liy1shu.github.io/) [S50](https://liy1shu.github.io/SCOUT/) [S53](https://pine-lab-ntu.github.io/team.html) [S54](https://arxiv.org/html/2612.06147v1)。
+
+## 机器人强化学习与触觉产业
+
+```mermaid
+flowchart TD
+  GS["Gaurav Sukhatme"] -->|"博士论文委员会"| JP["Jan Peters"]
+  SS["Stefan Schaal"] -->|"博士论文委员会"| JP
+  JP -->|"2011起教授"| IAS["TU Darmstadt IAS"]
+  JP -->|"2022起部门负责人"| DFKI["DFKI SAIROL"]
+  JP -->|"12月4日公告首席科学家"| F["FLEXOO"]
+```
+
+证据：[S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) [S56](https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters) [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/)。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -172,6 +208,8 @@ flowchart TD
 | 统计视觉与认知具身智能 | Mumford—朱松纯—黄思远 | 统计与结构化视觉 → 三维场景交互 → 通用具身模型；关联BIGAI的人才培养与研究。[S26](https://www.bigai.ai/song-chun-zhu/) [S27](https://www.zhusongchun.net/collaborators/) [S28](https://siyuanhuang.com/) |
 | WAM 与历史记忆 | 高阳、Houde Liu、Yingdong Hu、Mingxin Wang | 清华学位指导与企业实习指导通过共同论文交叉；属于主题归纳，不代表正式派系。 |
 | 仿真与长时序家庭操作 | 李飞飞、Cem Gokmen、Google DeepMind | 高校仿真研究人才进入企业研发；具体项目贡献与学位指导分别记录。 |
+| 测试时适应与部署后训练 | Yishu Li、David Held、Ziwei Wang、Bofang Jia | 分别从动态信念更新和部署轨迹后训练切入，属于研究路线分析，不代表共同实验室。[S50](https://liy1shu.github.io/SCOUT/) [S54](https://arxiv.org/html/2612.06147v1) |
+| 强化学习与触觉产业 | Jan Peters、TU Darmstadt IAS、DFKI SAIROL、FLEXOO | 学术机器人学习与接触信息产业研发的交叉；任职关系有公告，不推断产业技术贡献。[S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) |
 
 # 研究成果索引
 
@@ -182,6 +220,7 @@ flowchart TD
 | MemE-WAM；2026-12-02；预印本 | Mingxin Wang、Yingdong Hu、Houde Liu。论文署名：Mingxin Wang为Tsinghua和Spirit AI；Yingdong Hu为Spirit AI；Houde Liu为Tsinghua。 | 多尺度历史压缩加训练期潜在转移监督；推理移除辅助分支。 Baseline：LingBot-VA 60.0% → 76.7%，+16.7个百分点。三项真机任务，每项20次，使用相同预设初始位置；Table 3。 | [S34](https://arxiv.org/html/2612.03426v1) |
 | SageVLA-D0；2026-12-01；预印本 | Weinan Zhang、Shiquan Wang、Cewu Lu。上海人工智能实验室 Physical Intelligence Team；论文项目贡献角色，不推定所有作者的劳动关系。 | 10Hz任务规划加40Hz力反馈修正；加入接触感知System 0。 Baseline：System 1 45.71% → 85.71%，+40.00个百分点。六项真机任务、七种设置；增加模块与力反馈，非等传感信息比较；Table 1。 | [S35](https://arxiv.org/html/2612.02556v1) |
 | LongContextVLA；2026-12-02；预印本 | Ji Woong Kim、Ke Wang、Chelsea Finn。Stanford；Kim与Ke Wang共同一作；不推断师承。 | 在Qwen3.5-4B上加入历史事件推理监督、缓存与并行分组解码。 Baseline：SimpleMemVLA 44.4% → 74.4%，+30.0个百分点。三种真机测试条件各30次：五/六次换杯及抽屉归位；不混入仿真或独立延迟测试。 | [S36](https://arxiv.org/html/2612.03534v1) |
+| LoopEngine；2026-12-03；预印本 | Bofang Jia、Ziwei Wang；NTU、复旦、北邮、NUS、清华、GigaAI署名合作。 | 成功rollout自模仿与跨轮次二元结果相对反馈；LIBERO四套件40任务仿真平均：π₀.₅ SFT 95.6% → 99.7%（+4.1pp），仅成功轨迹98.8%（+0.9pp）；外部在线RL不等预算。 | [S54](https://arxiv.org/html/2612.06147v1) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -195,10 +234,11 @@ flowchart TD
 | Diffusion Policy；RSS 2023；IJRR 2024扩展 | 迟宬 Cheng Chi、Shuran Song | 条件动作扩散与滚动时域执行；不同版本作者表分别保留。 | [S32](https://diffusion-policy.cs.columbia.edu/) |
 | UMI；RSS 2024 | 迟宬 Cheng Chi、Shuran Song | 手持夹爪示教与可部署策略接口；Tony Zhao 不在该论文作者表。 | [S33](https://umi-gripper.github.io/) |
 | Robot Parkour Learning；CoRL 2023 | 赵行 Hang Zhao、Chelsea Finn | 视觉四足跑酷策略与仿真到真实迁移；建立论文共著连接。 | [S30](https://robot-parkour.github.io/) |
+| SCOUT；CoRL 2026；arXiv 2026-09-28 | Yishu Li、Liyuan Geng、Xinyi Mao共同一作；Amber Li、David Held；CMU与清华署名 | 共享belief latent连接策略与动力学，测试时根据动作后果更新latent；六项仿真操作及偏心杆抓取/推动真机。定量基线本次未摘录。 | [S50](https://liy1shu.github.io/SCOUT/) [S51](https://arxiv.org/abs/2609.36107) |
 
 # 关系证据明细
 
-以下60条为截至本次试运行的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下74条为截至2026年12月5日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -229,8 +269,16 @@ flowchart TD
 | Houde Liu | 硕士指导 | Mingxin Wang | 2025-09起硕士阶段 | [S46](https://thu-wangmx.github.io/) |
 | Yingdong Hu | 企业实习指导 | Mingxin Wang | 2026-09起；千寻智能 | [S46](https://thu-wangmx.github.io/) |
 | 李飞飞 Fei-Fei Li | 博士指导 | Cem Gokmen | Stanford；2026毕业 | [S48](https://www.cemgokmen.com/) |
+| Sergey Levine | 博士指导 | Yishu Li | Berkeley博士在读阶段；起始日未公开 | [S49](https://liy1shu.github.io/) |
+| Yishu Li | 硕士阶段研究合作 | David Held | CMU硕士阶段；正式导师身份未明确 | [S49](https://liy1shu.github.io/) |
+| Yishu Li | 本科阶段研究合作 | Li Yi | 清华本科阶段；正式导师身份未明确 | [S49](https://liy1shu.github.io/) |
+| Yishu Li | 本科阶段研究合作 | Yongjin Liu | 清华本科阶段；正式导师身份未明确 | [S49](https://liy1shu.github.io/) |
+| Jiwen Lu | 博士指导 | Ziwei Wang | 清华自动化博士；2023毕业 | [S53](https://pine-lab-ntu.github.io/team.html) |
+| Changliu Liu | 博士后指导 | Ziwei Wang | 博士毕业后、加入NTU前；CMU | [S53](https://pine-lab-ntu.github.io/team.html) |
+| Stefan Schaal | 博士论文委员会成员 | Jan Peters | USC；2007答辩；不等同正式导师身份 | [S56](https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters) |
+| Gaurav Sukhatme | 博士论文委员会成员 | Jan Peters | USC；2007答辩；不等同正式导师身份 | [S56](https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters) |
 
-## 企业任职与创业
+## 学术机构、企业任职与创业
 
 | 起点 | 关系 | 终点 | 发生时间或适用范围 | 证据 |
 | --- | --- | --- | --- | --- |
@@ -254,6 +302,10 @@ flowchart TD
 | Mingxin Wang | 研究实习 | 千寻智能 Spirit AI | 2026-09起 | [S46](https://thu-wangmx.github.io/) |
 | Yingdong Hu | 前沿技术探索负责人 | 千寻智能 Spirit AI | 现行主页；起始时间未核实 | [S47](https://yingdong-hu.github.io/) |
 | Cem Gokmen | 高级研究科学家 | Google DeepMind | 2026年入职 | [S48](https://www.cemgokmen.com/) |
+| Ziwei Wang | 主任 | NTU PINE Lab | 现行团队页；起始时间未核实 | [S52](https://ziweiwangthu.github.io/) [S53](https://pine-lab-ntu.github.io/team.html) |
+| Jan Peters | 教授 | TU Darmstadt IAS | 2011起 | [S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) |
+| Jan Peters | 研究部门负责人 | DFKI SAIROL | 2022起 | [S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) |
+| Jan Peters | 首席科学家 | FLEXOO | 2026-12-04公告；实际生效日未公开 | [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) |
 
 ## 论文合作与项目角色
 
@@ -274,6 +326,8 @@ flowchart TD
 | Weinan Zhang | 项目负责人 | SageVLA-D0 | 论文§10；2026-12-01 | [S35](https://arxiv.org/html/2612.02556v1) |
 | Shiquan Wang | 研究方向负责人 | SageVLA-D0 | 论文§10；2026-12-01 | [S35](https://arxiv.org/html/2612.02556v1) |
 | Cewu Lu | 研究方向负责人 | SageVLA-D0 | 论文§10；2026-12-01 | [S35](https://arxiv.org/html/2612.02556v1) |
+| Yishu Li | 共同作者 | David Held | SCOUT；arXiv:2609.36107；CoRL2026 | [S50](https://liy1shu.github.io/SCOUT/) [S51](https://arxiv.org/abs/2609.36107) |
+| Bofang Jia | 共同作者 | Ziwei Wang | LoopEngine；arXiv:2612.06147 | [S54](https://arxiv.org/html/2612.06147v1) |
 
 # 待核实关系与字段
 
@@ -301,7 +355,7 @@ flowchart TD
 
 # 来源索引
 
-核验日期统一为2026年12月4日。来源时间是发布或材料版本时间，不等于本次核验日期。旧CV不支持现任判断；S41仅支持待核实线索。
+S01–S48核验日期为2026年12月4日；S49–S57核验日期为2026年12月5日。来源时间是发布或材料版本时间，不等于本次核验日期。旧CV不支持现任判断；S41仅支持待核实线索。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -353,3 +407,12 @@ flowchart TD
 | [S46 Mingxin Wang 本人主页](https://thu-wangmx.github.io/) | 现行主页；2026-12动态 | 硕士导师、教育、千寻智能实习指导及时间 |
 | [S47 Yingdong Hu 本人主页](https://yingdong-hu.github.io/) | 现行主页；2026-10动态 | 博士导师高阳、教育、千寻智能职务及研究方向 |
 | [S48 Cem Gokmen 本人主页](https://www.cemgokmen.com/) | 现行主页；2026年入职记录 | 博士导师李飞飞、学历、DeepMind任职、仿真研究 |
+| [S49 Yishu Li 本人主页](https://liy1shu.github.io/) | 现行主页；2026-09-04动态 | Berkeley博士在读、Levine指导；清华双学位、CMU硕士及研究合作 |
+| [S50 SCOUT 原始项目页](https://liy1shu.github.io/SCOUT/) | CoRL 2026 | 共同一作、署名机构、方法与真机任务 |
+| [S51 SCOUT arXiv 原始记录](https://arxiv.org/abs/2609.36107) | 2026-09-28 v1 | 预印本日期及CoRL接收说明、作者、方法 |
+| [S52 Ziwei Wang 本人主页](https://ziweiwangthu.github.io/) | 现行主页；含2026-12动态 | NTU任职、PINE主任、清华学历及CMU博士后 |
+| [S53 NTU PINE Lab 官方团队页](https://pine-lab-ntu.github.io/team.html) | 现行团队页 | Jiwen Lu博士指导、Changliu Liu博士后经历、PINE主任 |
+| [S54 LoopEngine 论文原文](https://arxiv.org/html/2612.06147v1) | 2026-12-03 v1 | 作者、跨机构合作、Table 1仿真结果与评测口径 |
+| [S55 TU Darmstadt IAS Jan Peters 官方简介](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) | 现行简介 | TU教授、DFKI SAIROL负责人、USC训练及MPI历史任职 |
+| [S56 Jan Peters 官方CV](https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters) | 历史履历；含2007博士答辩 | 学历、博士论文委员会；用于历史事实 |
+| [S57 FLEXOO 官方公告](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) | 2026-12-04 | Jan Peters加入FLEXOO任首席科学家；公告日期不等于入职起始日 |
