@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 17,
-    "verified_relations": 60,
+    "core_profiles": 20,
+    "verified_relations": 74,
     "pending_items": 4,
-    "works": 9,
-    "source_references": 48,
-    "history_scope": "自2026-12-04建立独立基线；三项任务当前可访问内容已接入，历史未全量回填。"
+    "works": 11,
+    "source_references": 57,
+    "history_scope": "2026-12-04独立基线；截至2026-12-05读取三项任务第56/53/59期可访问部分，均有截断；历史及未返回部分尚待补齐。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -730,6 +730,196 @@
       "sources": [
         "S48"
       ]
+    },
+    {
+      "id": "person:yishu-li",
+      "type": "person",
+      "name": "Yishu Li",
+      "aliases": [
+        "Yishu Li"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://liy1shu.github.io/",
+      "sources": [
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    {
+      "id": "person:ziwei-wang-ntu",
+      "type": "person",
+      "name": "Ziwei Wang",
+      "aliases": [
+        "Ziwei Wang"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://ziweiwangthu.github.io/",
+      "sources": [
+        "S52",
+        "S53",
+        "S54"
+      ]
+    },
+    {
+      "id": "person:jan-peters",
+      "type": "person",
+      "name": "Jan Peters",
+      "aliases": [
+        "Jan Peters"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters",
+      "sources": [
+        "S55",
+        "S56",
+        "S57"
+      ]
+    },
+    {
+      "id": "person:david-held",
+      "type": "person",
+      "name": "David Held",
+      "aliases": [
+        "David Held"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S49",
+        "S50"
+      ]
+    },
+    {
+      "id": "person:li-yi-tsinghua",
+      "type": "person",
+      "name": "Li Yi",
+      "aliases": [
+        "Li Yi"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S49"
+      ]
+    },
+    {
+      "id": "person:yongjin-liu-tsinghua",
+      "type": "person",
+      "name": "Yongjin Liu",
+      "aliases": [
+        "Yongjin Liu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S49"
+      ]
+    },
+    {
+      "id": "person:jiwen-lu",
+      "type": "person",
+      "name": "Jiwen Lu",
+      "aliases": [
+        "Jiwen Lu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S53"
+      ]
+    },
+    {
+      "id": "person:changliu-liu",
+      "type": "person",
+      "name": "Changliu Liu",
+      "aliases": [
+        "Changliu Liu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S53"
+      ]
+    },
+    {
+      "id": "person:bofang-jia",
+      "type": "person",
+      "name": "Bofang Jia",
+      "aliases": [
+        "Bofang Jia"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S54"
+      ]
+    },
+    {
+      "id": "person:stefan-schaal",
+      "type": "person",
+      "name": "Stefan Schaal",
+      "aliases": [
+        "Stefan Schaal"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S56"
+      ]
+    },
+    {
+      "id": "organization:ntu-pine",
+      "type": "organization",
+      "name": "NTU PINE Lab",
+      "aliases": [
+        "NTU PINE Lab"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S52",
+        "S53"
+      ]
+    },
+    {
+      "id": "organization:tu-darmstadt-ias",
+      "type": "organization",
+      "name": "TU Darmstadt IAS",
+      "aliases": [
+        "TU Darmstadt IAS"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S55"
+      ]
+    },
+    {
+      "id": "organization:dfki-sairol",
+      "type": "organization",
+      "name": "DFKI SAIROL",
+      "aliases": [
+        "DFKI SAIROL"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S55"
+      ]
+    },
+    {
+      "id": "organization:flexoo",
+      "type": "organization",
+      "name": "FLEXOO",
+      "aliases": [
+        "FLEXOO"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S57"
+      ]
     }
   ],
   "profiles": [
@@ -1075,6 +1265,66 @@
       "profile_status": "core",
       "aliases": [
         "Cem Gokmen"
+      ]
+    },
+    {
+      "id": "yishu-li",
+      "name": "Yishu Li",
+      "group": "机器人学习",
+      "home": "https://liy1shu.github.io/",
+      "education": "清华计算机工学与统计学理学双学位；CMU Robotics 硕士；UC Berkeley 计算机博士在读，由 Sergey Levine 指导。",
+      "academic": "研究交互历史驱动的机器人操作与快速在线适应；CMU阶段与 David Held 合作，清华阶段与 Li Yi、Yongjin Liu 合作（不据此认定正式导师）。",
+      "industry": "企业任职未核实。",
+      "sources": [
+        "S49",
+        "S50",
+        "S51"
+      ],
+      "checked_at": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "profile_status": "core",
+      "aliases": [
+        "Yishu Li"
+      ]
+    },
+    {
+      "id": "ziwei-wang-ntu",
+      "name": "Ziwei Wang",
+      "group": "国内团队",
+      "home": "https://ziweiwangthu.github.io/",
+      "education": "清华物理系本科2018，自动化系博士2023，导师 Jiwen Lu；其后在 CMU Robotics Institute 随 Changliu Liu 做博士后。",
+      "academic": "NTU EEE 助理教授、PINE Lab 主任；机器人操作基础模型、视觉与机器学习。",
+      "industry": "企业正式任职未核实；LoopEngine 与 GigaAI 署名合作不等于雇佣。",
+      "sources": [
+        "S52",
+        "S53",
+        "S54"
+      ],
+      "checked_at": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "profile_status": "core",
+      "aliases": [
+        "Ziwei Wang"
+      ]
+    },
+    {
+      "id": "jan-peters",
+      "name": "Jan Peters",
+      "group": "机器人学习",
+      "home": "https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters",
+      "education": "Hagen 计算机 Diplom 2000；TUM 电气工程 Diplom（CV与简介年份有差异，暂不定年）；USC计算机与航空航天/机械硕士，计算机博士2007。论文委员会含 Stefan Schaal、Gaurav Sukhatme、Firdaus Udwadia、Chris Atkeson。",
+      "academic": "2011起TU Darmstadt IAS教授；2022起DFKI SAIROL负责人；此前MPI机器人学习研究组领导经历。研究机器人技能学习与强化学习。",
+      "industry": "FLEXOO于2026-12-04公告其加入任首席科学家；具体生效日未公开。",
+      "sources": [
+        "S55",
+        "S56",
+        "S57"
+      ],
+      "checked_at": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "profile_status": "core",
+      "aliases": [
+        "Jan Peters"
       ]
     }
   ],
@@ -1984,6 +2234,218 @@
       "last_verified": "2026-12-04",
       "subject_id": "person:cem-gokmen",
       "object_id": "org:google-deepmind"
+    },
+    {
+      "key": "Sergey Levine|博士指导|Yishu Li|Berkeley博士在读阶段；起始日未公开",
+      "subject": "Sergey Levine",
+      "relation": "博士指导",
+      "object": "Yishu Li",
+      "period": "Berkeley博士在读阶段；起始日未公开",
+      "status": "verified",
+      "sources": [
+        "S49"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:sergey-levine",
+      "object_id": "person:yishu-li"
+    },
+    {
+      "key": "Yishu Li|硕士阶段研究合作|David Held|CMU硕士阶段；正式导师身份未明确",
+      "subject": "Yishu Li",
+      "relation": "硕士阶段研究合作",
+      "object": "David Held",
+      "period": "CMU硕士阶段；正式导师身份未明确",
+      "status": "verified",
+      "sources": [
+        "S49"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:yishu-li",
+      "object_id": "person:david-held"
+    },
+    {
+      "key": "Yishu Li|本科阶段研究合作|Li Yi|清华本科阶段；正式导师身份未明确",
+      "subject": "Yishu Li",
+      "relation": "本科阶段研究合作",
+      "object": "Li Yi",
+      "period": "清华本科阶段；正式导师身份未明确",
+      "status": "verified",
+      "sources": [
+        "S49"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:yishu-li",
+      "object_id": "person:li-yi-tsinghua"
+    },
+    {
+      "key": "Yishu Li|本科阶段研究合作|Yongjin Liu|清华本科阶段；正式导师身份未明确",
+      "subject": "Yishu Li",
+      "relation": "本科阶段研究合作",
+      "object": "Yongjin Liu",
+      "period": "清华本科阶段；正式导师身份未明确",
+      "status": "verified",
+      "sources": [
+        "S49"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:yishu-li",
+      "object_id": "person:yongjin-liu-tsinghua"
+    },
+    {
+      "key": "Jiwen Lu|博士指导|Ziwei Wang|清华自动化博士；2023毕业",
+      "subject": "Jiwen Lu",
+      "relation": "博士指导",
+      "object": "Ziwei Wang",
+      "period": "清华自动化博士；2023毕业",
+      "status": "verified",
+      "sources": [
+        "S53"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:jiwen-lu",
+      "object_id": "person:ziwei-wang-ntu"
+    },
+    {
+      "key": "Changliu Liu|博士后指导|Ziwei Wang|博士毕业后、加入NTU前；CMU",
+      "subject": "Changliu Liu",
+      "relation": "博士后指导",
+      "object": "Ziwei Wang",
+      "period": "博士毕业后、加入NTU前；CMU",
+      "status": "verified",
+      "sources": [
+        "S53"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:changliu-liu",
+      "object_id": "person:ziwei-wang-ntu"
+    },
+    {
+      "key": "Stefan Schaal|博士论文委员会成员|Jan Peters|USC；2007答辩；不等同正式导师身份",
+      "subject": "Stefan Schaal",
+      "relation": "博士论文委员会成员",
+      "object": "Jan Peters",
+      "period": "USC；2007答辩；不等同正式导师身份",
+      "status": "verified",
+      "sources": [
+        "S56"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:stefan-schaal",
+      "object_id": "person:jan-peters"
+    },
+    {
+      "key": "Gaurav Sukhatme|博士论文委员会成员|Jan Peters|USC；2007答辩；不等同正式导师身份",
+      "subject": "Gaurav Sukhatme",
+      "relation": "博士论文委员会成员",
+      "object": "Jan Peters",
+      "period": "USC；2007答辩；不等同正式导师身份",
+      "status": "verified",
+      "sources": [
+        "S56"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:gaurav-sukhatme",
+      "object_id": "person:jan-peters"
+    },
+    {
+      "key": "Ziwei Wang|主任|NTU PINE Lab|现行团队页；起始时间未核实",
+      "subject": "Ziwei Wang",
+      "relation": "主任",
+      "object": "NTU PINE Lab",
+      "period": "现行团队页；起始时间未核实",
+      "status": "verified",
+      "sources": [
+        "S52",
+        "S53"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:ziwei-wang-ntu",
+      "object_id": "organization:ntu-pine"
+    },
+    {
+      "key": "Jan Peters|教授|TU Darmstadt IAS|2011起",
+      "subject": "Jan Peters",
+      "relation": "教授",
+      "object": "TU Darmstadt IAS",
+      "period": "2011起",
+      "status": "verified",
+      "sources": [
+        "S55"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:jan-peters",
+      "object_id": "organization:tu-darmstadt-ias"
+    },
+    {
+      "key": "Jan Peters|研究部门负责人|DFKI SAIROL|2022起",
+      "subject": "Jan Peters",
+      "relation": "研究部门负责人",
+      "object": "DFKI SAIROL",
+      "period": "2022起",
+      "status": "verified",
+      "sources": [
+        "S55"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:jan-peters",
+      "object_id": "organization:dfki-sairol"
+    },
+    {
+      "key": "Jan Peters|首席科学家|FLEXOO|2026-12-04公告；实际生效日未公开",
+      "subject": "Jan Peters",
+      "relation": "首席科学家",
+      "object": "FLEXOO",
+      "period": "2026-12-04公告；实际生效日未公开",
+      "status": "verified",
+      "sources": [
+        "S57"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:jan-peters",
+      "object_id": "organization:flexoo"
+    },
+    {
+      "key": "Yishu Li|共同作者|David Held|SCOUT；arXiv:2609.36107；CoRL2026",
+      "subject": "Yishu Li",
+      "relation": "共同作者",
+      "object": "David Held",
+      "period": "SCOUT；arXiv:2609.36107；CoRL2026",
+      "status": "verified",
+      "sources": [
+        "S50",
+        "S51"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:yishu-li",
+      "object_id": "person:david-held"
+    },
+    {
+      "key": "Bofang Jia|共同作者|Ziwei Wang|LoopEngine；arXiv:2612.06147",
+      "subject": "Bofang Jia",
+      "relation": "共同作者",
+      "object": "Ziwei Wang",
+      "period": "LoopEngine；arXiv:2612.06147",
+      "status": "verified",
+      "sources": [
+        "S54"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "subject_id": "person:bofang-jia",
+      "object_id": "person:ziwei-wang-ntu"
     }
   ],
   "pending": [
@@ -2224,6 +2686,53 @@
       ],
       "first_seen": "2026-12-04",
       "last_verified": "2026-12-04"
+    },
+    {
+      "id": "arxiv:2609.36107",
+      "title": "SCOUT",
+      "first_published": "2026-09-28",
+      "version": "v1",
+      "kind": "historical_backfill",
+      "venue": "CoRL 2026（作者项目页及arXiv接收说明）",
+      "authors_focus": [
+        "Yishu Li",
+        "Liyuan Geng",
+        "Xinyi Mao",
+        "Amber Li",
+        "David Held"
+      ],
+      "affiliation_scope": "论文署名CMU与清华；不将Yishu现Berkeley身份倒推为该论文署名。前三位共同一作。",
+      "summary": "共享belief latent耦合策略与前向动力学，测试时依据实际动作后果更新latent。六项仿真操作与偏心杆抓取/推动真机；本次未摘录定量基线。",
+      "sources": [
+        "S50",
+        "S51"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05"
+    },
+    {
+      "id": "arxiv:2612.06147",
+      "title": "LoopEngine",
+      "first_published": "2026-12-03",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Bofang Jia",
+        "Ziwei Wang"
+      ],
+      "affiliation_scope": "作者署名涉及NTU、复旦、北邮、NUS、清华、GigaAI；两人为共同作者，不推定师生。",
+      "summary": "先对成功rollout自模仿，再用跨轮次二元任务结果相对反馈训练，不额外学习价值模型，重复部署。",
+      "baseline": "π₀.₅ SFT",
+      "baseline_value": 95.6,
+      "result_value": 99.7,
+      "delta_percentage_points": 4.1,
+      "protocol": "Table 1 LIBERO四套件40任务仿真平均；仅成功轨迹98.8%，相对+0.9个百分点；外部在线RL比较非同预算。",
+      "sources": [
+        "S54"
+      ],
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05"
     }
   ],
   "sources": [
@@ -2658,6 +3167,87 @@
       "evidence": "博士导师李飞飞、学历、DeepMind任职、仿真研究",
       "checked_at": "2026-12-04",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S49",
+      "title": "Yishu Li 本人主页",
+      "url": "https://liy1shu.github.io/",
+      "published": "现行主页；2026-09-04动态",
+      "evidence": "Berkeley博士在读、Levine指导；清华双学位、CMU硕士及研究合作",
+      "checked_at": "2026-12-05",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S50",
+      "title": "SCOUT 原始项目页",
+      "url": "https://liy1shu.github.io/SCOUT/",
+      "published": "CoRL 2026",
+      "evidence": "共同一作、署名机构、方法与真机任务",
+      "checked_at": "2026-12-05",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S51",
+      "title": "SCOUT arXiv 原始记录",
+      "url": "https://arxiv.org/abs/2609.36107",
+      "published": "2026-09-28 v1",
+      "evidence": "预印本日期及CoRL接收说明、作者、方法",
+      "checked_at": "2026-12-05",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S52",
+      "title": "Ziwei Wang 本人主页",
+      "url": "https://ziweiwangthu.github.io/",
+      "published": "现行主页；含2026-12动态",
+      "evidence": "NTU任职、PINE主任、清华学历及CMU博士后",
+      "checked_at": "2026-12-05",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S53",
+      "title": "NTU PINE Lab 官方团队页",
+      "url": "https://pine-lab-ntu.github.io/team.html",
+      "published": "现行团队页",
+      "evidence": "Jiwen Lu博士指导、Changliu Liu博士后经历、PINE主任",
+      "checked_at": "2026-12-05",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S54",
+      "title": "LoopEngine 论文原文",
+      "url": "https://arxiv.org/html/2612.06147v1",
+      "published": "2026-12-03 v1",
+      "evidence": "作者、跨机构合作、Table 1仿真结果与评测口径",
+      "checked_at": "2026-12-05",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S55",
+      "title": "TU Darmstadt IAS Jan Peters 官方简介",
+      "url": "https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters",
+      "published": "现行简介",
+      "evidence": "TU教授、DFKI SAIROL负责人、USC训练及MPI历史任职",
+      "checked_at": "2026-12-05",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S56",
+      "title": "Jan Peters 官方CV",
+      "url": "https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters",
+      "published": "历史履历；含2007博士答辩",
+      "evidence": "学历、博士论文委员会；用于历史事实",
+      "checked_at": "2026-12-05",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S57",
+      "title": "FLEXOO 官方公告",
+      "url": "https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/",
+      "published": "2026-12-04",
+      "evidence": "Jan Peters加入FLEXOO任首席科学家；公告日期不等于入职起始日",
+      "checked_at": "2026-12-05",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -2680,6 +3270,16 @@
       "new_works": 0,
       "new_sources": 3,
       "description": "同一上游批次补录；两辅助人物节点升级为核心档案；无新论文重复入库。"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "daily_increment",
+      "new_core_profiles": 3,
+      "new_verified_relations": 14,
+      "new_pending_items": 0,
+      "new_works": 2,
+      "new_sources": 9,
+      "description": "历史补录Yishu Li、Ziwei Wang、Jan Peters教育及研究合作；SCOUT历史成果；新增近期LoopEngine及12月4日FLEXOO任命公告。三项来源仅可访问部分。"
     }
   ]
 }
