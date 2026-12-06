@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **20份核心人物档案、74条已证实关系、4项待核实记录、11项研究成果索引**。其中7项为历史代表成果或补录，4项为近期预印本；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入20份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **22份核心人物档案、84条已证实关系、3项待核实记录、15项研究成果索引**。其中9项为历史代表成果或补录，6项为近期预印本；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入22份完整人物档案。
 
 # 最近更新
+
+**2026年12月6日 增量核验**
+
+- 历史补录胡佳恒、Haoxuan Wang及Simple Recipe Works、TeV；升级Xiao—Song早期博士指导；新增Toccata、SIP及两组共著连接。LoopEngine去重，不重复计数。
+- 新增2份档案、9条新关系，另1条待核实升级为已证实；4项成果（2项历史补录、2项近期预印本）、8份新来源。累计22/84/3/15/65。
+- 截至2026-12-06三项任务第57/54/60期各返回12000字符，均截断；读取可访问部分并选取经核验线索，历史及未返回内容待补齐。 SIP原始arXiv直开失败，使用作者项目页及代码库；胡佳恒硕士导师未取得明确一手证据，不入师承边。
 
 **2026年12月5日 增量核验**
 
@@ -27,15 +33,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-05 第56期，可访问部分 | Yishu Li及SCOUT；历史MemE-WAM保留 |
-| 具身智能核心实验室每日介绍 | 2026-12-05 第53期，可访问部分 | Ziwei Wang及LoopEngine；历史SageVLA-D0保留 |
-| 国内外具身智能行业情报汇总 | 2026-12-05 第59期，可访问部分 | Jan Peters任职公告；历史LongContextVLA保留 |
+| 具身智能领域人物工作经历介绍 | 2026-12-06 第57期，可访问部分 | 胡佳恒、Haoxuan Wang与历史成果 |
+| 具身智能核心实验室每日介绍 | 2026-12-06 第54期，可访问部分 | Toccata |
+| 国内外具身智能行业情报汇总 | 2026-12-06 第60期，可访问部分 | SIP；LoopEngine去重 |
 
-**历史覆盖范围：** 截至2026年12月5日已读取第56/53/59期可访问部分，三项均有截断；既往所有期数及当期未返回部分尚未全量回填。本库从2026年12月4日建立独立去重基线；旧资料标为“历史补录”，不会算成当日新成果。
+**历史覆盖范围：** 截至2026-12-06三项任务第57/54/60期各返回12000字符，均截断；读取可访问部分并选取经核验线索，历史及未返回内容待补齐。 本库从2026年12月4日建立独立去重基线。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–5日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–6日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -47,6 +53,8 @@
 | Karol Hausman | 华沙理工机电本硕 2012；TUM 机器人硕士 2013，导师 Daniel Cremers；USC 博士 2018，导师 Gaurav Sukhatme。 | USC RESL 为博士训练背景；通用机器人技能与决策基础模型。 | Physical Intelligence 联合创办人；Google DeepMind 与 Stanford Adjunct Professor 在本人主页中列为创业前经历。 | [S07](https://karolhausman.github.io/cv.pdf) [S08](https://karolhausman.github.io/) |
 | Yishu Li | 清华计算机工学与统计学理学双学位；CMU Robotics 硕士；UC Berkeley 计算机博士在读，由 Sergey Levine 指导。 | 研究交互历史驱动的机器人操作与快速在线适应；CMU阶段与 David Held 合作，清华阶段与 Li Yi、Yongjin Liu 合作（不据此认定正式导师）。 | 企业任职未核实。 | [S49](https://liy1shu.github.io/) [S50](https://liy1shu.github.io/SCOUT/) [S51](https://arxiv.org/abs/2609.36107) |
 | Jan Peters | Hagen 计算机 Diplom 2000；TUM 电气工程 Diplom（CV与简介年份有差异，暂不定年）；USC计算机与航空航天/机械硕士，计算机博士2007。论文委员会含 Stefan Schaal、Gaurav Sukhatme、Firdaus Udwadia、Chris Atkeson。 | 2011起TU Darmstadt IAS教授；2022起DFKI SAIROL负责人；此前MPI机器人学习研究组领导经历。研究机器人技能学习与强化学习。 | FLEXOO于2026-12-04公告其加入任首席科学家；具体生效日未公开。 | [S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) [S56](https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters) [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) |
+| 胡佳恒 Jiaheng Hu | Columbia计算机本科；CMU机器人硕士；UT Austin计算机博士在读，Peter Stone与Roberto Martín-Martín联合指导。 | 机器人学习、强化学习与通用策略持续自改进。 | 2026-05起Amazon FAR研究实习；曾在Google DeepMind、Allen AI实习，具体起止未核。 | [S59](https://jiahenghu.github.io/) [S60](https://arxiv.org/abs/2603.11653) |
+| Haoxuan Wang | 上海交大本科2020、硕士2023，硕士阶段严骏驰指导；2023-09起IIT博士阶段，2024-12转UIC，博士导师Yan Yan；仍在读。 | 机器学习效率、3D视觉与机器人策略执行；Caltech及UCLA曾开展研究合作。 | Cisco Research研究实习：2025-05至08、2026-06起，结束时间未公开。 | [S61](https://hatchetproject.github.io/) [S62](https://arxiv.org/abs/2609.39038) |
 
 ## 视觉与操作
 
@@ -54,7 +62,7 @@
 | --- | --- | --- | --- | --- |
 | 李飞飞 Fei-Fei Li | Princeton 物理学士 1999；Caltech EE 硕士 2003、博士 2005；主要导师 Pietro Perona，次要导师 Christof Koch。 | Stanford SVL 页面列 Sequoia Professor；视觉识别、机器人学习与空间智能。 | World Labs 联合创始人及原 CEO；2026-11-16 官方公告加入 AMD，任执行副总裁兼首席科学家。 | [S09](https://cap.stanford.edu/profiles/viewCV?facultyId=15052&name=Fei-Fei+Li) [S10](https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs) [S39](https://svl.stanford.edu/people/) [S45](https://www.amd.com/en/corporate/leadership/fei-fei-li.html) |
 | Silvio Savarese | Naples Federico II 电气工程 Laurea 1998；Caltech 硕士 2001、博士 2005；博士导师 Pietro Perona。 | Stanford SVL 列 Adjunct Professor；历史上为 Stanford 终身副教授。视觉、机器人感知、生成式与智能体 AI。 | Salesforce AI Research 执行副总裁兼首席科学家。 | [S12](https://cvgl.stanford.edu/silvio/) [S13](https://www.salesforce.com/blog/author/silvio-savarese/) [S38](https://thesis.caltech.edu/2002/) [S39](https://svl.stanford.edu/people/) |
-| Shuran Song | HKUST 计算机 BEng 2013；Princeton 计算机博士；Thomas Funkhouser 博士指导。早期指导线索另列待核实。 | Stanford EE 副教授；REAL Lab。机器人感知、交互学习与操作；此前在 Columbia 任教。 | 已证实学生迟宬创业 Sunday；未据此为 Song 添加公司任职。 | [S14](https://shurans.github.io/) [S15](https://students.dartmouth.edu/surfd/events/event?event=50261) [S20](https://www.sunday.ai/company) [S43](https://engineering.stanford.edu/people/shuran-song) |
+| Shuran Song | HKUST计算机BEng 2013；Princeton博士2018；2015-04官方新闻列Jianxiong Xiao为当时导师，毕业生名单列Thomas Funkhouser为导师；转换时间未公开。 | Stanford EE 副教授；REAL Lab。机器人感知、交互学习与操作；此前在 Columbia 任教。 | 已证实学生迟宬创业 Sunday；未据此为 Song 添加公司任职。 | [S14](https://shurans.github.io/) [S15](https://students.dartmouth.edu/surfd/events/event?event=50261) [S20](https://www.sunday.ai/company) [S43](https://engineering.stanford.edu/people/shuran-song) [S41](https://www.cs.princeton.edu/news/shuran-song-wins-facebook-fellowship) [S58](https://www.cs.princeton.edu/people/gradalumni?page=16) |
 | Yuke Zhu | 浙江大学与 Simon Fraser 双学士 2013；Stanford 硕士 2015、博士 2019；Fei-Fei Li 与 Savarese 共同指导。 | UT Austin CS 副教授、RPL 主任。机器人感知与决策、通用自主性。 | NVIDIA Research Director and Distinguished Research Scientist；与 Jim Fan 共同领导 GEAR。 | [S16](https://yukezhu.me/documents/yukez.pdf) [S17](https://yukezhu.me/) [S18](https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/ece-seminar-series/spring-2019-seminars) [S37](https://research.nvidia.com/labs/gear/) |
 | Tony Z. Zhao | Berkeley EECS 本科 2021；本科研究指导 Levine、Dan Klein；Stanford 博士阶段由 Finn 指导，2024 退出项目，非博士毕业。 | ALOHA、ACT、Mobile ALOHA 的历史学术作者；不沿用旧主页的在读标签。 | Sunday 联合创始人兼 CEO；与迟宬共同创业。 | [S19](https://tonyzhaozh.github.io/) [S20](https://www.sunday.ai/company) |
 | 迟宬 Cheng Chi | Michigan 计算机学士；Columbia 计算机博士，导师 Shuran Song；曾为 Stanford SNF。 | Diffusion Policy、UMI；视觉运动策略与机器人数据采集。 | Sunday 联合创始人兼 CTO；与 Tony Zhao 共同创业。 | [S20](https://www.sunday.ai/company) [S21](https://cheng-chi.github.io/) [S32](https://diffusion-policy.cs.columbia.edu/) [S33](https://umi-gripper.github.io/) |
@@ -115,7 +123,8 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-  TF["Thomas Funkhouser"] -->|"博士指导"| SH["Shuran Song"]
+  XX["Jianxiong Xiao"] -->|"2015年博士早期指导"| SH["Shuran Song"]
+  TF["Thomas Funkhouser"] -->|"博士指导；2018毕业"| SH
   SH -->|"博士指导"| CC["迟宬 Cheng Chi"]
   CF["Chelsea Finn"] -->|"博士阶段指导"| TZ["Tony Zhao"]
   CC -->|"共同作者"| DP["Diffusion Policy 与 UMI"]
@@ -124,7 +133,7 @@ flowchart TD
   TZ -->|"联合创始人兼CEO"| SUN
 ```
 
-图中关系证据：[S15](https://students.dartmouth.edu/surfd/events/event?event=50261) [S19](https://tonyzhaozh.github.io/) [S20](https://www.sunday.ai/company) [S21](https://cheng-chi.github.io/) [S32](https://diffusion-policy.cs.columbia.edu/) [S33](https://umi-gripper.github.io/)。
+图中关系证据：[S41](https://www.cs.princeton.edu/news/shuran-song-wins-facebook-fellowship) [S58](https://www.cs.princeton.edu/people/gradalumni?page=16) [S15](https://students.dartmouth.edu/surfd/events/event?event=50261) [S19](https://tonyzhaozh.github.io/) [S20](https://www.sunday.ai/company) [S21](https://cheng-chi.github.io/) [S32](https://diffusion-policy.cs.columbia.edu/) [S33](https://umi-gripper.github.io/)。
 
 ## 国内团队与国际师承
 
@@ -195,6 +204,21 @@ flowchart TD
 
 证据：[S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) [S56](https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters) [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/)。
 
+## 持续学习与时序验证
+
+```mermaid
+flowchart TD
+  PS["Peter Stone"] -->|"博士共同指导"| JH["胡佳恒"]
+  RM["Roberto Martín-Martín"] -->|"博士共同指导"| JH
+  JH -->|"研究实习"| FAR["Amazon FAR"]
+  JY["严骏驰"] -->|"硕士指导"| HW["Haoxuan Wang"]
+  YY["Yan Yan"] -->|"博士指导"| HW
+  HW -->|"研究实习"| CR["Cisco Research"]
+  HW ---|"TeV共著"| BZ["Bolei Zhou"]
+```
+
+证据：[S59](https://jiahenghu.github.io/) [S61](https://hatchetproject.github.io/) [S62](https://arxiv.org/abs/2609.39038)。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -210,6 +234,7 @@ flowchart TD
 | 仿真与长时序家庭操作 | 李飞飞、Cem Gokmen、Google DeepMind | 高校仿真研究人才进入企业研发；具体项目贡献与学位指导分别记录。 |
 | 测试时适应与部署后训练 | Yishu Li、David Held、Ziwei Wang、Bofang Jia | 分别从动态信念更新和部署轨迹后训练切入，属于研究路线分析，不代表共同实验室。[S50](https://liy1shu.github.io/SCOUT/) [S54](https://arxiv.org/html/2612.06147v1) |
 | 强化学习与触觉产业 | Jan Peters、TU Darmstadt IAS、DFKI SAIROL、FLEXOO | 学术机器人学习与接触信息产业研发的交叉；任职关系有公告，不推断产业技术贡献。[S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) |
+| 持续RL与时序验证 | 胡佳恒、Haoxuan Wang | 训练期持续适应与推理期候选验证分别建模；研究主题归纳，不代表同组。 [S60](https://arxiv.org/abs/2603.11653) [S62](https://arxiv.org/abs/2609.39038) |
 
 # 研究成果索引
 
@@ -221,6 +246,8 @@ flowchart TD
 | SageVLA-D0；2026-12-01；预印本 | Weinan Zhang、Shiquan Wang、Cewu Lu。上海人工智能实验室 Physical Intelligence Team；论文项目贡献角色，不推定所有作者的劳动关系。 | 10Hz任务规划加40Hz力反馈修正；加入接触感知System 0。 Baseline：System 1 45.71% → 85.71%，+40.00个百分点。六项真机任务、七种设置；增加模块与力反馈，非等传感信息比较；Table 1。 | [S35](https://arxiv.org/html/2612.02556v1) |
 | LongContextVLA；2026-12-02；预印本 | Ji Woong Kim、Ke Wang、Chelsea Finn。Stanford；Kim与Ke Wang共同一作；不推断师承。 | 在Qwen3.5-4B上加入历史事件推理监督、缓存与并行分组解码。 Baseline：SimpleMemVLA 44.4% → 74.4%，+30.0个百分点。三种真机测试条件各30次：五/六次换杯及抽屉归位；不混入仿真或独立延迟测试。 | [S36](https://arxiv.org/html/2612.03534v1) |
 | LoopEngine；2026-12-03；预印本 | Bofang Jia、Ziwei Wang；NTU、复旦、北邮、NUS、清华、GigaAI署名合作。 | 成功rollout自模仿与跨轮次二元结果相对反馈；LIBERO四套件40任务仿真平均：π₀.₅ SFT 95.6% → 99.7%（+4.1pp），仅成功轨迹98.8%（+0.9pp）；外部在线RL不等预算。 | [S54](https://arxiv.org/html/2612.06147v1) |
+| Toccata；2026-12-03；arXiv预印本 | Tianhao Zang、Wei Zhang | 物体条件接触力矩世界模型与接触前距离引导；通过梯度训练灵巧手策略。 Baseline：PPO 46.4% → 52.1%（+5.7pp）；Hard-50双手跟踪仿真，PPO三seed、Toccata五seed；约一半计算；四舍五入差值。 | [S63](https://arxiv.org/abs/2612.06199) |
+| SIP；2026-12-03；arXiv预印本；官方项目和代码12-03发布 | Bofang Jia、Ziwei Wang | 成功rollout的想象未来作为flow-matching监督，冻结动作专家；项目负责人Jia、通讯Wang，不推断师承。 Baseline：Long-WAM 63.75% → 85%（+21.25pp）；双臂AgileX PiPER标准条件四任务各20次；官方项目页；12-04代码修正LIBERO-Plus默认步数预算。 | [S64](https://bofangjia.github.io/SIP/) [S65](https://github.com/BofangJia/SIP) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -235,10 +262,12 @@ flowchart TD
 | UMI；RSS 2024 | 迟宬 Cheng Chi、Shuran Song | 手持夹爪示教与可部署策略接口；Tony Zhao 不在该论文作者表。 | [S33](https://umi-gripper.github.io/) |
 | Robot Parkour Learning；CoRL 2023 | 赵行 Hang Zhao、Chelsea Finn | 视觉四足跑酷策略与仿真到真实迁移；建立论文共著连接。 | [S30](https://robot-parkour.github.io/) |
 | SCOUT；CoRL 2026；arXiv 2026-09-28 | Yishu Li、Liyuan Geng、Xinyi Mao共同一作；Amber Li、David Held；CMU与清华署名 | 共享belief latent连接策略与动力学，测试时根据动作后果更新latent；六项仿真操作及偏心杆抓取/推动真机。定量基线本次未摘录。 | [S50](https://liy1shu.github.io/SCOUT/) [S51](https://arxiv.org/abs/2609.36107) |
+| Simple Recipe Works；2026-03-12；RLC 2026（本人主页列示） | 胡佳恒 Jiaheng Hu、Jay Shim、Peter Stone、Roberto Martín-Martín | LoRA与on-policy RL顺序微调；libero-spatial表3：SFT消融29.9%，RL原版81.2%；不是新任务日发布。 Baseline：SFT消融 29.9% → 81.2%（+51.3pp）；libero-spatial表3；平均训练任务成功率。 | [S59](https://jiahenghu.github.io/) [S60](https://arxiv.org/abs/2603.11653) |
+| TeV；2026-09-30；arXiv预印本 | Haoxuan Wang、Wayne Wu、Yan Yan、Bolei Zhou | 历史观测-动作token、对比能量验证器及flow采样引导。 Baseline：同一π₀.₅基线 73.2% → 79.8%（+6.6pp）；LIBERO-Plus LIBERO10七类扰动、2519实例；表1；测试时采样通常M=4。 | [S62](https://arxiv.org/abs/2609.39038) |
 
 # 关系证据明细
 
-以下74条为截至2026年12月5日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下84条为截至2026年12月6日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -256,7 +285,7 @@ flowchart TD
 | Pietro Perona | 博士指导 | Silvio Savarese | 2005毕业 | [S38](https://thesis.caltech.edu/2002/) |
 | 李飞飞 Fei-Fei Li | 博士共同指导 | Yuke Zhu | 2015–2019 | [S09](https://cap.stanford.edu/profiles/viewCV?facultyId=15052&name=Fei-Fei+Li) [S18](https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/ece-seminar-series/spring-2019-seminars) |
 | Silvio Savarese | 博士共同指导 | Yuke Zhu | Stanford博士阶段 | [S18](https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/ece-seminar-series/spring-2019-seminars) |
-| Thomas Funkhouser | 博士指导 | Shuran Song | 2018-03 官方报告简介 | [S15](https://students.dartmouth.edu/surfd/events/event?event=50261) |
+| Thomas Funkhouser | 博士指导 | Shuran Song | Princeton博士阶段；2018毕业；起始日未公开 | [S15](https://students.dartmouth.edu/surfd/events/event?event=50261) [S58](https://www.cs.princeton.edu/people/gradalumni?page=16) |
 | Shuran Song | 博士指导 | 迟宬 Cheng Chi | 2021起的博士阶段 | [S20](https://www.sunday.ai/company) [S21](https://cheng-chi.github.io/) |
 | Chelsea Finn | 博士阶段指导 | Tony Z. Zhao | 2024退出博士项目之前 | [S19](https://tonyzhaozh.github.io/) [S20](https://www.sunday.ai/company) |
 | Sergey Levine | 本科研究指导 | Tony Z. Zhao | 至2021 | [S19](https://tonyzhaozh.github.io/) |
@@ -277,6 +306,11 @@ flowchart TD
 | Changliu Liu | 博士后指导 | Ziwei Wang | 博士毕业后、加入NTU前；CMU | [S53](https://pine-lab-ntu.github.io/team.html) |
 | Stefan Schaal | 博士论文委员会成员 | Jan Peters | USC；2007答辩；不等同正式导师身份 | [S56](https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters) |
 | Gaurav Sukhatme | 博士论文委员会成员 | Jan Peters | USC；2007答辩；不等同正式导师身份 | [S56](https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters) |
+| Jianxiong Xiao | 博士早期指导 | Shuran Song | 2015-04-01在读时；确切起止未公开 | [S41](https://www.cs.princeton.edu/news/shuran-song-wins-facebook-fellowship) |
+| Peter Stone | 博士共同指导 | 胡佳恒 Jiaheng Hu | UT Austin博士在读阶段 | [S59](https://jiahenghu.github.io/) |
+| Roberto Martín-Martín | 博士共同指导 | 胡佳恒 Jiaheng Hu | UT Austin博士在读阶段 | [S59](https://jiahenghu.github.io/) |
+| 严骏驰 Junchi Yan | 硕士指导 | Haoxuan Wang | 上海交大硕士2020-09至2023-03 | [S61](https://hatchetproject.github.io/) |
+| Yan Yan | 博士指导 | Haoxuan Wang | UIC博士阶段；2024-12转入 | [S61](https://hatchetproject.github.io/) |
 
 ## 学术机构、企业任职与创业
 
@@ -306,6 +340,8 @@ flowchart TD
 | Jan Peters | 教授 | TU Darmstadt IAS | 2011起 | [S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) |
 | Jan Peters | 研究部门负责人 | DFKI SAIROL | 2022起 | [S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) |
 | Jan Peters | 首席科学家 | FLEXOO | 2026-12-04公告；实际生效日未公开 | [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) |
+| 胡佳恒 Jiaheng Hu | 研究实习 | Amazon FAR | 2026-05起；结束未公开 | [S59](https://jiahenghu.github.io/) |
+| Haoxuan Wang | 研究实习 | Cisco Research | 2025-05至08；2026-06起第二段 | [S61](https://hatchetproject.github.io/) |
 
 ## 论文合作与项目角色
 
@@ -328,6 +364,9 @@ flowchart TD
 | Cewu Lu | 研究方向负责人 | SageVLA-D0 | 论文§10；2026-12-01 | [S35](https://arxiv.org/html/2612.02556v1) |
 | Yishu Li | 共同作者 | David Held | SCOUT；arXiv:2609.36107；CoRL2026 | [S50](https://liy1shu.github.io/SCOUT/) [S51](https://arxiv.org/abs/2609.36107) |
 | Bofang Jia | 共同作者 | Ziwei Wang | LoopEngine；arXiv:2612.06147 | [S54](https://arxiv.org/html/2612.06147v1) |
+| Haoxuan Wang | 共同作者 | Bolei Zhou | TeV；arXiv:2609.39038；论文项目共同指导不等同学位指导 | [S62](https://arxiv.org/abs/2609.39038) |
+| Bofang Jia | 共同作者 | Ziwei Wang | SIP；arXiv:2612.06153 | [S64](https://bofangjia.github.io/SIP/) [S65](https://github.com/BofangJia/SIP) |
+| Tianhao Zang | 共同作者 | Wei Zhang（Toccata作者） | Toccata；arXiv:2612.06199 | [S63](https://arxiv.org/abs/2612.06199) |
 
 # 待核实关系与字段
 
@@ -335,10 +374,11 @@ flowchart TD
 
 | 待核实对象 | 已有线索 | 补证条件 | 来源 |
 | --- | --- | --- | --- |
-| Jianxiong Xiao—Shuran Song：博士早期指导 | Princeton 2015-04-01 官方新闻检索正文有明确线索，但原页全文复开受限。 | 补到可回读原页、CV或学位材料，确认阶段和起止。 | [S41](https://www.cs.princeton.edu/news/shuran-song-wins-facebook-fellowship) |
 | EPIC 中 CASIA 博士生成员—王鹤：正式或联合导师 | EPIC 名册可证明成员归属；跨机构成员不等于正式博士导师关系。 | 具名学生主页、学位论文或院校导师名单。 | [S42](https://pku-epic.github.io/) |
 | 朱松纯—DMAI：2026当前经营职务 | 官方履历只确认2017创办。 | 企业现行管理层名单或近期正式任命。 | [S26](https://www.bigai.ai/song-chun-zhu/) |
 | 黄思远—TongProgram学生：具名联合博士指导 | 本人主页确认联合指导机制，但未逐一明确所有学生的正式导师。 | 学生本人或院校的具名指导证据。 | [S28](https://siyuanhuang.com/) |
+
+**已解决（2026-12-06）：** Xiao—Song早期博士指导从待核实升级，保留历史记录于JSON；转换时间未公开。[S41](https://www.cs.princeton.edu/news/shuran-song-wins-facebook-fellowship) [S58](https://www.cs.princeton.edu/people/gradalumni?page=16)。
 
 # 每日维护与存档
 
@@ -355,7 +395,7 @@ flowchart TD
 
 # 来源索引
 
-S01–S48核验日期为2026年12月4日；S49–S57核验日期为2026年12月5日。来源时间是发布或材料版本时间，不等于本次核验日期。旧CV不支持现任判断；S41仅支持待核实线索。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -399,7 +439,7 @@ S01–S48核验日期为2026年12月4日；S49–S57核验日期为2026年12月5
 | [S38 Caltech 学位论文库](https://thesis.caltech.edu/2002/) | 2005 | Savarese 博士及 Perona 导师 |
 | [S39 Stanford SVL 人员页](https://svl.stanford.edu/people/) | 现行人员页 | 李飞飞与 Savarese 学术归属 |
 | [S40 Berkeley RDI 2026 活动页](https://rdi.berkeley.edu/events/agentic-ai-summit-2026) | 2026-08-01 至 02 | Levine 为 PI 联合创办人 |
-| [S41 Princeton Song 获奖新闻](https://www.cs.princeton.edu/news/shuran-song-wins-facebook-fellowship) | 2015-04-01 | 早期 Xiao 指导线索；原页全文尚待补核 |
+| [S41 Princeton Song 获奖新闻](https://www.cs.princeton.edu/news/shuran-song-wins-facebook-fellowship) | 2015-04-01 | 2015-04-01官方新闻明确列二年级博士生Song由Xiao指导；起止日未公开 |
 | [S42 EPIC 官方人员页](https://pku-epic.github.io/) | 现行人员页 | CASIA 等跨机构成员，不能直接推出正式导师 |
 | [S43 Stanford Engineering Song 简介](https://engineering.stanford.edu/people/shuran-song) | 现行简介 | HKUST 本科、Princeton 博士；页首现职与旧 Bio 不同步 |
 | [S44 Finn 本人主页](https://ai.stanford.edu/~cbfinn/) | 现行主页 | IRIS、Stanford 职位、研究方向 |
@@ -416,3 +456,11 @@ S01–S48核验日期为2026年12月4日；S49–S57核验日期为2026年12月5
 | [S55 TU Darmstadt IAS Jan Peters 官方简介](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) | 现行简介 | TU教授、DFKI SAIROL负责人、USC训练及MPI历史任职 |
 | [S56 Jan Peters 官方CV](https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters) | 历史履历；含2007博士答辩 | 学历、博士论文委员会；用于历史事实 |
 | [S57 FLEXOO 官方公告](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) | 2026-12-04 | Jan Peters加入FLEXOO任首席科学家；公告日期不等于入职起始日 |
+| [S58 Princeton 官方毕业生名单](https://www.cs.princeton.edu/people/gradalumni?page=16) | 2018届条目；页面未署更新日 | Song博士2018、Funkhouser导师 |
+| [S59 胡佳恒本人主页](https://jiahenghu.github.io/) | 含2026-06动态 | 博士联合指导、教育、Amazon FAR实习及研究方向 |
+| [S60 Simple Recipe Works 原始论文](https://arxiv.org/abs/2603.11653) | 2026-03-12 | 持续RL实验、作者及表3 |
+| [S61 Haoxuan Wang 本人主页](https://hatchetproject.github.io/) | 含2026-06动态 | 学历、博士及硕士指导、Cisco实习 |
+| [S62 TeV 原始论文](https://arxiv.org/abs/2609.39038) | 2026-09-30 | 作者、项目共同指导、表1 |
+| [S63 Toccata 原始论文](https://arxiv.org/abs/2612.06199) | 2026-12-03 | 作者、接触梯度及Hard-50实验 |
+| [S64 SIP 官方项目页](https://bofangjia.github.io/SIP/) | 2026-12-03提交；2026-12-04公开 | 作者、真机及仿真结果 |
+| [S65 SIP 官方代码库](https://github.com/BofangJia/SIP) | 2026-12-03发布；12-04修正 | 作者角色、评测预算修正、方法 |
