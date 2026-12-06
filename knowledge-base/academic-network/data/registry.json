@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 20,
-    "verified_relations": 74,
-    "pending_items": 4,
-    "works": 11,
-    "source_references": 57,
-    "history_scope": "2026-12-04独立基线；截至2026-12-05读取三项任务第56/53/59期可访问部分，均有截断；历史及未返回部分尚待补齐。"
+    "core_profiles": 22,
+    "verified_relations": 84,
+    "pending_items": 3,
+    "works": 15,
+    "source_references": 65,
+    "history_scope": "2026-12-04独立基线；截至2026-12-06三项任务第57/54/60期各返回12000字符，均截断；读取可访问部分并选取经核验线索，历史及未返回内容待补齐。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -920,6 +920,155 @@
       "sources": [
         "S57"
       ]
+    },
+    {
+      "id": "person:jianxiong-xiao",
+      "type": "person",
+      "name": "Jianxiong Xiao",
+      "aliases": [
+        "Jianxiong Xiao"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据；同名须消歧",
+      "sources": [
+        "S41"
+      ]
+    },
+    {
+      "id": "person:jiaheng-hu",
+      "type": "person",
+      "name": "胡佳恒 Jiaheng Hu",
+      "aliases": [
+        "胡佳恒 Jiaheng Hu"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://jiahenghu.github.io/",
+      "sources": [
+        "S59",
+        "S60"
+      ]
+    },
+    {
+      "id": "person:peter-stone",
+      "type": "person",
+      "name": "Peter Stone",
+      "aliases": [
+        "Peter Stone"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据；同名须消歧",
+      "sources": [
+        "S59",
+        "S60"
+      ]
+    },
+    {
+      "id": "person:roberto-martin-martin",
+      "type": "person",
+      "name": "Roberto Martín-Martín",
+      "aliases": [
+        "Roberto Martín-Martín"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据；同名须消歧",
+      "sources": [
+        "S59",
+        "S60"
+      ]
+    },
+    {
+      "id": "person:haoxuan-wang-uic",
+      "type": "person",
+      "name": "Haoxuan Wang",
+      "aliases": [
+        "Haoxuan Wang"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://hatchetproject.github.io/",
+      "sources": [
+        "S61",
+        "S62"
+      ]
+    },
+    {
+      "id": "person:yan-yan-uic",
+      "type": "person",
+      "name": "Yan Yan",
+      "aliases": [
+        "Yan Yan"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据；同名须消歧",
+      "sources": [
+        "S61",
+        "S62"
+      ]
+    },
+    {
+      "id": "person:junchi-yan",
+      "type": "person",
+      "name": "严骏驰 Junchi Yan",
+      "aliases": [
+        "严骏驰 Junchi Yan"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据；同名须消歧",
+      "sources": [
+        "S61"
+      ]
+    },
+    {
+      "id": "person:bolei-zhou",
+      "type": "person",
+      "name": "Bolei Zhou",
+      "aliases": [
+        "Bolei Zhou"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据；同名须消歧",
+      "sources": [
+        "S61",
+        "S62"
+      ]
+    },
+    {
+      "id": "organization:cisco-research",
+      "type": "organization",
+      "name": "Cisco Research",
+      "aliases": [
+        "Cisco Research"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据；同名须消歧",
+      "sources": [
+        "S61"
+      ]
+    },
+    {
+      "id": "person:tianhao-zang",
+      "type": "person",
+      "name": "Tianhao Zang",
+      "aliases": [
+        "Tianhao Zang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据；同名须消歧",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "person:wei-zhang-toccata",
+      "type": "person",
+      "name": "Wei Zhang（Toccata作者）",
+      "aliases": [
+        "Wei Zhang（Toccata作者）"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据；同名须消歧",
+      "sources": [
+        "S63"
+      ]
     }
   ],
   "profiles": [
@@ -1051,16 +1200,18 @@
       "name": "Shuran Song",
       "group": "视觉与操作",
       "home": "https://shurans.github.io/",
-      "education": "HKUST 计算机 BEng 2013；Princeton 计算机博士；Thomas Funkhouser 博士指导。早期指导线索另列待核实。",
+      "education": "HKUST计算机BEng 2013；Princeton博士2018；2015-04官方新闻列Jianxiong Xiao为当时导师，毕业生名单列Thomas Funkhouser为导师；转换时间未公开。",
       "academic": "Stanford EE 副教授；REAL Lab。机器人感知、交互学习与操作；此前在 Columbia 任教。",
       "industry": "已证实学生迟宬创业 Sunday；未据此为 Song 添加公司任职。",
       "sources": [
         "S14",
         "S15",
         "S20",
-        "S43"
+        "S43",
+        "S41",
+        "S58"
       ],
-      "checked_at": "2026-12-04",
+      "checked_at": "2026-12-06",
       "first_seen": "2026-12-04",
       "profile_status": "core",
       "aliases": [
@@ -1326,6 +1477,44 @@
       "aliases": [
         "Jan Peters"
       ]
+    },
+    {
+      "id": "jiaheng-hu",
+      "name": "胡佳恒 Jiaheng Hu",
+      "group": "机器人学习",
+      "home": "https://jiahenghu.github.io/",
+      "education": "Columbia计算机本科；CMU机器人硕士；UT Austin计算机博士在读，Peter Stone与Roberto Martín-Martín联合指导。",
+      "academic": "机器人学习、强化学习与通用策略持续自改进。",
+      "industry": "2026-05起Amazon FAR研究实习；曾在Google DeepMind、Allen AI实习，具体起止未核。",
+      "sources": [
+        "S59",
+        "S60"
+      ],
+      "checked_at": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "profile_status": "core",
+      "aliases": [
+        "胡佳恒 Jiaheng Hu"
+      ]
+    },
+    {
+      "id": "haoxuan-wang-uic",
+      "name": "Haoxuan Wang",
+      "group": "机器人学习",
+      "home": "https://hatchetproject.github.io/",
+      "education": "上海交大本科2020、硕士2023，硕士阶段严骏驰指导；2023-09起IIT博士阶段，2024-12转UIC，博士导师Yan Yan；仍在读。",
+      "academic": "机器学习效率、3D视觉与机器人策略执行；Caltech及UCLA曾开展研究合作。",
+      "industry": "Cisco Research研究实习：2025-05至08、2026-06起，结束时间未公开。",
+      "sources": [
+        "S61",
+        "S62"
+      ],
+      "checked_at": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "profile_status": "core",
+      "aliases": [
+        "Haoxuan Wang"
+      ]
     }
   ],
   "relations": [
@@ -1511,17 +1700,18 @@
       "object_id": "person:yuke-zhu"
     },
     {
-      "key": "Thomas Funkhouser|博士指导|Shuran Song|2018-03 官方报告简介",
+      "key": "Thomas Funkhouser|博士指导|Shuran Song|Princeton博士阶段；2018毕业；起始日未公开",
       "subject": "Thomas Funkhouser",
       "relation": "博士指导",
       "object": "Shuran Song",
-      "period": "2018-03 官方报告简介",
+      "period": "Princeton博士阶段；2018毕业；起始日未公开",
       "status": "verified",
       "sources": [
-        "S15"
+        "S15",
+        "S58"
       ],
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-06",
       "subject_id": "person:thomas-funkhouser",
       "object_id": "person:shuran-song"
     },
@@ -2446,6 +2636,157 @@
       "last_verified": "2026-12-05",
       "subject_id": "person:bofang-jia",
       "object_id": "person:ziwei-wang-ntu"
+    },
+    {
+      "key": "Jianxiong Xiao|博士早期指导|Shuran Song|2015-04-01在读时；确切起止未公开",
+      "subject": "Jianxiong Xiao",
+      "relation": "博士早期指导",
+      "object": "Shuran Song",
+      "period": "2015-04-01在读时；确切起止未公开",
+      "status": "verified",
+      "sources": [
+        "S41"
+      ],
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-06",
+      "subject_id": "person:jianxiong-xiao",
+      "object_id": "person:shuran-song"
+    },
+    {
+      "key": "Peter Stone|博士共同指导|胡佳恒 Jiaheng Hu|UT Austin博士在读阶段",
+      "subject": "Peter Stone",
+      "relation": "博士共同指导",
+      "object": "胡佳恒 Jiaheng Hu",
+      "period": "UT Austin博士在读阶段",
+      "status": "verified",
+      "sources": [
+        "S59"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "subject_id": "person:peter-stone",
+      "object_id": "person:jiaheng-hu"
+    },
+    {
+      "key": "Roberto Martín-Martín|博士共同指导|胡佳恒 Jiaheng Hu|UT Austin博士在读阶段",
+      "subject": "Roberto Martín-Martín",
+      "relation": "博士共同指导",
+      "object": "胡佳恒 Jiaheng Hu",
+      "period": "UT Austin博士在读阶段",
+      "status": "verified",
+      "sources": [
+        "S59"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "subject_id": "person:roberto-martin-martin",
+      "object_id": "person:jiaheng-hu"
+    },
+    {
+      "key": "胡佳恒 Jiaheng Hu|研究实习|Amazon FAR|2026-05起；结束未公开",
+      "subject": "胡佳恒 Jiaheng Hu",
+      "relation": "研究实习",
+      "object": "Amazon FAR",
+      "period": "2026-05起；结束未公开",
+      "status": "verified",
+      "sources": [
+        "S59"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "subject_id": "person:jiaheng-hu",
+      "object_id": "organization:amazon-far"
+    },
+    {
+      "key": "严骏驰 Junchi Yan|硕士指导|Haoxuan Wang|上海交大硕士2020-09至2023-03",
+      "subject": "严骏驰 Junchi Yan",
+      "relation": "硕士指导",
+      "object": "Haoxuan Wang",
+      "period": "上海交大硕士2020-09至2023-03",
+      "status": "verified",
+      "sources": [
+        "S61"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "subject_id": "person:junchi-yan",
+      "object_id": "person:haoxuan-wang-uic"
+    },
+    {
+      "key": "Yan Yan|博士指导|Haoxuan Wang|UIC博士阶段；2024-12转入",
+      "subject": "Yan Yan",
+      "relation": "博士指导",
+      "object": "Haoxuan Wang",
+      "period": "UIC博士阶段；2024-12转入",
+      "status": "verified",
+      "sources": [
+        "S61"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "subject_id": "person:yan-yan-uic",
+      "object_id": "person:haoxuan-wang-uic"
+    },
+    {
+      "key": "Haoxuan Wang|研究实习|Cisco Research|2025-05至08；2026-06起第二段",
+      "subject": "Haoxuan Wang",
+      "relation": "研究实习",
+      "object": "Cisco Research",
+      "period": "2025-05至08；2026-06起第二段",
+      "status": "verified",
+      "sources": [
+        "S61"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "subject_id": "person:haoxuan-wang-uic",
+      "object_id": "organization:cisco-research"
+    },
+    {
+      "key": "Haoxuan Wang|共同作者|Bolei Zhou|TeV；arXiv:2609.39038；论文项目共同指导不等同学位指导",
+      "subject": "Haoxuan Wang",
+      "relation": "共同作者",
+      "object": "Bolei Zhou",
+      "period": "TeV；arXiv:2609.39038；论文项目共同指导不等同学位指导",
+      "status": "verified",
+      "sources": [
+        "S62"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "subject_id": "person:haoxuan-wang-uic",
+      "object_id": "person:bolei-zhou"
+    },
+    {
+      "key": "Bofang Jia|共同作者|Ziwei Wang|SIP；arXiv:2612.06153",
+      "subject": "Bofang Jia",
+      "relation": "共同作者",
+      "object": "Ziwei Wang",
+      "period": "SIP；arXiv:2612.06153",
+      "status": "verified",
+      "sources": [
+        "S64",
+        "S65"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "subject_id": "person:bofang-jia",
+      "object_id": "person:ziwei-wang-ntu"
+    },
+    {
+      "key": "Tianhao Zang|共同作者|Wei Zhang（Toccata作者）|Toccata；arXiv:2612.06199",
+      "subject": "Tianhao Zang",
+      "relation": "共同作者",
+      "object": "Wei Zhang（Toccata作者）",
+      "period": "Toccata；arXiv:2612.06199",
+      "status": "verified",
+      "sources": [
+        "S63"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "subject_id": "person:tianhao-zang",
+      "object_id": "person:wei-zhang-toccata"
     }
   ],
   "pending": [
@@ -2454,13 +2795,15 @@
       "subject": "Jianxiong Xiao",
       "relation": "博士早期指导",
       "object": "Shuran Song",
-      "evidence": "Princeton 2015-04-01 官方新闻检索正文有明确线索，但原页全文复开受限。",
-      "needed": "补到可回读原页、CV或学位材料，确认阶段和起止。",
+      "evidence": "Princeton 2015-04-01官方新闻全文确认当时导师；2018毕业名单列Funkhouser；导师变更确切时间未公开。",
+      "needed": "已确认2015年指导关系；确切转换日期仍未公开。",
       "sources": [
-        "S41"
+        "S41",
+        "S58"
       ],
-      "status": "pending",
-      "first_seen": "2026-12-04"
+      "status": "resolved",
+      "first_seen": "2026-12-04",
+      "resolved_at": "2026-12-06"
     },
     {
       "id": "epic-casia-advising",
@@ -2733,6 +3076,100 @@
       ],
       "first_seen": "2026-12-05",
       "last_verified": "2026-12-05"
+    },
+    {
+      "id": "arxiv:2603.11653",
+      "title": "Simple Recipe Works",
+      "first_published": "2026-03-12",
+      "kind": "historical_backfill",
+      "venue": "RLC 2026（本人主页列示）",
+      "authors_focus": [
+        "胡佳恒 Jiaheng Hu",
+        "Jay Shim",
+        "Peter Stone",
+        "Roberto Martín-Martín"
+      ],
+      "summary": "LoRA与on-policy RL顺序微调；libero-spatial表3：SFT消融29.9%，RL原版81.2%；不是新任务日发布。",
+      "baseline": "SFT消融",
+      "baseline_value": 29.9,
+      "result_value": 81.2,
+      "delta_percentage_points": 51.3,
+      "protocol": "libero-spatial表3；平均训练任务成功率",
+      "sources": [
+        "S59",
+        "S60"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "arxiv:2609.39038",
+      "title": "TeV",
+      "first_published": "2026-09-30",
+      "kind": "historical_backfill",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Haoxuan Wang",
+        "Wayne Wu",
+        "Yan Yan",
+        "Bolei Zhou"
+      ],
+      "summary": "历史观测-动作token、对比能量验证器及flow采样引导。",
+      "baseline": "同一π₀.₅基线",
+      "baseline_value": 73.2,
+      "result_value": 79.8,
+      "delta_percentage_points": 6.6,
+      "protocol": "LIBERO-Plus LIBERO10七类扰动、2519实例；表1；测试时采样通常M=4",
+      "sources": [
+        "S62"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "arxiv:2612.06199",
+      "title": "Toccata",
+      "first_published": "2026-12-03",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Tianhao Zang",
+        "Wei Zhang"
+      ],
+      "summary": "物体条件接触力矩世界模型与接触前距离引导；通过梯度训练灵巧手策略。",
+      "baseline": "PPO",
+      "baseline_value": 46.4,
+      "result_value": 52.1,
+      "delta_percentage_points": 5.7,
+      "protocol": "Hard-50双手跟踪仿真，PPO三seed、Toccata五seed；约一半计算；四舍五入差值",
+      "sources": [
+        "S63"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "arxiv:2612.06153",
+      "title": "SIP",
+      "first_published": "2026-12-03",
+      "kind": "recent",
+      "venue": "arXiv预印本；官方项目和代码12-03发布",
+      "authors_focus": [
+        "Bofang Jia",
+        "Ziwei Wang"
+      ],
+      "summary": "成功rollout的想象未来作为flow-matching监督，冻结动作专家；项目负责人Jia、通讯Wang，不推断师承。",
+      "baseline": "Long-WAM",
+      "baseline_value": 63.75,
+      "result_value": 85,
+      "delta_percentage_points": 21.25,
+      "protocol": "双臂AgileX PiPER标准条件四任务各20次；官方项目页；12-04代码修正LIBERO-Plus默认步数预算",
+      "sources": [
+        "S64",
+        "S65"
+      ],
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06"
     }
   ],
   "sources": [
@@ -3101,9 +3538,9 @@
       "title": "Princeton Song 获奖新闻",
       "url": "https://www.cs.princeton.edu/news/shuran-song-wins-facebook-fellowship",
       "published": "2015-04-01",
-      "evidence": "早期 Xiao 指导线索；原页全文尚待补核",
-      "checked_at": "2026-12-04",
-      "evidence_status": "pending_full_text"
+      "evidence": "2015-04-01官方新闻明确列二年级博士生Song由Xiao指导；起止日未公开",
+      "checked_at": "2026-12-06",
+      "evidence_status": "verified"
     },
     {
       "id": "S42",
@@ -3248,6 +3685,78 @@
       "evidence": "Jan Peters加入FLEXOO任首席科学家；公告日期不等于入职起始日",
       "checked_at": "2026-12-05",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S58",
+      "title": "Princeton 官方毕业生名单",
+      "url": "https://www.cs.princeton.edu/people/gradalumni?page=16",
+      "published": "2018届条目；页面未署更新日",
+      "evidence": "Song博士2018、Funkhouser导师",
+      "checked_at": "2026-12-06",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S59",
+      "title": "胡佳恒本人主页",
+      "url": "https://jiahenghu.github.io/",
+      "published": "含2026-06动态",
+      "evidence": "博士联合指导、教育、Amazon FAR实习及研究方向",
+      "checked_at": "2026-12-06",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S60",
+      "title": "Simple Recipe Works 原始论文",
+      "url": "https://arxiv.org/abs/2603.11653",
+      "published": "2026-03-12",
+      "evidence": "持续RL实验、作者及表3",
+      "checked_at": "2026-12-06",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S61",
+      "title": "Haoxuan Wang 本人主页",
+      "url": "https://hatchetproject.github.io/",
+      "published": "含2026-06动态",
+      "evidence": "学历、博士及硕士指导、Cisco实习",
+      "checked_at": "2026-12-06",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S62",
+      "title": "TeV 原始论文",
+      "url": "https://arxiv.org/abs/2609.39038",
+      "published": "2026-09-30",
+      "evidence": "作者、项目共同指导、表1",
+      "checked_at": "2026-12-06",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S63",
+      "title": "Toccata 原始论文",
+      "url": "https://arxiv.org/abs/2612.06199",
+      "published": "2026-12-03",
+      "evidence": "作者、接触梯度及Hard-50实验",
+      "checked_at": "2026-12-06",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S64",
+      "title": "SIP 官方项目页",
+      "url": "https://bofangjia.github.io/SIP/",
+      "published": "2026-12-03提交；2026-12-04公开",
+      "evidence": "作者、真机及仿真结果",
+      "checked_at": "2026-12-06",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S65",
+      "title": "SIP 官方代码库",
+      "url": "https://github.com/BofangJia/SIP",
+      "published": "2026-12-03发布；12-04修正",
+      "evidence": "作者角色、评测预算修正、方法",
+      "checked_at": "2026-12-06",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -3280,6 +3789,18 @@
       "new_works": 2,
       "new_sources": 9,
       "description": "历史补录Yishu Li、Ziwei Wang、Jan Peters教育及研究合作；SCOUT历史成果；新增近期LoopEngine及12月4日FLEXOO任命公告。三项来源仅可访问部分。"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 9,
+      "upgraded_pending_relations": 1,
+      "new_pending_items": 0,
+      "resolved_pending_items": 1,
+      "new_works": 4,
+      "new_sources": 8,
+      "description": "历史补录胡佳恒、Haoxuan Wang及Simple Recipe Works、TeV；升级Xiao—Song早期博士指导；新增Toccata、SIP及两组共著连接。LoopEngine去重，不重复计数。"
     }
   ]
 }
