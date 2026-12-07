@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 22,
-    "verified_relations": 84,
+    "core_profiles": 23,
+    "verified_relations": 93,
     "pending_items": 3,
-    "works": 15,
-    "source_references": 65,
-    "history_scope": "2026-12-04独立基线；截至2026-12-06三项任务第57/54/60期各返回12000字符，均截断；读取可访问部分并选取经核验线索，历史及未返回内容待补齐。"
+    "works": 19,
+    "source_references": 70,
+    "history_scope": "2026-12-04独立基线；截至2026-12-07三项任务第58/55/61期各返回12000字符，均截断；已比对前期运行标识并核验选取线索，未返回及未入库内容待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -1069,6 +1069,139 @@
       "sources": [
         "S63"
       ]
+    },
+    {
+      "id": "person:ying-wang-nyu",
+      "type": "person",
+      "name": "Ying Wang",
+      "aliases": [
+        "Ying Wang"
+      ],
+      "profile_level": "core",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S66",
+        "S67"
+      ]
+    },
+    {
+      "id": "person:mengye-ren",
+      "type": "person",
+      "name": "Mengye Ren",
+      "aliases": [
+        "Mengye Ren"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S66",
+        "S67"
+      ]
+    },
+    {
+      "id": "person:yann-lecun",
+      "type": "person",
+      "name": "Yann LeCun",
+      "aliases": [
+        "Yann LeCun"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S66",
+        "S67"
+      ]
+    },
+    {
+      "id": "organization:ami-labs",
+      "type": "organization",
+      "name": "AMI Labs",
+      "aliases": [
+        "AMI Labs"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S66"
+      ]
+    },
+    {
+      "id": "person:pengwei-zhang-finest",
+      "type": "person",
+      "name": "Pengwei Zhang",
+      "aliases": [
+        "Pengwei Zhang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "person:long-cheng-casia",
+      "type": "person",
+      "name": "Long Cheng",
+      "aliases": [
+        "Long Cheng"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "person:ce-hao",
+      "type": "person",
+      "name": "Ce Hao",
+      "aliases": [
+        "Ce Hao"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "person:junyang-shu",
+      "type": "person",
+      "name": "Junyang Shu",
+      "aliases": [
+        "Junyang Shu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S69"
+      ]
+    },
+    {
+      "id": "person:yongtao-wang-pku",
+      "type": "person",
+      "name": "Yongtao Wang",
+      "aliases": [
+        "Yongtao Wang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S69"
+      ]
+    },
+    {
+      "id": "work:far-1",
+      "type": "work",
+      "name": "FAR-1",
+      "aliases": [
+        "FAR-1"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S70"
+      ]
     }
   ],
   "profiles": [
@@ -1514,6 +1647,25 @@
       "profile_status": "core",
       "aliases": [
         "Haoxuan Wang"
+      ]
+    },
+    {
+      "id": "ying-wang-nyu",
+      "name": "Ying Wang",
+      "group": "机器人学习",
+      "home": "https://yingwangg.github.io/",
+      "education": "McGill 计算机科学、统计学及金融理学学士；NYU数据科学硕士；2024-09起NYU博士在读，与Mengye Ren、Yann LeCun开展世界模型研究。",
+      "academic": "NYU CILVR Lab；JEPA、潜在规划、测试时适应。主页称AdaJEPA获NeurIPS 2026 Continual World Models研讨会Spotlight及最佳论文亚军，奖项未独立核实。",
+      "industry": "2026年夏AMI Labs研究实习。",
+      "sources": [
+        "S66",
+        "S67"
+      ],
+      "checked_at": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "profile_status": "core",
+      "aliases": [
+        "Ying Wang"
       ]
     }
   ],
@@ -2787,6 +2939,141 @@
       "last_verified": "2026-12-06",
       "subject_id": "person:tianhao-zang",
       "object_id": "person:wei-zhang-toccata"
+    },
+    {
+      "key": "Mengye Ren|博士阶段研究指导|Ying Wang|2024-09起NYU博士阶段；正式共同导师登记未核实",
+      "subject": "Mengye Ren",
+      "relation": "博士阶段研究指导",
+      "object": "Ying Wang",
+      "period": "2024-09起NYU博士阶段；正式共同导师登记未核实",
+      "status": "verified",
+      "sources": [
+        "S66"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "subject_id": "person:mengye-ren",
+      "object_id": "person:ying-wang-nyu"
+    },
+    {
+      "key": "Yann LeCun|博士阶段研究指导|Ying Wang|2024-09起NYU博士阶段；正式共同导师登记未核实",
+      "subject": "Yann LeCun",
+      "relation": "博士阶段研究指导",
+      "object": "Ying Wang",
+      "period": "2024-09起NYU博士阶段；正式共同导师登记未核实",
+      "status": "verified",
+      "sources": [
+        "S66"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "subject_id": "person:yann-lecun",
+      "object_id": "person:ying-wang-nyu"
+    },
+    {
+      "key": "Ying Wang|研究实习|AMI Labs|2026年夏",
+      "subject": "Ying Wang",
+      "relation": "研究实习",
+      "object": "AMI Labs",
+      "period": "2026年夏",
+      "status": "verified",
+      "sources": [
+        "S66"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "subject_id": "person:ying-wang-nyu",
+      "object_id": "organization:ami-labs"
+    },
+    {
+      "key": "Ying Wang|共同作者|Mengye Ren|AdaJEPA；arXiv:2606.32026",
+      "subject": "Ying Wang",
+      "relation": "共同作者",
+      "object": "Mengye Ren",
+      "period": "AdaJEPA；arXiv:2606.32026",
+      "status": "verified",
+      "sources": [
+        "S67"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "subject_id": "person:ying-wang-nyu",
+      "object_id": "person:mengye-ren"
+    },
+    {
+      "key": "Ying Wang|共同作者|Yann LeCun|AdaJEPA；arXiv:2606.32026",
+      "subject": "Ying Wang",
+      "relation": "共同作者",
+      "object": "Yann LeCun",
+      "period": "AdaJEPA；arXiv:2606.32026",
+      "status": "verified",
+      "sources": [
+        "S67"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "subject_id": "person:ying-wang-nyu",
+      "object_id": "person:yann-lecun"
+    },
+    {
+      "key": "Long Cheng|共同通讯作者|Ce Hao|FINEST；arXiv:2612.04960",
+      "subject": "Long Cheng",
+      "relation": "共同通讯作者",
+      "object": "Ce Hao",
+      "period": "FINEST；arXiv:2612.04960",
+      "status": "verified",
+      "sources": [
+        "S68"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "subject_id": "person:long-cheng-casia",
+      "object_id": "person:ce-hao"
+    },
+    {
+      "key": "Pengwei Zhang|共同作者|Long Cheng|FINEST；arXiv:2612.04960",
+      "subject": "Pengwei Zhang",
+      "relation": "共同作者",
+      "object": "Long Cheng",
+      "period": "FINEST；arXiv:2612.04960",
+      "status": "verified",
+      "sources": [
+        "S68"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "subject_id": "person:pengwei-zhang-finest",
+      "object_id": "person:long-cheng-casia"
+    },
+    {
+      "key": "Junyang Shu|共同作者|Yongtao Wang|PSM；arXiv:2612.05151",
+      "subject": "Junyang Shu",
+      "relation": "共同作者",
+      "object": "Yongtao Wang",
+      "period": "PSM；arXiv:2612.05151",
+      "status": "verified",
+      "sources": [
+        "S69"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "subject_id": "person:junyang-shu",
+      "object_id": "person:yongtao-wang-pku"
+    },
+    {
+      "key": "Amazon FAR|发布技术报告|FAR-1|2026-12-04；FAR Technical Staff集体署名",
+      "subject": "Amazon FAR",
+      "relation": "发布技术报告",
+      "object": "FAR-1",
+      "period": "2026-12-04；FAR Technical Staff集体署名",
+      "status": "verified",
+      "sources": [
+        "S70"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "subject_id": "organization:amazon-far",
+      "object_id": "work:far-1"
     }
   ],
   "pending": [
@@ -3170,6 +3457,94 @@
       ],
       "first_seen": "2026-12-06",
       "last_verified": "2026-12-06"
+    },
+    {
+      "id": "arxiv:2606.32026",
+      "title": "AdaJEPA",
+      "first_published": "2026-06-30",
+      "kind": "historical_backfill",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Ying Wang",
+        "Oumayma Bounou",
+        "Yann LeCun",
+        "Mengye Ren"
+      ],
+      "summary": "MPC每次执行后用实际状态转移自监督更新潜在世界模型，再规划；冻结模型为对照，单次梯度更新可改善目标到达；未摘录具体数值。",
+      "sources": [
+        "S67"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "arxiv:2612.04960",
+      "title": "FINEST",
+      "first_published": "2026-12-03",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Pengwei Zhang",
+        "Long Cheng",
+        "Ce Hao"
+      ],
+      "affiliation_scope": "自动化所、国科大、中关村学院等署名；Long Cheng与Ce Hao共同通讯，不推定学位指导。",
+      "summary": "控制示教目标扰动形成探索性纠偏轨迹，并标准化腕部力矩传感。",
+      "baseline": "ACT direct demonstrations",
+      "baseline_value": 10.3,
+      "result_value": 68.4,
+      "delta_percentage_points": 58.1,
+      "protocol": "Table III十项仿真插入任务宏平均，三训练seed，每seed 100次评估；每任务每示教方式100条示教。",
+      "sources": [
+        "S68"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "arxiv:2612.05151",
+      "title": "PSM",
+      "first_published": "2026-12-03",
+      "kind": "recent",
+      "venue": "arXiv预印本；会议录用未独立核实",
+      "authors_focus": [
+        "Junyang Shu",
+        "Yongtao Wang"
+      ],
+      "affiliation_scope": "北大王选所、智源、VGI Labs署名；不推断导师关系。",
+      "summary": "固定容量记忆槽，按事件查询和keep/write/accumulate/forget门控学习记忆更新。",
+      "baseline": "Diffusion Policy",
+      "baseline_value": 5.8,
+      "result_value": 26.6,
+      "delta_percentage_points": 20.8,
+      "protocol": "RMBench九项仿真任务每项100次；DP基线沿用RMBench，Mem-0 39.2→48.2；三项真机Mem-0 19.2→27.5。",
+      "sources": [
+        "S69"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "report:far.amazon/FAR_1_tech_report.pdf",
+      "title": "FAR-1",
+      "first_published": "2026-12-04",
+      "kind": "recent",
+      "venue": "企业技术报告",
+      "authors_focus": [
+        "FAR Technical Staff"
+      ],
+      "affiliation_scope": "Amazon FAR集体署名，不指认Abbeel为个人作者。",
+      "summary": "62B机器人原生多模态模型，60B MoE；统一文本、图像、深度、掩码和动作；可选择快速或推理模式。",
+      "baseline": "SAM 3",
+      "baseline_value": 54.1,
+      "result_value": 58.1,
+      "metric": "SA-Co/Gold cgF1",
+      "protocol": "Table 1；FAR-1 thinking零样本，SAM 3为非零样本原论文结果；非等预算，非机器人操作成功率。",
+      "sources": [
+        "S70"
+      ],
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07"
     }
   ],
   "sources": [
@@ -3757,6 +4132,51 @@
       "evidence": "作者角色、评测预算修正、方法",
       "checked_at": "2026-12-06",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S66",
+      "title": "Ying Wang 本人主页",
+      "url": "https://yingwangg.github.io/",
+      "published": "现行主页；2026-12动态",
+      "evidence": "NYU博士在读、教育、Ren与LeCun指导及AMI Labs实习",
+      "checked_at": "2026-12-07",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S67",
+      "title": "AdaJEPA 原始论文",
+      "url": "https://arxiv.org/abs/2606.32026",
+      "published": "2026-06-30 v1",
+      "evidence": "作者、闭环测试时适应机制",
+      "checked_at": "2026-12-07",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S68",
+      "title": "FINEST 论文正文",
+      "url": "https://arxiv.org/html/2612.04960v1",
+      "published": "2026-12-03 v1",
+      "evidence": "作者署名、共同通讯作者、Table III比较",
+      "checked_at": "2026-12-07",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S69",
+      "title": "PSM 论文正文",
+      "url": "https://arxiv.org/html/2612.05151v1",
+      "published": "2026-12-03 v1",
+      "evidence": "作者、记忆机制、Table 1和3实验",
+      "checked_at": "2026-12-07",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S70",
+      "title": "Amazon FAR-1 官方技术报告",
+      "url": "https://far.amazon/FAR_1_tech_report.pdf",
+      "published": "2026-12-04",
+      "evidence": "集体署名、模型结构、Table 1感知评估",
+      "checked_at": "2026-12-07",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -3801,6 +4221,16 @@
       "new_works": 4,
       "new_sources": 8,
       "description": "历史补录胡佳恒、Haoxuan Wang及Simple Recipe Works、TeV；升级Xiao—Song早期博士指导；新增Toccata、SIP及两组共著连接。LoopEngine去重，不重复计数。"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "daily_increment",
+      "new_core_profiles": 1,
+      "new_verified_relations": 9,
+      "new_pending_items": 0,
+      "new_works": 4,
+      "new_sources": 5,
+      "description": "历史补录Ying Wang及AdaJEPA；新增FINEST、PSM、FAR-1三项近期成果。新增1份核心档案、9条关系、4项成果、5份来源；3项待核实不变。"
     }
   ]
 }
