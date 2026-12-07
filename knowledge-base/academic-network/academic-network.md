@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **22份核心人物档案、84条已证实关系、3项待核实记录、15项研究成果索引**。其中9项为历史代表成果或补录，6项为近期预印本；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入22份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **23份核心人物档案、93条已证实关系、3项待核实记录、19项研究成果索引**。其中10项为历史代表成果或补录，9项为近期成果（含企业技术报告）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入23份完整人物档案。
 
 # 最近更新
+
+**2026年12月7日 增量核验**
+
+- 历史补录Ying Wang及AdaJEPA；新增FINEST、PSM、FAR-1三项近期成果。新增1份核心档案、9条关系、4项成果、5份来源；3项待核实不变。
+- 截至2026-12-07三项任务第58/55/61期各返回12000字符，均截断；已比对前期运行标识并核验选取线索，未返回及未入库内容待回填。
+- FAR-1按企业集体署名存档，感知结果不能视为真机操作胜率；PSM录用、Ying Wang研讨会奖项及正式共同导师登记未独立核实。
 
 **2026年12月6日 增量核验**
 
@@ -33,15 +39,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-06 第57期，可访问部分 | 胡佳恒、Haoxuan Wang与历史成果 |
-| 具身智能核心实验室每日介绍 | 2026-12-06 第54期，可访问部分 | Toccata |
-| 国内外具身智能行业情报汇总 | 2026-12-06 第60期，可访问部分 | SIP；LoopEngine去重 |
+| 具身智能领域人物工作经历介绍 | 2026-12-07 第58期，可访问部分 | Ying Wang、AdaJEPA |
+| 具身智能核心实验室每日介绍 | 2026-12-07 第55期，可访问部分 | FINEST、PSM |
+| 国内外具身智能行业情报汇总 | 2026-12-07 第61期，可访问部分 | FAR-1 |
 
-**历史覆盖范围：** 截至2026-12-06三项任务第57/54/60期各返回12000字符，均截断；读取可访问部分并选取经核验线索，历史及未返回内容待补齐。 本库从2026年12月4日建立独立去重基线。
+**历史覆盖范围：** 截至2026-12-07三项任务第58/55/61期各返回12000字符，均截断；已比对前期运行标识并核验选取线索，未返回及未入库内容待回填。 本库从2026年12月4日建立独立去重基线。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–6日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–7日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -55,6 +61,7 @@
 | Jan Peters | Hagen 计算机 Diplom 2000；TUM 电气工程 Diplom（CV与简介年份有差异，暂不定年）；USC计算机与航空航天/机械硕士，计算机博士2007。论文委员会含 Stefan Schaal、Gaurav Sukhatme、Firdaus Udwadia、Chris Atkeson。 | 2011起TU Darmstadt IAS教授；2022起DFKI SAIROL负责人；此前MPI机器人学习研究组领导经历。研究机器人技能学习与强化学习。 | FLEXOO于2026-12-04公告其加入任首席科学家；具体生效日未公开。 | [S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) [S56](https://www.ias.informatik.tu-darmstadt.de/Member/CVJanPeters) [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) |
 | 胡佳恒 Jiaheng Hu | Columbia计算机本科；CMU机器人硕士；UT Austin计算机博士在读，Peter Stone与Roberto Martín-Martín联合指导。 | 机器人学习、强化学习与通用策略持续自改进。 | 2026-05起Amazon FAR研究实习；曾在Google DeepMind、Allen AI实习，具体起止未核。 | [S59](https://jiahenghu.github.io/) [S60](https://arxiv.org/abs/2603.11653) |
 | Haoxuan Wang | 上海交大本科2020、硕士2023，硕士阶段严骏驰指导；2023-09起IIT博士阶段，2024-12转UIC，博士导师Yan Yan；仍在读。 | 机器学习效率、3D视觉与机器人策略执行；Caltech及UCLA曾开展研究合作。 | Cisco Research研究实习：2025-05至08、2026-06起，结束时间未公开。 | [S61](https://hatchetproject.github.io/) [S62](https://arxiv.org/abs/2609.39038) |
+| Ying Wang | McGill 计算机科学、统计学及金融理学学士；NYU数据科学硕士；2024-09起NYU博士在读，与Mengye Ren、Yann LeCun开展世界模型研究。 | NYU CILVR Lab；JEPA、潜在规划、测试时适应。主页称AdaJEPA获NeurIPS 2026 Continual World Models研讨会Spotlight及最佳论文亚军，奖项未独立核实。 | 2026年夏AMI Labs研究实习。 | [S66](https://yingwangg.github.io/) [S67](https://arxiv.org/abs/2606.32026) |
 
 ## 视觉与操作
 
@@ -219,6 +226,17 @@ flowchart TD
 
 证据：[S59](https://jiahenghu.github.io/) [S61](https://hatchetproject.github.io/) [S62](https://arxiv.org/abs/2609.39038)。
 
+## NYU：自适应潜在世界模型
+
+```mermaid
+flowchart TD
+  MR["Mengye Ren"] -->|"博士阶段研究指导"| YW["Ying Wang"]
+  YL["Yann LeCun"] -->|"博士阶段研究指导"| YW
+  YW -->|"2026夏研究实习"| AMI["AMI Labs"]
+```
+
+证据：[S66](https://yingwangg.github.io/) [S67](https://arxiv.org/abs/2606.32026)。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -235,6 +253,7 @@ flowchart TD
 | 测试时适应与部署后训练 | Yishu Li、David Held、Ziwei Wang、Bofang Jia | 分别从动态信念更新和部署轨迹后训练切入，属于研究路线分析，不代表共同实验室。[S50](https://liy1shu.github.io/SCOUT/) [S54](https://arxiv.org/html/2612.06147v1) |
 | 强化学习与触觉产业 | Jan Peters、TU Darmstadt IAS、DFKI SAIROL、FLEXOO | 学术机器人学习与接触信息产业研发的交叉；任职关系有公告，不推断产业技术贡献。[S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) |
 | 持续RL与时序验证 | 胡佳恒、Haoxuan Wang | 训练期持续适应与推理期候选验证分别建模；研究主题归纳，不代表同组。 [S60](https://arxiv.org/abs/2603.11653) [S62](https://arxiv.org/abs/2609.39038) |
+| 潜在世界模型测试时适应（分析） | Ying Wang、Mengye Ren、Yann LeCun | 执行反馈用于潜在模型在线适应；与历史记忆方向有关，但不等同固定团队。[S67](https://arxiv.org/abs/2606.32026) |
 
 # 研究成果索引
 
@@ -248,6 +267,9 @@ flowchart TD
 | LoopEngine；2026-12-03；预印本 | Bofang Jia、Ziwei Wang；NTU、复旦、北邮、NUS、清华、GigaAI署名合作。 | 成功rollout自模仿与跨轮次二元结果相对反馈；LIBERO四套件40任务仿真平均：π₀.₅ SFT 95.6% → 99.7%（+4.1pp），仅成功轨迹98.8%（+0.9pp）；外部在线RL不等预算。 | [S54](https://arxiv.org/html/2612.06147v1) |
 | Toccata；2026-12-03；arXiv预印本 | Tianhao Zang、Wei Zhang | 物体条件接触力矩世界模型与接触前距离引导；通过梯度训练灵巧手策略。 Baseline：PPO 46.4% → 52.1%（+5.7pp）；Hard-50双手跟踪仿真，PPO三seed、Toccata五seed；约一半计算；四舍五入差值。 | [S63](https://arxiv.org/abs/2612.06199) |
 | SIP；2026-12-03；arXiv预印本；官方项目和代码12-03发布 | Bofang Jia、Ziwei Wang | 成功rollout的想象未来作为flow-matching监督，冻结动作专家；项目负责人Jia、通讯Wang，不推断师承。 Baseline：Long-WAM 63.75% → 85%（+21.25pp）；双臂AgileX PiPER标准条件四任务各20次；官方项目页；12-04代码修正LIBERO-Plus默认步数预算。 | [S64](https://bofangjia.github.io/SIP/) [S65](https://github.com/BofangJia/SIP) |
+| FINEST；2026-12-03；arXiv预印本 | Pengwei Zhang、Long Cheng、Ce Hao。自动化所、国科大、中关村学院等署名；Long Cheng与Ce Hao共同通讯，不推定学位指导。 | 控制示教目标扰动形成探索性纠偏轨迹，并标准化腕部力矩传感。 Baseline：ACT direct demonstrations 10.3 → 68.4%。Table III十项仿真插入任务宏平均，三训练seed，每seed 100次评估；每任务每示教方式100条示教。 | [S68](https://arxiv.org/html/2612.04960v1) |
+| PSM；2026-12-03；arXiv预印本；会议录用未独立核实 | Junyang Shu、Yongtao Wang。北大王选所、智源、VGI Labs署名；不推断导师关系。 | 固定容量记忆槽，按事件查询和keep/write/accumulate/forget门控学习记忆更新。 Baseline：Diffusion Policy 5.8 → 26.6%。RMBench九项仿真任务每项100次；DP基线沿用RMBench，Mem-0 39.2→48.2；三项真机Mem-0 19.2→27.5。 | [S69](https://arxiv.org/html/2612.05151v1) |
+| FAR-1；2026-12-04；企业技术报告 | FAR Technical Staff。Amazon FAR集体署名，不指认Abbeel为个人作者。 | 62B机器人原生多模态模型，60B MoE；统一文本、图像、深度、掩码和动作；可选择快速或推理模式。 Baseline：SAM 3 54.1 → 58.1（SA-Co/Gold cgF1）。Table 1；FAR-1 thinking零样本，SAM 3为非零样本原论文结果；非等预算，非机器人操作成功率。 | [S70](https://far.amazon/FAR_1_tech_report.pdf) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -264,10 +286,11 @@ flowchart TD
 | SCOUT；CoRL 2026；arXiv 2026-09-28 | Yishu Li、Liyuan Geng、Xinyi Mao共同一作；Amber Li、David Held；CMU与清华署名 | 共享belief latent连接策略与动力学，测试时根据动作后果更新latent；六项仿真操作及偏心杆抓取/推动真机。定量基线本次未摘录。 | [S50](https://liy1shu.github.io/SCOUT/) [S51](https://arxiv.org/abs/2609.36107) |
 | Simple Recipe Works；2026-03-12；RLC 2026（本人主页列示） | 胡佳恒 Jiaheng Hu、Jay Shim、Peter Stone、Roberto Martín-Martín | LoRA与on-policy RL顺序微调；libero-spatial表3：SFT消融29.9%，RL原版81.2%；不是新任务日发布。 Baseline：SFT消融 29.9% → 81.2%（+51.3pp）；libero-spatial表3；平均训练任务成功率。 | [S59](https://jiahenghu.github.io/) [S60](https://arxiv.org/abs/2603.11653) |
 | TeV；2026-09-30；arXiv预印本 | Haoxuan Wang、Wayne Wu、Yan Yan、Bolei Zhou | 历史观测-动作token、对比能量验证器及flow采样引导。 Baseline：同一π₀.₅基线 73.2% → 79.8%（+6.6pp）；LIBERO-Plus LIBERO10七类扰动、2519实例；表1；测试时采样通常M=4。 | [S62](https://arxiv.org/abs/2609.39038) |
+| AdaJEPA；2026-06-30；预印本 | Ying Wang、Oumayma Bounou、Yann LeCun、Mengye Ren | MPC每次执行后用实际状态转移自监督更新潜在世界模型，再规划；冻结模型为对照，单次梯度更新可改善目标到达；未摘录具体数值。 | [S67](https://arxiv.org/abs/2606.32026) |
 
 # 关系证据明细
 
-以下84条为截至2026年12月6日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下93条为截至2026年12月7日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -311,6 +334,8 @@ flowchart TD
 | Roberto Martín-Martín | 博士共同指导 | 胡佳恒 Jiaheng Hu | UT Austin博士在读阶段 | [S59](https://jiahenghu.github.io/) |
 | 严骏驰 Junchi Yan | 硕士指导 | Haoxuan Wang | 上海交大硕士2020-09至2023-03 | [S61](https://hatchetproject.github.io/) |
 | Yan Yan | 博士指导 | Haoxuan Wang | UIC博士阶段；2024-12转入 | [S61](https://hatchetproject.github.io/) |
+| Mengye Ren | 博士阶段研究指导 | Ying Wang | 2024-09起NYU博士阶段；正式共同导师登记未核实 | [S66](https://yingwangg.github.io/) |
+| Yann LeCun | 博士阶段研究指导 | Ying Wang | 2024-09起NYU博士阶段；正式共同导师登记未核实 | [S66](https://yingwangg.github.io/) |
 
 ## 学术机构、企业任职与创业
 
@@ -342,6 +367,7 @@ flowchart TD
 | Jan Peters | 首席科学家 | FLEXOO | 2026-12-04公告；实际生效日未公开 | [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) |
 | 胡佳恒 Jiaheng Hu | 研究实习 | Amazon FAR | 2026-05起；结束未公开 | [S59](https://jiahenghu.github.io/) |
 | Haoxuan Wang | 研究实习 | Cisco Research | 2025-05至08；2026-06起第二段 | [S61](https://hatchetproject.github.io/) |
+| Ying Wang | 研究实习 | AMI Labs | 2026年夏 | [S66](https://yingwangg.github.io/) |
 
 ## 论文合作与项目角色
 
@@ -367,6 +393,12 @@ flowchart TD
 | Haoxuan Wang | 共同作者 | Bolei Zhou | TeV；arXiv:2609.39038；论文项目共同指导不等同学位指导 | [S62](https://arxiv.org/abs/2609.39038) |
 | Bofang Jia | 共同作者 | Ziwei Wang | SIP；arXiv:2612.06153 | [S64](https://bofangjia.github.io/SIP/) [S65](https://github.com/BofangJia/SIP) |
 | Tianhao Zang | 共同作者 | Wei Zhang（Toccata作者） | Toccata；arXiv:2612.06199 | [S63](https://arxiv.org/abs/2612.06199) |
+| Ying Wang | 共同作者 | Mengye Ren | AdaJEPA；arXiv:2606.32026 | [S67](https://arxiv.org/abs/2606.32026) |
+| Ying Wang | 共同作者 | Yann LeCun | AdaJEPA；arXiv:2606.32026 | [S67](https://arxiv.org/abs/2606.32026) |
+| Long Cheng | 共同通讯作者 | Ce Hao | FINEST；arXiv:2612.04960 | [S68](https://arxiv.org/html/2612.04960v1) |
+| Pengwei Zhang | 共同作者 | Long Cheng | FINEST；arXiv:2612.04960 | [S68](https://arxiv.org/html/2612.04960v1) |
+| Junyang Shu | 共同作者 | Yongtao Wang | PSM；arXiv:2612.05151 | [S69](https://arxiv.org/html/2612.05151v1) |
+| Amazon FAR | 发布技术报告 | FAR-1 | 2026-12-04；FAR Technical Staff集体署名 | [S70](https://far.amazon/FAR_1_tech_report.pdf) |
 
 # 待核实关系与字段
 
@@ -395,7 +427,7 @@ flowchart TD
 
 # 来源索引
 
-S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -464,3 +496,8 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S63 Toccata 原始论文](https://arxiv.org/abs/2612.06199) | 2026-12-03 | 作者、接触梯度及Hard-50实验 |
 | [S64 SIP 官方项目页](https://bofangjia.github.io/SIP/) | 2026-12-03提交；2026-12-04公开 | 作者、真机及仿真结果 |
 | [S65 SIP 官方代码库](https://github.com/BofangJia/SIP) | 2026-12-03发布；12-04修正 | 作者角色、评测预算修正、方法 |
+| [S66 Ying Wang 本人主页](https://yingwangg.github.io/) | 现行主页；2026-12动态 | NYU博士在读、教育、Ren与LeCun指导及AMI Labs实习 |
+| [S67 AdaJEPA 原始论文](https://arxiv.org/abs/2606.32026) | 2026-06-30 v1 | 作者、闭环测试时适应机制 |
+| [S68 FINEST 论文正文](https://arxiv.org/html/2612.04960v1) | 2026-12-03 v1 | 作者署名、共同通讯作者、Table III比较 |
+| [S69 PSM 论文正文](https://arxiv.org/html/2612.05151v1) | 2026-12-03 v1 | 作者、记忆机制、Table 1和3实验 |
+| [S70 Amazon FAR-1 官方技术报告](https://far.amazon/FAR_1_tech_report.pdf) | 2026-12-04 | 集体署名、模型结构、Table 1感知评估 |
