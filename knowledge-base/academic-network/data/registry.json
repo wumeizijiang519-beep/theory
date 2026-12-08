@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 23,
-    "verified_relations": 93,
+    "core_profiles": 25,
+    "verified_relations": 100,
     "pending_items": 3,
-    "works": 19,
-    "source_references": 70,
-    "history_scope": "2026-12-04独立基线；截至2026-12-07三项任务第58/55/61期各返回12000字符，均截断；已比对前期运行标识并核验选取线索，未返回及未入库内容待回填。"
+    "works": 22,
+    "source_references": 76,
+    "history_scope": "2026-12-04独立基线；截至2026-12-08三项任务第59/56/62期各返回12000字符，均截断；比对已处理运行标识，仅选取一手证据可核验的线索；未返回和未入库内容仍待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -1202,6 +1202,101 @@
       "sources": [
         "S70"
       ]
+    },
+    {
+      "id": "person:yuxing-chen-pku",
+      "type": "person",
+      "name": "陈煜星 Yuxing Chen",
+      "aliases": [
+        "Yuxing Chen",
+        "陈煜星"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://chen01yx.github.io/",
+      "sources": [
+        "S71"
+      ]
+    },
+    {
+      "id": "person:lars-ankile",
+      "type": "person",
+      "name": "Lars Ankile",
+      "aliases": [
+        "Lars Ankile",
+        "Lars L Ankile"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://ankile.com/",
+      "sources": [
+        "S72",
+        "S73",
+        "S74"
+      ]
+    },
+    {
+      "id": "person:pulkit-agrawal",
+      "type": "person",
+      "name": "Pulkit Agrawal",
+      "aliases": [
+        "Pulkit Agrawal"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S72"
+      ]
+    },
+    {
+      "id": "person:haodong-li-far",
+      "type": "person",
+      "name": "Haodong Li",
+      "aliases": [
+        "Haodong Li"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S75"
+      ]
+    },
+    {
+      "id": "person:manmohan-chandraker",
+      "type": "person",
+      "name": "Manmohan Chandraker",
+      "aliases": [
+        "Manmohan Chandraker"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S75"
+      ]
+    },
+    {
+      "id": "person:shuaiyang-xie",
+      "type": "person",
+      "name": "Shuaiyang Xie",
+      "aliases": [
+        "Shuaiyang Xie"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S76"
+      ]
+    },
+    {
+      "id": "person:yuxi-wang-phi-wam",
+      "type": "person",
+      "name": "Yuxi Wang",
+      "aliases": [
+        "Yuxi Wang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S76"
+      ]
     }
   ],
   "profiles": [
@@ -1667,6 +1762,46 @@
       "aliases": [
         "Ying Wang"
       ]
+    },
+    {
+      "id": "yuxing-chen-pku",
+      "name": "陈煜星 Yuxing Chen",
+      "group": "国内团队",
+      "home": "https://chen01yx.github.io/",
+      "education": "北京大学物理学院本科2024；北大计算机学院博士在读，导师王鹤。",
+      "academic": "EPIC Lab；物理仿真、柔性物体操作、灵巧手。",
+      "industry": "企业任职及实习未核实。",
+      "sources": [
+        "S71"
+      ],
+      "aliases": [
+        "Yuxing Chen",
+        "陈煜星"
+      ],
+      "checked_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "profile_status": "core"
+    },
+    {
+      "id": "lars-ankile",
+      "name": "Lars Ankile",
+      "group": "机器人学习",
+      "home": "https://ankile.com/",
+      "education": "挪威科技大学本科背景；Harvard Data Science M.Eng.；Stanford计算机博士在读，导师Chelsea Finn。",
+      "academic": "机器人学习与强化学习；曾访问MIT Improbable AI Lab，与Pulkit Agrawal研究合作，不认定正式学位导师。",
+      "industry": "入读Stanford前曾在Amazon FAR实习，研究残差off-policy RL；具体起止未公开。",
+      "sources": [
+        "S72",
+        "S73",
+        "S74"
+      ],
+      "aliases": [
+        "Lars Ankile",
+        "Lars L Ankile"
+      ],
+      "checked_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "profile_status": "core"
     }
   ],
   "relations": [
@@ -3074,6 +3209,113 @@
       "last_verified": "2026-12-07",
       "subject_id": "organization:amazon-far",
       "object_id": "work:far-1"
+    },
+    {
+      "key": "王鹤 He Wang|博士指导|陈煜星 Yuxing Chen|北大博士在读阶段；开始时间未独立核实",
+      "subject": "王鹤 He Wang",
+      "relation": "博士指导",
+      "object": "陈煜星 Yuxing Chen",
+      "period": "北大博士在读阶段；开始时间未独立核实",
+      "status": "verified",
+      "sources": [
+        "S71"
+      ],
+      "first_seen": "2026-12-08",
+      "last_verified": "2026-12-08",
+      "subject_id": "person:he-wang",
+      "object_id": "person:yuxing-chen-pku"
+    },
+    {
+      "key": "Chelsea Finn|博士指导|Lars Ankile|Stanford博士在读阶段；起始日未核实",
+      "subject": "Chelsea Finn",
+      "relation": "博士指导",
+      "object": "Lars Ankile",
+      "period": "Stanford博士在读阶段；起始日未核实",
+      "status": "verified",
+      "sources": [
+        "S72"
+      ],
+      "first_seen": "2026-12-08",
+      "last_verified": "2026-12-08",
+      "subject_id": "person:chelsea-finn",
+      "object_id": "person:lars-ankile"
+    },
+    {
+      "key": "Lars Ankile|访问阶段研究合作|Pulkit Agrawal|MIT访问研究阶段；不等同学位指导",
+      "subject": "Lars Ankile",
+      "relation": "访问阶段研究合作",
+      "object": "Pulkit Agrawal",
+      "period": "MIT访问研究阶段；不等同学位指导",
+      "status": "verified",
+      "sources": [
+        "S72"
+      ],
+      "first_seen": "2026-12-08",
+      "last_verified": "2026-12-08",
+      "subject_id": "person:lars-ankile",
+      "object_id": "person:pulkit-agrawal"
+    },
+    {
+      "key": "Lars Ankile|研究实习|Amazon FAR|入读Stanford前；ResFiT项目",
+      "subject": "Lars Ankile",
+      "relation": "研究实习",
+      "object": "Amazon FAR",
+      "period": "入读Stanford前；ResFiT项目",
+      "status": "verified",
+      "sources": [
+        "S72",
+        "S74"
+      ],
+      "first_seen": "2026-12-08",
+      "last_verified": "2026-12-08",
+      "subject_id": "person:lars-ankile",
+      "object_id": "organization:amazon-far"
+    },
+    {
+      "key": "Lars Ankile|共同作者|Pieter Abbeel|ResFiT；arXiv:2509.19301",
+      "subject": "Lars Ankile",
+      "relation": "共同作者",
+      "object": "Pieter Abbeel",
+      "period": "ResFiT；arXiv:2509.19301",
+      "status": "verified",
+      "sources": [
+        "S73",
+        "S74"
+      ],
+      "first_seen": "2026-12-08",
+      "last_verified": "2026-12-08",
+      "subject_id": "person:lars-ankile",
+      "object_id": "person:pieter-abbeel"
+    },
+    {
+      "key": "Haodong Li|共同作者|Manmohan Chandraker|A Simple World Action Model；arXiv:2612.07966",
+      "subject": "Haodong Li",
+      "relation": "共同作者",
+      "object": "Manmohan Chandraker",
+      "period": "A Simple World Action Model；arXiv:2612.07966",
+      "status": "verified",
+      "sources": [
+        "S75"
+      ],
+      "first_seen": "2026-12-08",
+      "last_verified": "2026-12-08",
+      "subject_id": "person:haodong-li-far",
+      "object_id": "person:manmohan-chandraker"
+    },
+    {
+      "key": "Shuaiyang Xie|共同作者|Yuxi Wang|Φ-WAM；arXiv:2612.06836",
+      "subject": "Shuaiyang Xie",
+      "relation": "共同作者",
+      "object": "Yuxi Wang",
+      "period": "Φ-WAM；arXiv:2612.06836",
+      "status": "verified",
+      "sources": [
+        "S76"
+      ],
+      "first_seen": "2026-12-08",
+      "last_verified": "2026-12-08",
+      "subject_id": "person:shuaiyang-xie",
+      "object_id": "person:yuxi-wang-phi-wam"
     }
   ],
   "pending": [
@@ -3545,6 +3787,84 @@
       ],
       "first_seen": "2026-12-07",
       "last_verified": "2026-12-07"
+    },
+    {
+      "id": "arxiv:2509.19301",
+      "title": "ResFiT",
+      "first_published": "2025-09-23",
+      "version": "v2",
+      "kind": "historical_backfill",
+      "venue": "ICRA 2026（作者主页）",
+      "authors_focus": [
+        "Lars Ankile",
+        "Pieter Abbeel",
+        "Guanya Shi",
+        "Rocky Duan",
+        "Anusha Nagabandi",
+        "Zhenyu Jiang"
+      ],
+      "affiliation_scope": "Amazon FAR、Stanford、CMU、UC Berkeley；按项目署名",
+      "summary": "固定BC基策略，以off-policy RL学习逐步残差修正；稀疏二元奖励。",
+      "baseline": "on-policy PPO residual RL",
+      "baseline_value": 40000000,
+      "result_value": 200000,
+      "metric": "达到收敛所需环境步数",
+      "protocol": "BoxClean仿真；作者项目页报告约200倍样本效率，非全任务或真机加速比。",
+      "sources": [
+        "S72",
+        "S73",
+        "S74"
+      ],
+      "first_seen": "2026-12-08",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "id": "arxiv:2612.07966",
+      "title": "A Simple World Action Model (FAR)",
+      "first_published": "2026-12-04（上游日期；项目页未署日）",
+      "kind": "recent",
+      "venue": "预印本；作者项目页",
+      "authors_focus": [
+        "Haodong Li",
+        "Shaoteng Liu",
+        "Manmohan Chandraker"
+      ],
+      "affiliation_scope": "UCSD、Adobe；不与Amazon FAR或FAR-1混同。",
+      "summary": "冻结视觉骨干，L1直接回归动作块，取消未来生成和迭代去噪。",
+      "baseline": "FastWAM及π₀.₅",
+      "baseline_value": 0,
+      "result_value": 60,
+      "delta_percentage_points": 60,
+      "protocol": "真机传送带6 cm/s；LIBERO 98.5%、RoboTwin 2.0 93.0%；H100最快5.70ms不含I/O；训练已见任务，非开放任务泛化结论。",
+      "sources": [
+        "S75"
+      ],
+      "first_seen": "2026-12-08",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "id": "arxiv:2612.06836",
+      "title": "Φ-WAM",
+      "first_published": "2026-12-04",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Shuaiyang Xie",
+        "Jingyi Zhang",
+        "Yuxi Wang",
+        "He Guan",
+        "Xiuze Xia",
+        "Mingren Jia",
+        "Junyu Dong"
+      ],
+      "summary": "预测控制相关的潜在转移，基于一致性监督的残差门控控制预测对动作生成的影响。",
+      "protocol": "摘要列LIBERO、LIBERO-Plus Long及真机；全文未成功回读，定量对照暂不入库。",
+      "sources": [
+        "S76"
+      ],
+      "first_seen": "2026-12-08",
+      "last_verified": "2026-12-08"
     }
   ],
   "sources": [
@@ -4177,6 +4497,60 @@
       "evidence": "集体署名、模型结构、Table 1感知评估",
       "checked_at": "2026-12-07",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S71",
+      "title": "陈煜星本人主页",
+      "url": "https://chen01yx.github.io/",
+      "published": "未署更新日；列2026论文",
+      "evidence": "北大2024本科、王鹤博士指导、EPIC",
+      "checked_at": "2026-12-08",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S72",
+      "title": "Lars Ankile 本人主页",
+      "url": "https://ankile.com/",
+      "published": "2026-01页尾标记；含2026论文",
+      "evidence": "Stanford博士指导、Harvard硕士、MIT访问、FAR实习",
+      "checked_at": "2026-12-08",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S73",
+      "title": "ResFiT 原始论文",
+      "url": "https://arxiv.org/abs/2509.19301",
+      "published": "2025-09-23 v1；09-25 v2",
+      "evidence": "作者、残差off-policy RL",
+      "checked_at": "2026-12-08",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S74",
+      "title": "ResFiT 作者项目页",
+      "url": "https://residual-offpolicy-rl.github.io/",
+      "published": "2025项目；未署更新日",
+      "evidence": "署名与实习、BoxClean仿真样本效率",
+      "checked_at": "2026-12-08",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S75",
+      "title": "FAR 作者项目页",
+      "url": "https://haodong2000.github.io/FAR/",
+      "published": "2026-12；具体网页发布日期未署",
+      "evidence": "UCSD与Adobe署名、架构、真机与仿真比较",
+      "checked_at": "2026-12-08",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S76",
+      "title": "Φ-WAM arXiv 摘要",
+      "url": "https://arxiv.org/abs/2612.06836",
+      "published": "2026-12-04 v1",
+      "evidence": "作者、控制相关潜转移、证据门控；全文未取到",
+      "checked_at": "2026-12-08",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -4231,6 +4605,16 @@
       "new_works": 4,
       "new_sources": 5,
       "description": "历史补录Ying Wang及AdaJEPA；新增FINEST、PSM、FAR-1三项近期成果。新增1份核心档案、9条关系、4项成果、5份来源；3项待核实不变。"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 7,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 6,
+      "description": "历史补录陈煜星、Lars Ankile及ResFiT；新增FAR（UCSD/Adobe）和Φ-WAM成果；新增2份核心档案、7条已证实关系、3项成果、6份来源，3项待核实不变。"
     }
   ]
 }
