@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **23份核心人物档案、93条已证实关系、3项待核实记录、19项研究成果索引**。其中10项为历史代表成果或补录，9项为近期成果（含企业技术报告）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入23份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **25份核心人物档案、100条已证实关系、3项待核实记录、22项研究成果索引**。其中11项为历史代表成果或补录，11项为近期成果（含企业技术报告）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入25份完整人物档案。
 
 # 最近更新
+
+**2026年12月8日 增量核验**
+
+- 历史补录陈煜星、Lars Ankile及ResFiT；新增FAR（UCSD/Adobe）和Φ-WAM成果；新增2份核心档案、7条已证实关系、3项成果、6份来源，3项待核实不变。
+- 截至2026-12-08三项任务第59/56/62期各返回12000字符，均截断；比对已处理运行标识，仅选取一手证据可核验的线索；未返回和未入库内容仍待回填。
+- FAR作者项目页可核实实验；Φ-WAM仅原始摘要可核实，具体数值暂缓；CALI原文未成功获取，不入库。FAR的具体首次提交日期尚未独立核实。三项历史待核实保持不变。
 
 **2026年12月7日 增量核验**
 
@@ -39,15 +45,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-07 第58期，可访问部分 | Ying Wang、AdaJEPA |
-| 具身智能核心实验室每日介绍 | 2026-12-07 第55期，可访问部分 | FINEST、PSM |
-| 国内外具身智能行业情报汇总 | 2026-12-07 第61期，可访问部分 | FAR-1 |
+| 具身智能领域人物工作经历介绍 | 2026-12-08 第59期，可访问部分 | 陈煜星、Lars Ankile、ResFiT |
+| 具身智能核心实验室每日介绍 | 2026-12-08 第56期，可访问部分 | Φ-WAM、FAR |
+| 国内外具身智能行业情报汇总 | 2026-12-08 第62期，可访问部分 | FAR（与实验室同篇去重）；CALI全文未核实暂缓 |
 
-**历史覆盖范围：** 截至2026-12-07三项任务第58/55/61期各返回12000字符，均截断；已比对前期运行标识并核验选取线索，未返回及未入库内容待回填。 本库从2026年12月4日建立独立去重基线。
+**历史覆盖范围：** 截至2026-12-08三项任务第59/56/62期各返回12000字符，均截断；比对已处理运行标识，仅选取一手证据可核验的线索；未返回和未入库内容仍待回填。 本库从2026年12月4日建立独立去重基线。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–7日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–8日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -62,6 +68,7 @@
 | 胡佳恒 Jiaheng Hu | Columbia计算机本科；CMU机器人硕士；UT Austin计算机博士在读，Peter Stone与Roberto Martín-Martín联合指导。 | 机器人学习、强化学习与通用策略持续自改进。 | 2026-05起Amazon FAR研究实习；曾在Google DeepMind、Allen AI实习，具体起止未核。 | [S59](https://jiahenghu.github.io/) [S60](https://arxiv.org/abs/2603.11653) |
 | Haoxuan Wang | 上海交大本科2020、硕士2023，硕士阶段严骏驰指导；2023-09起IIT博士阶段，2024-12转UIC，博士导师Yan Yan；仍在读。 | 机器学习效率、3D视觉与机器人策略执行；Caltech及UCLA曾开展研究合作。 | Cisco Research研究实习：2025-05至08、2026-06起，结束时间未公开。 | [S61](https://hatchetproject.github.io/) [S62](https://arxiv.org/abs/2609.39038) |
 | Ying Wang | McGill 计算机科学、统计学及金融理学学士；NYU数据科学硕士；2024-09起NYU博士在读，与Mengye Ren、Yann LeCun开展世界模型研究。 | NYU CILVR Lab；JEPA、潜在规划、测试时适应。主页称AdaJEPA获NeurIPS 2026 Continual World Models研讨会Spotlight及最佳论文亚军，奖项未独立核实。 | 2026年夏AMI Labs研究实习。 | [S66](https://yingwangg.github.io/) [S67](https://arxiv.org/abs/2606.32026) |
+| Lars Ankile | 挪威科技大学本科背景；Harvard Data Science M.Eng.；Stanford计算机博士在读，导师Chelsea Finn。 | 机器人学习与强化学习；曾访问MIT Improbable AI Lab，与Pulkit Agrawal研究合作，不认定正式学位导师。 | 入读Stanford前曾在Amazon FAR实习，研究残差off-policy RL；具体起止未公开。 | [S72](https://ankile.com/) [S73](https://arxiv.org/abs/2509.19301) [S74](https://residual-offpolicy-rl.github.io/) |
 
 ## 视觉与操作
 
@@ -86,6 +93,7 @@
 | Mingxin Wang | 南京航空航天大学机器人工程本科2025；2025-09起清华人工智能硕士，导师 Houde Liu。 | 清华 AI & Robot Lab；WAM、长时序记忆与机器人操作。 | 2026-09起千寻智能研究实习，Yingdong Hu 指导。 | [S46](https://thu-wangmx.github.io/) [S34](https://arxiv.org/html/2612.03426v1) |
 | Yingdong Hu | 北京邮电大学本科；清华交叉信息研究院博士，导师高阳 Yang Gao；毕业年份未核实。 | 具身智能、机器人基础模型、数据 Scaling Law 与全身操作。 | 千寻智能前沿技术探索负责人；具体任职起始时间未核实。 | [S47](https://yingdong-hu.github.io/) [S34](https://arxiv.org/html/2612.03426v1) |
 | Ziwei Wang | 清华物理系本科2018，自动化系博士2023，导师 Jiwen Lu；其后在 CMU Robotics Institute 随 Changliu Liu 做博士后。 | NTU EEE 助理教授、PINE Lab 主任；机器人操作基础模型、视觉与机器学习。 | 企业正式任职未核实；LoopEngine 与 GigaAI 署名合作不等于雇佣。 | [S52](https://ziweiwangthu.github.io/) [S53](https://pine-lab-ntu.github.io/team.html) [S54](https://arxiv.org/html/2612.06147v1) |
+| 陈煜星 Yuxing Chen | 北京大学物理学院本科2024；北大计算机学院博士在读，导师王鹤。 | EPIC Lab；物理仿真、柔性物体操作、灵巧手。 | 企业任职及实习未核实。 | [S71](https://chen01yx.github.io/) |
 
 # 关系图谱
 
@@ -237,6 +245,19 @@ flowchart TD
 
 证据：[S66](https://yingwangg.github.io/) [S67](https://arxiv.org/abs/2606.32026)。
 
+## 北大EPIC与Stanford—Amazon FAR：具名指导与残差学习
+
+```mermaid
+flowchart TD
+  HW["王鹤"] -->|"博士指导"| YC["陈煜星"]
+  CF["Chelsea Finn"] -->|"博士指导"| LA["Lars Ankile"]
+  LA ---|"访问研究合作"| PA["Pulkit Agrawal"]
+  LA -->|"历史实习"| AF["Amazon FAR"]
+  LA ---|"ResFiT共著"| AB["Pieter Abbeel"]
+```
+
+证据：[S71](https://chen01yx.github.io/) [S72](https://ankile.com/) [S73](https://arxiv.org/abs/2509.19301) [S74](https://residual-offpolicy-rl.github.io/)。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -254,6 +275,7 @@ flowchart TD
 | 强化学习与触觉产业 | Jan Peters、TU Darmstadt IAS、DFKI SAIROL、FLEXOO | 学术机器人学习与接触信息产业研发的交叉；任职关系有公告，不推断产业技术贡献。[S55](https://www.ias.informatik.tu-darmstadt.de/Team/JanPeters) [S57](https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/) |
 | 持续RL与时序验证 | 胡佳恒、Haoxuan Wang | 训练期持续适应与推理期候选验证分别建模；研究主题归纳，不代表同组。 [S60](https://arxiv.org/abs/2603.11653) [S62](https://arxiv.org/abs/2609.39038) |
 | 潜在世界模型测试时适应（分析） | Ying Wang、Mengye Ren、Yann LeCun | 执行反馈用于潜在模型在线适应；与历史记忆方向有关，但不等同固定团队。[S67](https://arxiv.org/abs/2606.32026) |
+| 残差RL与柔性操作（分析） | Finn—Ankile；王鹤—陈煜星 | 分别从策略后训练和仿真/柔性操作切入；不同研究团队，并非固定合作派系。[S71](https://chen01yx.github.io/) [S72](https://ankile.com/) [S74](https://residual-offpolicy-rl.github.io/) |
 
 # 研究成果索引
 
@@ -270,6 +292,8 @@ flowchart TD
 | FINEST；2026-12-03；arXiv预印本 | Pengwei Zhang、Long Cheng、Ce Hao。自动化所、国科大、中关村学院等署名；Long Cheng与Ce Hao共同通讯，不推定学位指导。 | 控制示教目标扰动形成探索性纠偏轨迹，并标准化腕部力矩传感。 Baseline：ACT direct demonstrations 10.3 → 68.4%。Table III十项仿真插入任务宏平均，三训练seed，每seed 100次评估；每任务每示教方式100条示教。 | [S68](https://arxiv.org/html/2612.04960v1) |
 | PSM；2026-12-03；arXiv预印本；会议录用未独立核实 | Junyang Shu、Yongtao Wang。北大王选所、智源、VGI Labs署名；不推断导师关系。 | 固定容量记忆槽，按事件查询和keep/write/accumulate/forget门控学习记忆更新。 Baseline：Diffusion Policy 5.8 → 26.6%。RMBench九项仿真任务每项100次；DP基线沿用RMBench，Mem-0 39.2→48.2；三项真机Mem-0 19.2→27.5。 | [S69](https://arxiv.org/html/2612.05151v1) |
 | FAR-1；2026-12-04；企业技术报告 | FAR Technical Staff。Amazon FAR集体署名，不指认Abbeel为个人作者。 | 62B机器人原生多模态模型，60B MoE；统一文本、图像、深度、掩码和动作；可选择快速或推理模式。 Baseline：SAM 3 54.1 → 58.1（SA-Co/Gold cgF1）。Table 1；FAR-1 thinking零样本，SAM 3为非零样本原论文结果；非等预算，非机器人操作成功率。 | [S70](https://far.amazon/FAR_1_tech_report.pdf) |
+| A Simple World Action Model (FAR)；12月4日提交（日期据上游） | UCSD、Adobe；Haodong Li、Manmohan Chandraker等 | 冻结视觉骨干，L1直接回归动作块，取消未来生成和迭代去噪。 真机传送带6 cm/s；LIBERO 98.5%、RoboTwin 2.0 93.0%；H100最快5.70ms不含I/O；训练已见任务，非开放任务泛化结论。 FastWAM及π₀.₅ 0% → 60%。 | [S75](https://haodong2000.github.io/FAR/) |
+| Φ-WAM；2026-12-04；预印本 | Shuaiyang Xie、Yuxi Wang等 | 预测控制相关的潜在转移，基于一致性监督的残差门控控制预测对动作生成的影响。 摘要列LIBERO、LIBERO-Plus Long及真机；全文未成功回读，定量对照暂不入库。 | [S76](https://arxiv.org/abs/2612.06836) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -287,10 +311,11 @@ flowchart TD
 | Simple Recipe Works；2026-03-12；RLC 2026（本人主页列示） | 胡佳恒 Jiaheng Hu、Jay Shim、Peter Stone、Roberto Martín-Martín | LoRA与on-policy RL顺序微调；libero-spatial表3：SFT消融29.9%，RL原版81.2%；不是新任务日发布。 Baseline：SFT消融 29.9% → 81.2%（+51.3pp）；libero-spatial表3；平均训练任务成功率。 | [S59](https://jiahenghu.github.io/) [S60](https://arxiv.org/abs/2603.11653) |
 | TeV；2026-09-30；arXiv预印本 | Haoxuan Wang、Wayne Wu、Yan Yan、Bolei Zhou | 历史观测-动作token、对比能量验证器及flow采样引导。 Baseline：同一π₀.₅基线 73.2% → 79.8%（+6.6pp）；LIBERO-Plus LIBERO10七类扰动、2519实例；表1；测试时采样通常M=4。 | [S62](https://arxiv.org/abs/2609.39038) |
 | AdaJEPA；2026-06-30；预印本 | Ying Wang、Oumayma Bounou、Yann LeCun、Mengye Ren | MPC每次执行后用实际状态转移自监督更新潜在世界模型，再规划；冻结模型为对照，单次梯度更新可改善目标到达；未摘录具体数值。 | [S67](https://arxiv.org/abs/2606.32026) |
+| ResFiT；2025-09-23预印本；ICRA 2026（作者主页） | Lars Ankile、Pieter Abbeel等；Amazon FAR实习合作 | 固定BC基策略，以off-policy RL学习逐步残差修正；稀疏二元奖励。 BoxClean仿真收敛步数：PPO残差40M → off-policy TD3 200k。 | [S72](https://ankile.com/) [S73](https://arxiv.org/abs/2509.19301) [S74](https://residual-offpolicy-rl.github.io/) |
 
 # 关系证据明细
 
-以下93条为截至2026年12月7日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下100条为截至2026年12月8日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -336,6 +361,9 @@ flowchart TD
 | Yan Yan | 博士指导 | Haoxuan Wang | UIC博士阶段；2024-12转入 | [S61](https://hatchetproject.github.io/) |
 | Mengye Ren | 博士阶段研究指导 | Ying Wang | 2024-09起NYU博士阶段；正式共同导师登记未核实 | [S66](https://yingwangg.github.io/) |
 | Yann LeCun | 博士阶段研究指导 | Ying Wang | 2024-09起NYU博士阶段；正式共同导师登记未核实 | [S66](https://yingwangg.github.io/) |
+| 王鹤 He Wang | 博士指导 | 陈煜星 Yuxing Chen | 北大博士在读阶段；开始时间未独立核实 | [S71](https://chen01yx.github.io/) |
+| Chelsea Finn | 博士指导 | Lars Ankile | Stanford博士在读阶段；起始日未核实 | [S72](https://ankile.com/) |
+| Lars Ankile | 访问阶段研究合作 | Pulkit Agrawal | MIT访问研究阶段；不等同学位指导 | [S72](https://ankile.com/) |
 
 ## 学术机构、企业任职与创业
 
@@ -368,6 +396,7 @@ flowchart TD
 | 胡佳恒 Jiaheng Hu | 研究实习 | Amazon FAR | 2026-05起；结束未公开 | [S59](https://jiahenghu.github.io/) |
 | Haoxuan Wang | 研究实习 | Cisco Research | 2025-05至08；2026-06起第二段 | [S61](https://hatchetproject.github.io/) |
 | Ying Wang | 研究实习 | AMI Labs | 2026年夏 | [S66](https://yingwangg.github.io/) |
+| Lars Ankile | 研究实习 | Amazon FAR | 入读Stanford前；ResFiT项目 | [S72](https://ankile.com/) [S74](https://residual-offpolicy-rl.github.io/) |
 
 ## 论文合作与项目角色
 
@@ -399,6 +428,9 @@ flowchart TD
 | Pengwei Zhang | 共同作者 | Long Cheng | FINEST；arXiv:2612.04960 | [S68](https://arxiv.org/html/2612.04960v1) |
 | Junyang Shu | 共同作者 | Yongtao Wang | PSM；arXiv:2612.05151 | [S69](https://arxiv.org/html/2612.05151v1) |
 | Amazon FAR | 发布技术报告 | FAR-1 | 2026-12-04；FAR Technical Staff集体署名 | [S70](https://far.amazon/FAR_1_tech_report.pdf) |
+| Lars Ankile | 共同作者 | Pieter Abbeel | ResFiT；arXiv:2509.19301 | [S73](https://arxiv.org/abs/2509.19301) [S74](https://residual-offpolicy-rl.github.io/) |
+| Haodong Li | 共同作者 | Manmohan Chandraker | A Simple World Action Model；arXiv:2612.07966 | [S75](https://haodong2000.github.io/FAR/) |
+| Shuaiyang Xie | 共同作者 | Yuxi Wang | Φ-WAM；arXiv:2612.06836 | [S76](https://arxiv.org/abs/2612.06836) |
 
 # 待核实关系与字段
 
@@ -427,7 +459,7 @@ flowchart TD
 
 # 来源索引
 
-S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -501,3 +533,9 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S68 FINEST 论文正文](https://arxiv.org/html/2612.04960v1) | 2026-12-03 v1 | 作者署名、共同通讯作者、Table III比较 |
 | [S69 PSM 论文正文](https://arxiv.org/html/2612.05151v1) | 2026-12-03 v1 | 作者、记忆机制、Table 1和3实验 |
 | [S70 Amazon FAR-1 官方技术报告](https://far.amazon/FAR_1_tech_report.pdf) | 2026-12-04 | 集体署名、模型结构、Table 1感知评估 |
+| [S71 陈煜星本人主页](https://chen01yx.github.io/) | 未署更新日；列2026论文 | 北大2024本科、王鹤博士指导、EPIC |
+| [S72 Lars Ankile 本人主页](https://ankile.com/) | 2026-01页尾标记；含2026论文 | Stanford博士指导、Harvard硕士、MIT访问、FAR实习 |
+| [S73 ResFiT 原始论文](https://arxiv.org/abs/2509.19301) | 2025-09-23 v1；09-25 v2 | 作者、残差off-policy RL |
+| [S74 ResFiT 作者项目页](https://residual-offpolicy-rl.github.io/) | 2025项目；未署更新日 | 署名与实习、BoxClean仿真样本效率 |
+| [S75 FAR 作者项目页](https://haodong2000.github.io/FAR/) | 2026-12；具体网页发布日期未署 | UCSD与Adobe署名、架构、真机与仿真比较 |
+| [S76 Φ-WAM arXiv 摘要](https://arxiv.org/abs/2612.06836) | 2026-12-04 v1 | 作者、控制相关潜转移、证据门控；全文未取到 |
