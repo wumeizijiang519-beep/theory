@@ -33,3 +33,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 - 2026-12-07 · [第055讲：分布式价值学习](lectures/055-distributional-value-learning.md)
 - 2026-12-08 · [第056讲：计算价值与自适应推理](lectures/056-value-of-computation.md)
 - 2026-12-09 · [第057讲：运动学树与跨本体动作重定向](lectures/057-hand-topology-retargeting.md)
+- 2026-12-10 · [第058讲：示教可学习性与条件方差诊断](lectures/058-demonstration-learnability.md)
