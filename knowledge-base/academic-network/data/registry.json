@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 25,
-    "verified_relations": 100,
+    "core_profiles": 27,
+    "verified_relations": 108,
     "pending_items": 3,
-    "works": 22,
-    "source_references": 76,
-    "history_scope": "2026-12-04独立基线；截至2026-12-08三项任务第59/56/62期各返回12000字符，均截断；比对已处理运行标识，仅选取一手证据可核验的线索；未返回和未入库内容仍待回填。"
+    "works": 25,
+    "source_references": 82,
+    "history_scope": "2026-12-04独立基线；截至2026-12-09三项任务第60/57/63期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -1297,6 +1297,141 @@
       "sources": [
         "S76"
       ]
+    },
+    {
+      "id": "person:yue-wang-usc",
+      "type": "person",
+      "name": "Yue Wang",
+      "aliases": [
+        "Yue Wang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S77"
+      ]
+    },
+    {
+      "id": "person:renjing-xu",
+      "type": "person",
+      "name": "许人镜 Renjing Xu",
+      "aliases": [
+        "许人镜 Renjing Xu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S78",
+        "S79",
+        "S80"
+      ]
+    },
+    {
+      "id": "person:lin-shao-nus",
+      "type": "person",
+      "name": "邵林 Lin Shao",
+      "aliases": [
+        "邵林 Lin Shao"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S78"
+      ]
+    },
+    {
+      "id": "person:yilun-chen-air",
+      "type": "person",
+      "name": "陈亦伦 Yilun Chen",
+      "aliases": [
+        "陈亦伦 Yilun Chen"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S78"
+      ]
+    },
+    {
+      "id": "person:yanxu-meng",
+      "type": "person",
+      "name": "Yanxu Meng",
+      "aliases": [
+        "Yanxu Meng"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S81"
+      ]
+    },
+    {
+      "id": "person:yibin-yan",
+      "type": "person",
+      "name": "Yibin Yan",
+      "aliases": [
+        "Yibin Yan"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S81"
+      ]
+    },
+    {
+      "id": "person:tal-oved",
+      "type": "person",
+      "name": "Tal Oved",
+      "aliases": [
+        "Tal Oved"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S82"
+      ]
+    },
+    {
+      "id": "person:lior-wolf",
+      "type": "person",
+      "name": "Lior Wolf",
+      "aliases": [
+        "Lior Wolf"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S82"
+      ]
+    },
+    {
+      "id": "person:songlin-wei",
+      "type": "person",
+      "name": "魏松林 Songlin Wei",
+      "aliases": [
+        "魏松林",
+        "Songlin Wei"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://songlin.github.io/",
+      "sources": [
+        "S77"
+      ]
+    },
+    {
+      "id": "person:lixin-xu",
+      "type": "person",
+      "name": "Lixin Xu",
+      "aliases": [
+        "Lixin Xu"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://davidlxu.github.io/",
+      "sources": [
+        "S78",
+        "S79",
+        "S80"
+      ]
     }
   ],
   "profiles": [
@@ -1801,6 +1936,45 @@
       ],
       "checked_at": "2026-12-08",
       "first_seen": "2026-12-08",
+      "profile_status": "core"
+    },
+    {
+      "id": "songlin-wei",
+      "name": "魏松林 Songlin Wei",
+      "group": "机器人学习",
+      "home": "https://songlin.github.io/",
+      "education": "USC计算机博士在读（本人主页称二年级），导师Yue Wang；此前在北大CFCS与王鹤开展研究，本科学位及正式学位指导关系未核实。",
+      "academic": "人形机器人基础模型及面向评测的仿真；主页列Ψ₀、SIMPLE等成果。",
+      "industry": "企业任职未核实。",
+      "sources": [
+        "S77"
+      ],
+      "aliases": [
+        "魏松林",
+        "Songlin Wei"
+      ],
+      "checked_at": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "profile_status": "core"
+    },
+    {
+      "id": "lixin-xu",
+      "name": "Lixin Xu",
+      "group": "国内团队",
+      "home": "https://davidlxu.github.io/",
+      "education": "青岛大学机械工程本科2021-06；Georgia Tech ECE硕士2024-12；2025-08起HKUST（广州）机器人博士在读，导师许人镜 Renjing Xu。",
+      "academic": "灵巧操作策略、Sim-to-Real与机器人基础模型；2024-06至12月访问NUS邵林组，2025-01至06月访问清华AIR陈亦伦组；2025-06至08月港科大（广州）研究助理。",
+      "industry": "企业任职未核实；上述访问为研究实习。",
+      "sources": [
+        "S78",
+        "S79",
+        "S80"
+      ],
+      "aliases": [
+        "Lixin Xu"
+      ],
+      "checked_at": "2026-12-09",
+      "first_seen": "2026-12-09",
       "profile_status": "core"
     }
   ],
@@ -3316,6 +3490,127 @@
       "last_verified": "2026-12-08",
       "subject_id": "person:shuaiyang-xie",
       "object_id": "person:yuxi-wang-phi-wam"
+    },
+    {
+      "key": "Yue Wang|博士指导|魏松林 Songlin Wei|USC博士在读阶段；起始日未核实",
+      "subject": "Yue Wang",
+      "relation": "博士指导",
+      "object": "魏松林 Songlin Wei",
+      "period": "USC博士在读阶段；起始日未核实",
+      "status": "verified",
+      "sources": [
+        "S77"
+      ],
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "subject_id": "person:yue-wang-usc",
+      "object_id": "person:songlin-wei"
+    },
+    {
+      "key": "魏松林 Songlin Wei|历史研究合作|王鹤 He Wang|此前北大CFCS研究阶段；正式学位导师未确认",
+      "subject": "魏松林 Songlin Wei",
+      "relation": "历史研究合作",
+      "object": "王鹤 He Wang",
+      "period": "此前北大CFCS研究阶段；正式学位导师未确认",
+      "status": "verified",
+      "sources": [
+        "S77"
+      ],
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "subject_id": "person:songlin-wei",
+      "object_id": "person:he-wang"
+    },
+    {
+      "key": "许人镜 Renjing Xu|博士指导|Lixin Xu|HKUST（广州）；2025-08起博士在读",
+      "subject": "许人镜 Renjing Xu",
+      "relation": "博士指导",
+      "object": "Lixin Xu",
+      "period": "HKUST（广州）；2025-08起博士在读",
+      "status": "verified",
+      "sources": [
+        "S78"
+      ],
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "subject_id": "person:renjing-xu",
+      "object_id": "person:lixin-xu"
+    },
+    {
+      "key": "Lixin Xu|访问研究实习（课题组）|邵林 Lin Shao|NUS；2024-06至12月；非学位指导",
+      "subject": "Lixin Xu",
+      "relation": "访问研究实习（课题组）",
+      "object": "邵林 Lin Shao",
+      "period": "NUS；2024-06至12月；非学位指导",
+      "status": "verified",
+      "sources": [
+        "S78"
+      ],
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "subject_id": "person:lixin-xu",
+      "object_id": "person:lin-shao-nus"
+    },
+    {
+      "key": "Lixin Xu|访问研究实习（课题组）|陈亦伦 Yilun Chen|清华AIR；2025-01至06月；非学位指导",
+      "subject": "Lixin Xu",
+      "relation": "访问研究实习（课题组）",
+      "object": "陈亦伦 Yilun Chen",
+      "period": "清华AIR；2025-01至06月；非学位指导",
+      "status": "verified",
+      "sources": [
+        "S78"
+      ],
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "subject_id": "person:lixin-xu",
+      "object_id": "person:yilun-chen-air"
+    },
+    {
+      "key": "Lixin Xu|共同作者|许人镜 Renjing Xu|WHIRL；arXiv:2609.06009",
+      "subject": "Lixin Xu",
+      "relation": "共同作者",
+      "object": "许人镜 Renjing Xu",
+      "period": "WHIRL；arXiv:2609.06009",
+      "status": "verified",
+      "sources": [
+        "S79",
+        "S80"
+      ],
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "subject_id": "person:lixin-xu",
+      "object_id": "person:renjing-xu"
+    },
+    {
+      "key": "Yanxu Meng|共同第一作者|Yibin Yan|JAM；arXiv:2612.10944",
+      "subject": "Yanxu Meng",
+      "relation": "共同第一作者",
+      "object": "Yibin Yan",
+      "period": "JAM；arXiv:2612.10944",
+      "status": "verified",
+      "sources": [
+        "S81"
+      ],
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "subject_id": "person:yanxu-meng",
+      "object_id": "person:yibin-yan"
+    },
+    {
+      "key": "Tal Oved|共同作者|Lior Wolf|Short Hops, Long Plans；arXiv:2612.11606",
+      "subject": "Tal Oved",
+      "relation": "共同作者",
+      "object": "Lior Wolf",
+      "period": "Short Hops, Long Plans；arXiv:2612.11606",
+      "status": "verified",
+      "sources": [
+        "S82"
+      ],
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "subject_id": "person:tal-oved",
+      "object_id": "person:lior-wolf"
     }
   ],
   "pending": [
@@ -3865,6 +4160,79 @@
       ],
       "first_seen": "2026-12-08",
       "last_verified": "2026-12-08"
+    },
+    {
+      "id": "arxiv:2609.06009",
+      "title": "WHIRL",
+      "first_published": "2026-09-05",
+      "version": "v1",
+      "kind": "historical_backfill",
+      "venue": "CoRL 2026（作者项目页及arXiv接收声明）",
+      "authors_focus": [
+        "Jiaju Yin",
+        "Zhenhui Zhang",
+        "Lixin Xu",
+        "Renjing Xu",
+        "Arash Ajoudani"
+      ],
+      "affiliation_scope": "港科大（广州）、IIT、浙江大学；共同署名不推断师承。",
+      "summary": "以人类接管标签训练潜在世界模型的风险头，对残差RL actor施加风险塑形；基于ResFiT式残差学习。五项16-DoF LEAP Hand真机任务；复杂抓取报告96.7%成功率，按步计干预负担最高降低84%；不同指标不混算。",
+      "sources": [
+        "S79",
+        "S80"
+      ],
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09"
+    },
+    {
+      "id": "arxiv:2612.10944",
+      "title": "JAM",
+      "first_published": "2026-12-04",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv技术报告",
+      "authors_focus": [
+        "Yanxu Meng",
+        "Yibin Yan",
+        "Ya Zhang",
+        "Weidi Xie"
+      ],
+      "affiliation_scope": "上海交通大学人工智能学院；前两位共同一作。",
+      "summary": "共享因果预测器学习潜状态转移与动作生成，含分布正则及运动对齐；90M策略不含冻结文本编码器。RoboTwin Small 72.44%，低于Fast-WAM 91.83%。",
+      "baseline": "Action imitation only",
+      "baseline_value": 88,
+      "result_value": 98.4,
+      "delta_percentage_points": 10.4,
+      "protocol": "Table 3 LIBERO四套件40任务，同训练预算及评测协议；去掉world prediction单项为97.1%，不能把全量增益归给该项。",
+      "sources": [
+        "S81"
+      ],
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09"
+    },
+    {
+      "id": "arxiv:2612.11606",
+      "title": "Short Hops, Long Plans",
+      "first_published": "2026-12-07",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Tal Oved",
+        "Lior Wolf"
+      ],
+      "affiliation_scope": "Tel Aviv University；仅确认共著。",
+      "summary": "离线状态经验图搜索提供子目标，JEPA只做短程预测；图边代价来自数据转移而非累计潜空间距离，不重新训练世界模型。",
+      "baseline": "HamJEPA直接规划",
+      "baseline_value": 15,
+      "result_value": 63,
+      "delta_percentage_points": 48,
+      "protocol": "PushT目标距离75环境步，200组配对episode、3随机种子；50步29%→70%（+41pp）；仿真，依赖经验覆盖。",
+      "sources": [
+        "S82"
+      ],
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09"
     }
   ],
   "sources": [
@@ -4551,6 +4919,60 @@
       "evidence": "作者、控制相关潜转移、证据门控；全文未取到",
       "checked_at": "2026-12-08",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S77",
+      "title": "魏松林本人主页",
+      "url": "https://songlin.github.io/",
+      "published": "未署更新日；含2026论文",
+      "evidence": "USC博士在读及Yue Wang指导，北大CFCS与王鹤研究合作",
+      "checked_at": "2026-12-09",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S78",
+      "title": "Lixin Xu 本人主页",
+      "url": "https://davidlxu.github.io/",
+      "published": "未署更新日；含2026论文",
+      "evidence": "学位与入学日期，许人镜博士指导，邵林与陈亦伦组访问实习",
+      "checked_at": "2026-12-09",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S79",
+      "title": "WHIRL 论文正文",
+      "url": "https://arxiv.org/html/2609.06009v1",
+      "published": "2026-09-05 v1",
+      "evidence": "作者、署名、接管风险监督与真机实验",
+      "checked_at": "2026-12-09",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S80",
+      "title": "WHIRL 作者项目页",
+      "url": "https://whirl-dexterous.github.io/",
+      "published": "CoRL 2026；未署网页日期",
+      "evidence": "作者、共同一作及通讯作者、作者声明CoRL接收",
+      "checked_at": "2026-12-09",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S81",
+      "title": "JAM 论文正文",
+      "url": "https://arxiv.org/html/2612.10944v1",
+      "published": "2026-12-04 v1",
+      "evidence": "作者与署名、Table 3同预算消融、Table 2 RoboTwin",
+      "checked_at": "2026-12-09",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S82",
+      "title": "Short Hops, Long Plans 论文正文",
+      "url": "https://arxiv.org/html/2612.11606v1",
+      "published": "2026-12-07 v1",
+      "evidence": "作者与署名、200组配对规划实验、三随机种子",
+      "checked_at": "2026-12-09",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -4615,6 +5037,16 @@
       "new_works": 3,
       "new_sources": 6,
       "description": "历史补录陈煜星、Lars Ankile及ResFiT；新增FAR（UCSD/Adobe）和Φ-WAM成果；新增2份核心档案、7条已证实关系、3项成果、6份来源，3项待核实不变。"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 8,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 6,
+      "description": "历史补录魏松林、Lixin Xu、WHIRL；近期JAM和Short Hops；JAM首次提交日期核实为12月4日。截至2026-12-09三项任务第60/57/63期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。"
     }
   ]
 }
