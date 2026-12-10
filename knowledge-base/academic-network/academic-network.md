@@ -2,9 +2,17 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **27份核心人物档案、108条已证实关系、3项待核实记录、25项研究成果索引**。其中12项为历史代表成果或补录，13项为近期成果（含企业技术报告）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入27份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **29份核心人物档案、117条已证实关系、3项待核实记录、29项研究成果索引**。其中13项为历史代表成果或补录，16项为近期成果（含企业技术报告）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入29份完整人物档案。
 
 # 最近更新
+
+**2026年12月10日 增量核验**
+
+- 历史补录Yixiang Chen、张同和及FlowWAM；新增SPARK、CRISP、PIVOT三项12月8日预印本。Peiyan Li个人主页正文未能取得，暂仅按论文共同一作建辅助节点；原3项待核实不变。 新增2份核心档案、9条关系、4项成果、8份来源。
+
+- 截至2026-12-10三项任务第61/58/64期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。
+
+- CRISP区分oracle与RGB-D障碍状态；PIVOT区分同数据基线和初始策略；SPARK跨套件范围不相减。
 
 **2026年12月9日 增量核验**
 
@@ -53,15 +61,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-09 第60期，可访问部分 | 魏松林、Lixin Xu、WHIRL |
-| 具身智能核心实验室每日介绍 | 2026-12-09 第57期，可访问部分 | JAM、Short Hops |
-| 国内外具身智能行业情报汇总 | 2026-12-09 第63期，可访问部分 | Short Hops跨任务去重；Spirit v1.8报告直开失败暂缓 |
+| 具身智能领域人物工作经历介绍 | 2026-12-10 第61期，可访问部分 | Yixiang Chen、张同和、FlowWAM |
+| 具身智能核心实验室每日介绍 | 2026-12-10 第58期，可访问部分 | SPARK、CRISP |
+| 国内外具身智能行业情报汇总 | 2026-12-10 第64期，可访问部分 | PIVOT |
 
-**历史覆盖范围：** 截至2026-12-09三项任务第60/57/63期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。 本库从2026年12月4日建立独立去重基线。
+**历史覆盖范围：** 截至2026-12-10三项任务第61/58/64期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–9日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–10日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -78,6 +86,7 @@
 | Ying Wang | McGill 计算机科学、统计学及金融理学学士；NYU数据科学硕士；2024-09起NYU博士在读，与Mengye Ren、Yann LeCun开展世界模型研究。 | NYU CILVR Lab；JEPA、潜在规划、测试时适应。主页称AdaJEPA获NeurIPS 2026 Continual World Models研讨会Spotlight及最佳论文亚军，奖项未独立核实。 | 2026年夏AMI Labs研究实习。 | [S66](https://yingwangg.github.io/) [S67](https://arxiv.org/abs/2606.32026) |
 | Lars Ankile | 挪威科技大学本科背景；Harvard Data Science M.Eng.；Stanford计算机博士在读，导师Chelsea Finn。 | 机器人学习与强化学习；曾访问MIT Improbable AI Lab，与Pulkit Agrawal研究合作，不认定正式学位导师。 | 入读Stanford前曾在Amazon FAR实习，研究残差off-policy RL；具体起止未公开。 | [S72](https://ankile.com/) [S73](https://arxiv.org/abs/2509.19301) [S74](https://residual-offpolicy-rl.github.io/) |
 | 魏松林 Songlin Wei | USC计算机博士在读（本人主页称二年级），导师Yue Wang；此前在北大CFCS与王鹤开展研究，本科学位及正式学位指导关系未核实。 | 人形机器人基础模型及面向评测的仿真；主页列Ψ₀、SIMPLE等成果。 | 企业任职未核实。 | [S77](https://songlin.github.io/) |
+| 张同和 Tonghe Zhang | 清华电子工程本科2021-09至2025-06；CMU机器人硕士在读（2025年入学，主页教育栏与动态月份有差异），导师Guanya Shi。 | CMU RI LeCAR Lab；在线RL与流策略、人形控制、机器人策略自主改进。 | 2024-07至10松延动力实习；2025-08至11 CMU×Meta FAIR合作；2026-01至05 CMU×NVIDIA GEAR合作；2026-06起Amazon FAR预训练实习（本人主页）。合作不等于雇佣。 | [S84](https://tonghezhang.com/) [S85](https://www.ri.cmu.edu/ri-people/tonghe-zhang/) |
 
 ## 视觉与操作
 
@@ -104,6 +113,7 @@
 | Ziwei Wang | 清华物理系本科2018，自动化系博士2023，导师 Jiwen Lu；其后在 CMU Robotics Institute 随 Changliu Liu 做博士后。 | NTU EEE 助理教授、PINE Lab 主任；机器人操作基础模型、视觉与机器学习。 | 企业正式任职未核实；LoopEngine 与 GigaAI 署名合作不等于雇佣。 | [S52](https://ziweiwangthu.github.io/) [S53](https://pine-lab-ntu.github.io/team.html) [S54](https://arxiv.org/html/2612.06147v1) |
 | 陈煜星 Yuxing Chen | 北京大学物理学院本科2024；北大计算机学院博士在读，导师王鹤。 | EPIC Lab；物理仿真、柔性物体操作、灵巧手。 | 企业任职及实习未核实。 | [S71](https://chen01yx.github.io/) |
 | Lixin Xu | 青岛大学机械工程本科2021-06；Georgia Tech ECE硕士2024-12；2025-08起HKUST（广州）机器人博士在读，导师许人镜 Renjing Xu。 | 灵巧操作策略、Sim-to-Real与机器人基础模型；2024-06至12月访问NUS邵林组，2025-01至06月访问清华AIR陈亦伦组；2025-06至08月港科大（广州）研究助理。 | 企业任职未核实；上述访问为研究实习。 | [S78](https://davidlxu.github.io/) [S79](https://arxiv.org/html/2609.06009v1) [S80](https://whirl-dexterous.github.io/) |
+| Yixiang Chen | 哈尔滨工业大学自动化工学学士；CASIA计算机博士在读，王亮指导、黄岩联合指导；入学时间未明确。 | MAIS全国重点实验室；WAM、视频机器人学习、VLA；FlowWAM共同一作。 | 企业实习与任职未核实；论文企业署名不等于本人任职。 | [S83](https://yixiang-chen.cn/) [S86](https://arxiv.org/abs/2607.13017) [S87](https://flow-wam.github.io/) |
 
 # 关系图谱
 
@@ -281,6 +291,20 @@ flowchart TD
 
 证据：[S77](https://songlin.github.io/) [S78](https://davidlxu.github.io/) [S79](https://arxiv.org/html/2609.06009v1)。
 
+## CASIA—CMU：视频世界动作模型与流策略学习
+
+```mermaid
+flowchart TD
+  LW["王亮 Liang Wang"] -->|"博士指导"| YC["Yixiang Chen"]
+  YH["黄岩 Yan Huang"] -->|"博士联合指导"| YC
+  YC ---|"FlowWAM共同一作"| PL["Peiyan Li"]
+  GS["Guanya Shi"] -->|"硕士指导"| TZ["张同和"]
+  TZ -->|"实验室成员"| LC["CMU LeCAR"]
+  TZ -->|"2026年6月起研究实习"| AF["Amazon FAR"]
+```
+
+证据：[S83](https://yixiang-chen.cn/) [S84](https://tonghezhang.com/) [S85](https://www.ri.cmu.edu/ri-people/tonghe-zhang/) [S86](https://arxiv.org/abs/2607.13017) [S87](https://flow-wam.github.io/)。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -300,6 +324,8 @@ flowchart TD
 | 潜在世界模型测试时适应（分析） | Ying Wang、Mengye Ren、Yann LeCun | 执行反馈用于潜在模型在线适应；与历史记忆方向有关，但不等同固定团队。[S67](https://arxiv.org/abs/2606.32026) |
 | 残差RL与柔性操作（分析） | Finn—Ankile；王鹤—陈煜星 | 分别从策略后训练和仿真/柔性操作切入；不同研究团队，并非固定合作派系。[S71](https://chen01yx.github.io/) [S72](https://ankile.com/) [S74](https://residual-offpolicy-rl.github.io/) |
 | 人形基础模型与安全残差RL（分析） | 魏松林、Yue Wang；Lixin Xu、许人镜 | 前者聚焦人形VLA及仿真，后者将人工接管转为风险监督；WHIRL沿用ResFiT式残差学习，属方法连接而非固定师承。[S77](https://songlin.github.io/) [S78](https://davidlxu.github.io/) [S79](https://arxiv.org/html/2609.06009v1) |
+| 视频动作表征与流策略学习（分析） | CASIA Yixiang Chen、Peiyan Li；CMU 张同和 | FlowWAM研究视频原生动作表示，张同和研究流策略RL与部署改进；主题关联不代表师承或共同实验室。[S83](https://yixiang-chen.cn/) [S84](https://tonghezhang.com/) [S86](https://arxiv.org/abs/2607.13017) [S87](https://flow-wam.github.io/) |
+| 持续学习、后缀安全与部署后训练（分析） | SPARK、CRISP、PIVOT | 分别稳定知识读取、利用未执行动作做风险优化、用异质经验更新策略；是三个互补问题。[S88](https://arxiv.org/html/2612.13298v1) [S89](https://arxiv.org/html/2612.13380v1) [S90](https://arxiv.org/html/2612.13002v1) |
 
 # 研究成果索引
 
@@ -320,6 +346,9 @@ flowchart TD
 | Φ-WAM；2026-12-04；预印本 | Shuaiyang Xie、Yuxi Wang等 | 预测控制相关的潜在转移，基于一致性监督的残差门控控制预测对动作生成的影响。 摘要列LIBERO、LIBERO-Plus Long及真机；全文未成功回读，定量对照暂不入库。 | [S76](https://arxiv.org/abs/2612.06836) |
 | JAM；2026-12-04；arXiv技术报告 | Yanxu Meng、Yibin Yan、Ya Zhang、Weidi Xie；上海交通大学人工智能学院；前两位共同一作。 | 共享因果预测器学习潜状态转移与动作生成，含分布正则及运动对齐；90M策略不含冻结文本编码器。RoboTwin Small 72.44%，低于Fast-WAM 91.83%。 Baseline：Action imitation only 88% → 98.4%（+10.4pp）；Table 3 LIBERO四套件40任务，同训练预算及评测协议；去掉world prediction单项为97.1%，不能把全量增益归给该项。 | [S81](https://arxiv.org/html/2612.10944v1) |
 | Short Hops, Long Plans；2026-12-07；arXiv预印本 | Tal Oved、Lior Wolf；Tel Aviv University；仅确认共著。 | 离线状态经验图搜索提供子目标，JEPA只做短程预测；图边代价来自数据转移而非累计潜空间距离，不重新训练世界模型。 Baseline：HamJEPA直接规划 15% → 63%（+48pp）；PushT目标距离75环境步，200组配对episode、3随机种子；50步29%→70%（+41pp）；仿真，依赖经验覆盖。 | [S82](https://arxiv.org/html/2612.11606v1) |
+| SPARK；2026-12-08；预印本 | Vishal Thengane、Yunpeng Li、Xiatian Zhu、Shengfeng He；Surrey、Wollongong、SMU、King’s College London署名；不推定师承。 | 分开诊断知识保留与动作读取；SPARK-D稳定逆动力学读取，SPARK-P冻结骨干并学习任务prefix。 三套LIBERO持续训练结束后仿真；原生动作9.6–37.0%，普通IDM 55.2–59.4%；SPARK-D 84.6–97.4%，SPARK-P 85.2–95.4%；跨套件范围不直接相减，结论限于论文ReGen协议。 | [S88](https://arxiv.org/html/2612.13298v1) |
+| CRISP；2026-12-08；预印本 | Junjie Ding、Zeyi Liu、Xiao He；清华自动化系与具身智能机器人研究院、NTU、Northeastern署名；不推定师承。 | 利用chunk未执行后缀预测障碍风险，优化完整动作序列，首个修正动作再经CBF；冻结FastWAM。 Table II动态障碍仿真，oracle障碍状态，480回合；全机器人无接触安全完成率51.7%→71.0%；RGB-D同感知配置22.5%→36.9%；真机仅演示。 | [S89](https://arxiv.org/html/2612.13380v1) |
+| PIVOT；2026-12-08；预印本 | Shenghan Lin、Zhecheng Yuan、Huazhe Xu；清华IIIS、上海期智研究院、PokeBot署名；Lin论文标注共同贡献及项目负责人。 | TRFO利用带符号优势及冻结参考策略约束，在flow matching目标中吸收示教、人工纠正和自主rollout。 Figure 5扎带双臂真机任务；同异质数据预算HG-DAgger 51%、RECAP 55%、TRFO 86%。Figure 4初始策略49%→86%，纸盒60%→82%，袋装32%→76%。 | [S90](https://arxiv.org/html/2612.13002v1) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -339,10 +368,11 @@ flowchart TD
 | AdaJEPA；2026-06-30；预印本 | Ying Wang、Oumayma Bounou、Yann LeCun、Mengye Ren | MPC每次执行后用实际状态转移自监督更新潜在世界模型，再规划；冻结模型为对照，单次梯度更新可改善目标到达；未摘录具体数值。 | [S67](https://arxiv.org/abs/2606.32026) |
 | ResFiT；2025-09-23预印本；ICRA 2026（作者主页） | Lars Ankile、Pieter Abbeel等；Amazon FAR实习合作 | 固定BC基策略，以off-policy RL学习逐步残差修正；稀疏二元奖励。 BoxClean仿真收敛步数：PPO残差40M → off-policy TD3 200k。 | [S72](https://ankile.com/) [S73](https://arxiv.org/abs/2509.19301) [S74](https://residual-offpolicy-rl.github.io/) |
 | WHIRL；2026-09-05；CoRL 2026（作者项目页及arXiv接收声明） | Jiaju Yin、Zhenhui Zhang、Lixin Xu、Renjing Xu、Arash Ajoudani；港科大（广州）、IIT、浙江大学；共同署名不推断师承。 | 以人类接管标签训练潜在世界模型的风险头，对残差RL actor施加风险塑形；基于ResFiT式残差学习。五项16-DoF LEAP Hand真机任务；复杂抓取报告96.7%成功率，按步计干预负担最高降低84%；不同指标不混算。 | [S79](https://arxiv.org/html/2609.06009v1) [S80](https://whirl-dexterous.github.io/) |
+| FlowWAM；2026-07-14；预印本（历史补录） | CASIA、UCAS、FiveAges、MBZUAI、Alibaba Group；Chen与Li共同一作，Huang与Wang通讯作者。 | 共享视频生成先验的双流扩散，以光流作为动作表征；可用无动作标签视频预训练。RoboTwin Clean 92.94%、Random 92.14%；WorldArena EWMScore 63.71；作者报告结果，未摘录匹配基线。 | [S86](https://arxiv.org/abs/2607.13017) [S87](https://flow-wam.github.io/) |
 
 # 关系证据明细
 
-以下108条为截至2026年12月9日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下117条为截至2026年12月10日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -396,6 +426,9 @@ flowchart TD
 | 许人镜 Renjing Xu | 博士指导 | Lixin Xu | HKUST（广州）；2025-08起博士在读 | [S78](https://davidlxu.github.io/) |
 | Lixin Xu | 访问研究实习（课题组） | 邵林 Lin Shao | NUS；2024-06至12月；非学位指导 | [S78](https://davidlxu.github.io/) |
 | Lixin Xu | 访问研究实习（课题组） | 陈亦伦 Yilun Chen | 清华AIR；2025-01至06月；非学位指导 | [S78](https://davidlxu.github.io/) |
+| 王亮 Liang Wang | 博士指导 | Yixiang Chen | CASIA博士在读阶段；起始时间未明确 | [S83](https://yixiang-chen.cn/) |
+| 黄岩 Yan Huang | 博士联合指导 | Yixiang Chen | CASIA博士在读阶段；起始时间未明确 | [S83](https://yixiang-chen.cn/) |
+| Guanya Shi | 硕士指导 | 张同和 Tonghe Zhang | CMU MSR；2025年入学 | [S84](https://tonghezhang.com/) [S85](https://www.ri.cmu.edu/ri-people/tonghe-zhang/) |
 
 ## 学术机构、企业任职与创业
 
@@ -429,6 +462,8 @@ flowchart TD
 | Haoxuan Wang | 研究实习 | Cisco Research | 2025-05至08；2026-06起第二段 | [S61](https://hatchetproject.github.io/) |
 | Ying Wang | 研究实习 | AMI Labs | 2026年夏 | [S66](https://yingwangg.github.io/) |
 | Lars Ankile | 研究实习 | Amazon FAR | 入读Stanford前；ResFiT项目 | [S72](https://ankile.com/) [S74](https://residual-offpolicy-rl.github.io/) |
+| 张同和 Tonghe Zhang | 实验室成员 | CMU LeCAR Lab | CMU硕士在读阶段；官方名册 | [S85](https://www.ri.cmu.edu/ri-people/tonghe-zhang/) |
+| 张同和 Tonghe Zhang | 研究实习 | Amazon FAR | 2026-06起；本人主页现列 | [S84](https://tonghezhang.com/) |
 
 ## 论文合作与项目角色
 
@@ -466,6 +501,10 @@ flowchart TD
 | Lixin Xu | 共同作者 | 许人镜 Renjing Xu | WHIRL；arXiv:2609.06009 | [S79](https://arxiv.org/html/2609.06009v1) [S80](https://whirl-dexterous.github.io/) |
 | Yanxu Meng | 共同第一作者 | Yibin Yan | JAM；arXiv:2612.10944 | [S81](https://arxiv.org/html/2612.10944v1) |
 | Tal Oved | 共同作者 | Lior Wolf | Short Hops, Long Plans；arXiv:2612.11606 | [S82](https://arxiv.org/html/2612.11606v1) |
+| Yixiang Chen | 共同第一作者 | Peiyan Li | FlowWAM；arXiv:2607.13017 | [S86](https://arxiv.org/abs/2607.13017) [S87](https://flow-wam.github.io/) |
+| Vishal Thengane | 共同作者 | Xiatian Zhu | SPARK；arXiv:2612.13298 | [S88](https://arxiv.org/html/2612.13298v1) |
+| Junjie Ding | 共同作者 | 何潇 Xiao He | CRISP；arXiv:2612.13380 | [S89](https://arxiv.org/html/2612.13380v1) |
+| Shenghan Lin | 共同作者 | Huazhe Xu | PIVOT；arXiv:2612.13002 | [S90](https://arxiv.org/html/2612.13002v1) |
 
 # 待核实关系与字段
 
@@ -494,7 +533,7 @@ flowchart TD
 
 # 来源索引
 
-S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -580,3 +619,11 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S80 WHIRL 作者项目页](https://whirl-dexterous.github.io/) | CoRL 2026；未署网页日期 | 作者、共同一作及通讯作者、作者声明CoRL接收；核验2026-12-09 |
 | [S81 JAM 论文正文](https://arxiv.org/html/2612.10944v1) | 2026-12-04 v1 | 作者与署名、Table 3同预算消融、Table 2 RoboTwin；核验2026-12-09 |
 | [S82 Short Hops, Long Plans 论文正文](https://arxiv.org/html/2612.11606v1) | 2026-12-07 v1 | 作者与署名、200组配对规划实验、三随机种子；核验2026-12-09 |
+| [S83 Yixiang Chen 本人主页](https://yixiang-chen.cn/) | 未署更新日；含2026年论文 | 哈工大本科、CASIA MAIS博士在读、王亮指导及黄岩联合指导；核验2026-12-10 |
+| [S84 张同和本人主页](https://tonghezhang.com/) | 未署更新日；含2026-10动态 | 清华本科、CMU硕士、Guanya Shi指导、实习起止；核验2026-12-10 |
+| [S85 CMU RI 张同和官方人员页](https://www.ri.cmu.edu/ri-people/tonghe-zhang/) | 未署更新日 | MSR在读、Guanya Shi导师、LeCAR Lab归属；核验2026-12-10 |
+| [S86 FlowWAM arXiv原始记录](https://arxiv.org/abs/2607.13017) | 2026-07-14 v1 | 作者、光流动作表示、RoboTwin和WorldArena结果；核验2026-12-10 |
+| [S87 FlowWAM 作者项目页](https://flow-wam.github.io/) | 2026年预印本；网页未署发布日期 | 共同一作、署名机构与通讯作者、方法；核验2026-12-10 |
+| [S88 SPARK 论文正文](https://arxiv.org/html/2612.13298v1) | 2026-12-08 v1 | 作者与署名、持续学习诊断、三套LIBERO结果；核验2026-12-10 |
+| [S89 CRISP 论文正文](https://arxiv.org/html/2612.13380v1) | 2026-12-08 v1 | 作者与署名、完整chunk风险优化、Table I–II仿真；核验2026-12-10 |
+| [S90 PIVOT 论文正文](https://arxiv.org/html/2612.13002v1) | 2026-12-08 v1 | 作者、署名、TRFO及Figure 4–5真机同数据对照；核验2026-12-10 |
