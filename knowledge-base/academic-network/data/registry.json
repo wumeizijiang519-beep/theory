@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 27,
-    "verified_relations": 108,
+    "core_profiles": 29,
+    "verified_relations": 117,
     "pending_items": 3,
-    "works": 25,
-    "source_references": 82,
-    "history_scope": "2026-12-04独立基线；截至2026-12-09三项任务第60/57/63期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。"
+    "works": 29,
+    "source_references": 90,
+    "history_scope": "2026-12-04独立基线；截至2026-12-10三项任务第61/58/64期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -1432,6 +1432,185 @@
         "S79",
         "S80"
       ]
+    },
+    {
+      "id": "person:yixiang-chen-casia",
+      "type": "person",
+      "name": "Yixiang Chen",
+      "aliases": [
+        "Yixiang Chen"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://yixiang-chen.cn/",
+      "sources": [
+        "S83",
+        "S86",
+        "S87"
+      ]
+    },
+    {
+      "id": "person:tonghe-zhang",
+      "type": "person",
+      "name": "张同和 Tonghe Zhang",
+      "aliases": [
+        "Tonghe Zhang",
+        "张同和"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://tonghezhang.com/",
+      "sources": [
+        "S84",
+        "S85"
+      ]
+    },
+    {
+      "id": "person:liang-wang-casia",
+      "type": "person",
+      "name": "王亮 Liang Wang",
+      "aliases": [
+        "王亮 Liang Wang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S83",
+        "S86",
+        "S87"
+      ]
+    },
+    {
+      "id": "person:yan-huang-casia",
+      "type": "person",
+      "name": "黄岩 Yan Huang",
+      "aliases": [
+        "黄岩 Yan Huang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S83",
+        "S86",
+        "S87"
+      ]
+    },
+    {
+      "id": "person:peiyan-li-casia",
+      "type": "person",
+      "name": "Peiyan Li",
+      "aliases": [
+        "Peiyan Li"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S86",
+        "S87"
+      ]
+    },
+    {
+      "id": "person:guanya-shi",
+      "type": "person",
+      "name": "Guanya Shi",
+      "aliases": [
+        "Guanya Shi"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S84",
+        "S85"
+      ]
+    },
+    {
+      "id": "organization:cmu-lecar",
+      "type": "organization",
+      "name": "CMU LeCAR Lab",
+      "aliases": [
+        "CMU LeCAR Lab"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S85"
+      ]
+    },
+    {
+      "id": "person:vishal-thengane",
+      "type": "person",
+      "name": "Vishal Thengane",
+      "aliases": [
+        "Vishal Thengane"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S88"
+      ]
+    },
+    {
+      "id": "person:xiatian-zhu",
+      "type": "person",
+      "name": "Xiatian Zhu",
+      "aliases": [
+        "Xiatian Zhu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S88"
+      ]
+    },
+    {
+      "id": "person:junjie-ding-tsinghua",
+      "type": "person",
+      "name": "Junjie Ding",
+      "aliases": [
+        "Junjie Ding"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S89"
+      ]
+    },
+    {
+      "id": "person:xiao-he-tsinghua",
+      "type": "person",
+      "name": "何潇 Xiao He",
+      "aliases": [
+        "何潇 Xiao He"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S89"
+      ]
+    },
+    {
+      "id": "person:shenghan-lin",
+      "type": "person",
+      "name": "Shenghan Lin",
+      "aliases": [
+        "Shenghan Lin"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S90"
+      ]
+    },
+    {
+      "id": "person:huazhe-xu",
+      "type": "person",
+      "name": "Huazhe Xu",
+      "aliases": [
+        "Huazhe Xu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与对应关系",
+      "sources": [
+        "S90"
+      ]
     }
   ],
   "profiles": [
@@ -1976,6 +2155,46 @@
       "checked_at": "2026-12-09",
       "first_seen": "2026-12-09",
       "profile_status": "core"
+    },
+    {
+      "id": "yixiang-chen-casia",
+      "name": "Yixiang Chen",
+      "group": "国内团队",
+      "home": "https://yixiang-chen.cn/",
+      "education": "哈尔滨工业大学自动化工学学士；CASIA计算机博士在读，王亮指导、黄岩联合指导；入学时间未明确。",
+      "academic": "MAIS全国重点实验室；WAM、视频机器人学习、VLA；FlowWAM共同一作。",
+      "industry": "企业实习与任职未核实；论文企业署名不等于本人任职。",
+      "sources": [
+        "S83",
+        "S86",
+        "S87"
+      ],
+      "checked_at": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "profile_status": "core",
+      "aliases": [
+        "Yixiang Chen"
+      ]
+    },
+    {
+      "id": "tonghe-zhang",
+      "name": "张同和 Tonghe Zhang",
+      "group": "机器人学习",
+      "home": "https://tonghezhang.com/",
+      "education": "清华电子工程本科2021-09至2025-06；CMU机器人硕士在读（2025年入学，主页教育栏与动态月份有差异），导师Guanya Shi。",
+      "academic": "CMU RI LeCAR Lab；在线RL与流策略、人形控制、机器人策略自主改进。",
+      "industry": "2024-07至10松延动力实习；2025-08至11 CMU×Meta FAIR合作；2026-01至05 CMU×NVIDIA GEAR合作；2026-06起Amazon FAR预训练实习（本人主页）。合作不等于雇佣。",
+      "sources": [
+        "S84",
+        "S85"
+      ],
+      "checked_at": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "profile_status": "core",
+      "aliases": [
+        "Tonghe Zhang",
+        "张同和"
+      ]
     }
   ],
   "relations": [
@@ -3611,6 +3830,143 @@
       "last_verified": "2026-12-09",
       "subject_id": "person:tal-oved",
       "object_id": "person:lior-wolf"
+    },
+    {
+      "key": "王亮 Liang Wang|博士指导|Yixiang Chen|CASIA博士在读阶段；起始时间未明确",
+      "subject": "王亮 Liang Wang",
+      "relation": "博士指导",
+      "object": "Yixiang Chen",
+      "period": "CASIA博士在读阶段；起始时间未明确",
+      "status": "verified",
+      "sources": [
+        "S83"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "subject_id": "person:liang-wang-casia",
+      "object_id": "person:yixiang-chen-casia"
+    },
+    {
+      "key": "黄岩 Yan Huang|博士联合指导|Yixiang Chen|CASIA博士在读阶段；起始时间未明确",
+      "subject": "黄岩 Yan Huang",
+      "relation": "博士联合指导",
+      "object": "Yixiang Chen",
+      "period": "CASIA博士在读阶段；起始时间未明确",
+      "status": "verified",
+      "sources": [
+        "S83"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "subject_id": "person:yan-huang-casia",
+      "object_id": "person:yixiang-chen-casia"
+    },
+    {
+      "key": "Guanya Shi|硕士指导|张同和 Tonghe Zhang|CMU MSR；2025年入学",
+      "subject": "Guanya Shi",
+      "relation": "硕士指导",
+      "object": "张同和 Tonghe Zhang",
+      "period": "CMU MSR；2025年入学",
+      "status": "verified",
+      "sources": [
+        "S84",
+        "S85"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "subject_id": "person:guanya-shi",
+      "object_id": "person:tonghe-zhang"
+    },
+    {
+      "key": "张同和 Tonghe Zhang|实验室成员|CMU LeCAR Lab|CMU硕士在读阶段；官方名册",
+      "subject": "张同和 Tonghe Zhang",
+      "relation": "实验室成员",
+      "object": "CMU LeCAR Lab",
+      "period": "CMU硕士在读阶段；官方名册",
+      "status": "verified",
+      "sources": [
+        "S85"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "subject_id": "person:tonghe-zhang",
+      "object_id": "organization:cmu-lecar"
+    },
+    {
+      "key": "张同和 Tonghe Zhang|研究实习|Amazon FAR|2026-06起；本人主页现列",
+      "subject": "张同和 Tonghe Zhang",
+      "relation": "研究实习",
+      "object": "Amazon FAR",
+      "period": "2026-06起；本人主页现列",
+      "status": "verified",
+      "sources": [
+        "S84"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "subject_id": "person:tonghe-zhang",
+      "object_id": "organization:amazon-far"
+    },
+    {
+      "key": "Yixiang Chen|共同第一作者|Peiyan Li|FlowWAM；arXiv:2607.13017",
+      "subject": "Yixiang Chen",
+      "relation": "共同第一作者",
+      "object": "Peiyan Li",
+      "period": "FlowWAM；arXiv:2607.13017",
+      "status": "verified",
+      "sources": [
+        "S86",
+        "S87"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "subject_id": "person:yixiang-chen-casia",
+      "object_id": "person:peiyan-li-casia"
+    },
+    {
+      "key": "Vishal Thengane|共同作者|Xiatian Zhu|SPARK；arXiv:2612.13298",
+      "subject": "Vishal Thengane",
+      "relation": "共同作者",
+      "object": "Xiatian Zhu",
+      "period": "SPARK；arXiv:2612.13298",
+      "status": "verified",
+      "sources": [
+        "S88"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "subject_id": "person:vishal-thengane",
+      "object_id": "person:xiatian-zhu"
+    },
+    {
+      "key": "Junjie Ding|共同作者|何潇 Xiao He|CRISP；arXiv:2612.13380",
+      "subject": "Junjie Ding",
+      "relation": "共同作者",
+      "object": "何潇 Xiao He",
+      "period": "CRISP；arXiv:2612.13380",
+      "status": "verified",
+      "sources": [
+        "S89"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "subject_id": "person:junjie-ding-tsinghua",
+      "object_id": "person:xiao-he-tsinghua"
+    },
+    {
+      "key": "Shenghan Lin|共同作者|Huazhe Xu|PIVOT；arXiv:2612.13002",
+      "subject": "Shenghan Lin",
+      "relation": "共同作者",
+      "object": "Huazhe Xu",
+      "period": "PIVOT；arXiv:2612.13002",
+      "status": "verified",
+      "sources": [
+        "S90"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "subject_id": "person:shenghan-lin",
+      "object_id": "person:huazhe-xu"
     }
   ],
   "pending": [
@@ -4233,6 +4589,102 @@
       ],
       "first_seen": "2026-12-09",
       "last_verified": "2026-12-09"
+    },
+    {
+      "id": "arxiv:2607.13017",
+      "title": "FlowWAM",
+      "first_published": "2026-07-14",
+      "version": "v1",
+      "kind": "historical_backfill",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Yixiang Chen",
+        "Peiyan Li",
+        "Yan Huang",
+        "Liang Wang"
+      ],
+      "affiliation_scope": "CASIA、UCAS、FiveAges、MBZUAI、Alibaba Group；Chen与Li共同一作，Huang与Wang通讯作者。",
+      "summary": "共享视频生成先验的双流扩散，以光流作为动作表征；可用无动作标签视频预训练。RoboTwin Clean 92.94%、Random 92.14%；WorldArena EWMScore 63.71；作者报告结果，未摘录匹配基线。",
+      "sources": [
+        "S86",
+        "S87"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "arxiv:2612.13298",
+      "title": "SPARK",
+      "first_published": "2026-12-08",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Vishal Thengane",
+        "Yunpeng Li",
+        "Xiatian Zhu",
+        "Shengfeng He"
+      ],
+      "affiliation_scope": "Surrey、Wollongong、SMU、King’s College London署名；不推定师承。",
+      "summary": "分开诊断知识保留与动作读取；SPARK-D稳定逆动力学读取，SPARK-P冻结骨干并学习任务prefix。",
+      "baseline": "原生动作专家；普通IDM",
+      "result_value": "SPARK-D 84.6–97.4%；SPARK-P 85.2–95.4%",
+      "protocol": "三套LIBERO持续训练结束后仿真；原生动作9.6–37.0%，普通IDM 55.2–59.4%；SPARK-D 84.6–97.4%，SPARK-P 85.2–95.4%；跨套件范围不直接相减，结论限于论文ReGen协议。",
+      "sources": [
+        "S88"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "arxiv:2612.13380",
+      "title": "CRISP",
+      "first_published": "2026-12-08",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Junjie Ding",
+        "Zeyi Liu",
+        "Xiao He"
+      ],
+      "affiliation_scope": "清华自动化系与具身智能机器人研究院、NTU、Northeastern署名；不推定师承。",
+      "summary": "利用chunk未执行后缀预测障碍风险，优化完整动作序列，首个修正动作再经CBF；冻结FastWAM。",
+      "baseline": "CBF alone",
+      "baseline_value": 51.7,
+      "result_value": 71,
+      "delta_percentage_points": 19.3,
+      "protocol": "Table II动态障碍仿真，oracle障碍状态，480回合；全机器人无接触安全完成率51.7%→71.0%；RGB-D同感知配置22.5%→36.9%；真机仅演示。",
+      "sources": [
+        "S89"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "arxiv:2612.13002",
+      "title": "PIVOT",
+      "first_published": "2026-12-08",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Shenghan Lin",
+        "Zhecheng Yuan",
+        "Huazhe Xu"
+      ],
+      "affiliation_scope": "清华IIIS、上海期智研究院、PokeBot署名；Lin论文标注共同贡献及项目负责人。",
+      "summary": "TRFO利用带符号优势及冻结参考策略约束，在flow matching目标中吸收示教、人工纠正和自主rollout。",
+      "baseline": "RECAP",
+      "baseline_value": 55,
+      "result_value": 86,
+      "delta_percentage_points": 31,
+      "protocol": "Figure 5扎带双臂真机任务；同异质数据预算HG-DAgger 51%、RECAP 55%、TRFO 86%。Figure 4初始策略49%→86%，纸盒60%→82%，袋装32%→76%。",
+      "sources": [
+        "S90"
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     }
   ],
   "sources": [
@@ -4973,6 +5425,78 @@
       "evidence": "作者与署名、200组配对规划实验、三随机种子",
       "checked_at": "2026-12-09",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S83",
+      "title": "Yixiang Chen 本人主页",
+      "url": "https://yixiang-chen.cn/",
+      "published": "未署更新日；含2026年论文",
+      "evidence": "哈工大本科、CASIA MAIS博士在读、王亮指导及黄岩联合指导",
+      "checked_at": "2026-12-10",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S84",
+      "title": "张同和本人主页",
+      "url": "https://tonghezhang.com/",
+      "published": "未署更新日；含2026-10动态",
+      "evidence": "清华本科、CMU硕士、Guanya Shi指导、实习起止",
+      "checked_at": "2026-12-10",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S85",
+      "title": "CMU RI 张同和官方人员页",
+      "url": "https://www.ri.cmu.edu/ri-people/tonghe-zhang/",
+      "published": "未署更新日",
+      "evidence": "MSR在读、Guanya Shi导师、LeCAR Lab归属",
+      "checked_at": "2026-12-10",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S86",
+      "title": "FlowWAM arXiv原始记录",
+      "url": "https://arxiv.org/abs/2607.13017",
+      "published": "2026-07-14 v1",
+      "evidence": "作者、光流动作表示、RoboTwin和WorldArena结果",
+      "checked_at": "2026-12-10",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S87",
+      "title": "FlowWAM 作者项目页",
+      "url": "https://flow-wam.github.io/",
+      "published": "2026年预印本；网页未署发布日期",
+      "evidence": "共同一作、署名机构与通讯作者、方法",
+      "checked_at": "2026-12-10",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S88",
+      "title": "SPARK 论文正文",
+      "url": "https://arxiv.org/html/2612.13298v1",
+      "published": "2026-12-08 v1",
+      "evidence": "作者与署名、持续学习诊断、三套LIBERO结果",
+      "checked_at": "2026-12-10",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S89",
+      "title": "CRISP 论文正文",
+      "url": "https://arxiv.org/html/2612.13380v1",
+      "published": "2026-12-08 v1",
+      "evidence": "作者与署名、完整chunk风险优化、Table I–II仿真",
+      "checked_at": "2026-12-10",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S90",
+      "title": "PIVOT 论文正文",
+      "url": "https://arxiv.org/html/2612.13002v1",
+      "published": "2026-12-08 v1",
+      "evidence": "作者、署名、TRFO及Figure 4–5真机同数据对照",
+      "checked_at": "2026-12-10",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -5047,6 +5571,16 @@
       "new_works": 3,
       "new_sources": 6,
       "description": "历史补录魏松林、Lixin Xu、WHIRL；近期JAM和Short Hops；JAM首次提交日期核实为12月4日。截至2026-12-09三项任务第60/57/63期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 9,
+      "new_pending_items": 0,
+      "new_works": 4,
+      "new_sources": 8,
+      "description": "历史补录Yixiang Chen、张同和及FlowWAM；新增SPARK、CRISP、PIVOT三项12月8日预印本。Peiyan Li个人主页正文未能取得，暂仅按论文共同一作建辅助节点；原3项待核实不变。"
     }
   ]
 }
