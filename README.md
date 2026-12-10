@@ -34,3 +34,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 - 2026-12-08 · [第056讲：计算价值与自适应推理](lectures/056-value-of-computation.md)
 - 2026-12-09 · [第057讲：运动学树与跨本体动作重定向](lectures/057-hand-topology-retargeting.md)
 - 2026-12-10 · [第058讲：示教可学习性与条件方差诊断](lectures/058-demonstration-learnability.md)
+- 2026-12-11 · [第059讲：任务级能效与失败成本](lectures/059-energy-per-success.md)
