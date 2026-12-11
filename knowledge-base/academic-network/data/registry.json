@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 29,
-    "verified_relations": 117,
+    "core_profiles": 31,
+    "verified_relations": 127,
     "pending_items": 3,
-    "works": 29,
-    "source_references": 90,
-    "history_scope": "2026-12-04独立基线；截至2026-12-10三项任务第61/58/64期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。"
+    "works": 32,
+    "source_references": 96,
+    "history_scope": "2026-12-04独立基线；截至2026-12-11三项任务第62/59/65期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -1611,6 +1611,153 @@
       "sources": [
         "S90"
       ]
+    },
+    {
+      "id": "person:tianyuan-dai",
+      "type": "person",
+      "name": "Tianyuan (Roger) Dai",
+      "aliases": [
+        "Tianyuan Dai",
+        "Roger Dai",
+        "Tianyuan (Roger) Dai"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://rogerdai1217.github.io/",
+      "sources": [
+        "S91"
+      ]
+    },
+    {
+      "id": "person:qiyuan-zhuang",
+      "type": "person",
+      "name": "Qiyuan Zhuang",
+      "aliases": [
+        "Qiyuan Zhuang"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://watereand.github.io/",
+      "sources": [
+        "S92",
+        "S93"
+      ]
+    },
+    {
+      "id": "person:xiu-shen-wei",
+      "type": "person",
+      "name": "魏秀参 Xiu-Shen Wei",
+      "aliases": [
+        "魏秀参 Xiu-Shen Wei"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次一手来源的具体身份",
+      "sources": [
+        "S92",
+        "S93"
+      ]
+    },
+    {
+      "id": "organization:x-humanoid",
+      "type": "organization",
+      "name": "北京人形机器人创新中心",
+      "aliases": [
+        "北京人形机器人创新中心"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次一手来源的具体身份",
+      "sources": [
+        "S92"
+      ]
+    },
+    {
+      "id": "person:jun-sun-nju",
+      "type": "person",
+      "name": "Jun Sun",
+      "aliases": [
+        "Jun Sun"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次一手来源的具体身份",
+      "sources": [
+        "S94"
+      ]
+    },
+    {
+      "id": "person:hao-guo-nju",
+      "type": "person",
+      "name": "Hao Guo",
+      "aliases": [
+        "Hao Guo"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次一手来源的具体身份",
+      "sources": [
+        "S94"
+      ]
+    },
+    {
+      "id": "person:fan-yang-umich",
+      "type": "person",
+      "name": "Fan Yang",
+      "aliases": [
+        "Fan Yang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次一手来源的具体身份",
+      "sources": [
+        "S95"
+      ]
+    },
+    {
+      "id": "person:ziqian-wang-umich",
+      "type": "person",
+      "name": "Ziqian Wang",
+      "aliases": [
+        "Ziqian Wang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次一手来源的具体身份",
+      "sources": [
+        "S95"
+      ]
+    },
+    {
+      "id": "person:elvis-nava",
+      "type": "person",
+      "name": "Elvis Nava",
+      "aliases": [
+        "Elvis Nava"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次一手来源的具体身份",
+      "sources": [
+        "S96"
+      ]
+    },
+    {
+      "id": "organization:black-forest-labs",
+      "type": "organization",
+      "name": "Black Forest Labs",
+      "aliases": [
+        "Black Forest Labs"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次一手来源的具体身份",
+      "sources": [
+        "S96"
+      ]
+    },
+    {
+      "id": "organization:mimic-robotics",
+      "type": "organization",
+      "name": "mimic robotics",
+      "aliases": [
+        "mimic robotics"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次一手来源的具体身份",
+      "sources": [
+        "S96"
+      ]
     }
   ],
   "profiles": [
@@ -2195,6 +2342,45 @@
         "Tonghe Zhang",
         "张同和"
       ]
+    },
+    {
+      "id": "tianyuan-dai",
+      "name": "Tianyuan (Roger) Dai",
+      "group": "机器人学习",
+      "home": "https://rogerdai1217.github.io/",
+      "education": "HKUST计算机与数学本科；Stanford计算机硕士，导师李飞飞；2025-08起UT Austin博士在读，导师Yuke Zhu。",
+      "academic": "UT Austin RPL；机器人仿真、操作及Real-to-Sim-to-Real。",
+      "industry": "2025-06开始NVIDIA GEAR暑期实习；结束日未公开，不认定目前仍实习。",
+      "sources": [
+        "S91"
+      ],
+      "aliases": [
+        "Tianyuan Dai",
+        "Roger Dai",
+        "Tianyuan (Roger) Dai"
+      ],
+      "checked_at": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "profile_status": "core"
+    },
+    {
+      "id": "qiyuan-zhuang",
+      "name": "Qiyuan Zhuang",
+      "group": "国内团队",
+      "home": "https://watereand.github.io/",
+      "education": "兰州大学数学与应用数学本科2024；东南大学与Monash人工智能联合硕士在读，东南大学导师魏秀参 Xiu-Shen Wei。",
+      "academic": "具身操作、VLA/WAM、视觉运动策略与可供性学习；LeaP共同第一作者（本人主页）。",
+      "industry": "2024-07至09 UniX AI算法实习；2026-07起北京人形机器人创新中心VLA研究实习（本人主页）。",
+      "sources": [
+        "S92",
+        "S93"
+      ],
+      "aliases": [
+        "Qiyuan Zhuang"
+      ],
+      "checked_at": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "profile_status": "core"
     }
   ],
   "relations": [
@@ -3967,6 +4153,156 @@
       "last_verified": "2026-12-10",
       "subject_id": "person:shenghan-lin",
       "object_id": "person:huazhe-xu"
+    },
+    {
+      "key": "李飞飞 Fei-Fei Li|硕士指导|Tianyuan (Roger) Dai|Stanford硕士阶段；具体起止未公开",
+      "subject": "李飞飞 Fei-Fei Li",
+      "relation": "硕士指导",
+      "object": "Tianyuan (Roger) Dai",
+      "period": "Stanford硕士阶段；具体起止未公开",
+      "status": "verified",
+      "sources": [
+        "S91"
+      ],
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "subject_id": "person:fei-fei-li",
+      "object_id": "person:tianyuan-dai"
+    },
+    {
+      "key": "Yuke Zhu|博士指导|Tianyuan (Roger) Dai|UT Austin；2025-08起博士阶段",
+      "subject": "Yuke Zhu",
+      "relation": "博士指导",
+      "object": "Tianyuan (Roger) Dai",
+      "period": "UT Austin；2025-08起博士阶段",
+      "status": "verified",
+      "sources": [
+        "S91"
+      ],
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "subject_id": "person:yuke-zhu",
+      "object_id": "person:tianyuan-dai"
+    },
+    {
+      "key": "Tianyuan (Roger) Dai|研究实习|NVIDIA GEAR|2025-06起暑期实习；结束日未公开",
+      "subject": "Tianyuan (Roger) Dai",
+      "relation": "研究实习",
+      "object": "NVIDIA GEAR",
+      "period": "2025-06起暑期实习；结束日未公开",
+      "status": "verified",
+      "sources": [
+        "S91"
+      ],
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "subject_id": "person:tianyuan-dai",
+      "object_id": "organization:nvidia-gear"
+    },
+    {
+      "key": "魏秀参 Xiu-Shen Wei|硕士指导|Qiyuan Zhuang|东南大学人工智能硕士阶段",
+      "subject": "魏秀参 Xiu-Shen Wei",
+      "relation": "硕士指导",
+      "object": "Qiyuan Zhuang",
+      "period": "东南大学人工智能硕士阶段",
+      "status": "verified",
+      "sources": [
+        "S92"
+      ],
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "subject_id": "person:xiu-shen-wei",
+      "object_id": "person:qiyuan-zhuang"
+    },
+    {
+      "key": "Qiyuan Zhuang|研究实习|北京人形机器人创新中心|2026-07起；本人主页现列",
+      "subject": "Qiyuan Zhuang",
+      "relation": "研究实习",
+      "object": "北京人形机器人创新中心",
+      "period": "2026-07起；本人主页现列",
+      "status": "verified",
+      "sources": [
+        "S92"
+      ],
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "subject_id": "person:qiyuan-zhuang",
+      "object_id": "organization:x-humanoid"
+    },
+    {
+      "key": "Qiyuan Zhuang|共同作者|魏秀参 Xiu-Shen Wei|LeaP；arXiv:2606.17408",
+      "subject": "Qiyuan Zhuang",
+      "relation": "共同作者",
+      "object": "魏秀参 Xiu-Shen Wei",
+      "period": "LeaP；arXiv:2606.17408",
+      "status": "verified",
+      "sources": [
+        "S93"
+      ],
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "subject_id": "person:qiyuan-zhuang",
+      "object_id": "person:xiu-shen-wei"
+    },
+    {
+      "key": "Jun Sun|共同第一作者|Hao Guo|PAD-WAM；arXiv:2612.14844",
+      "subject": "Jun Sun",
+      "relation": "共同第一作者",
+      "object": "Hao Guo",
+      "period": "PAD-WAM；arXiv:2612.14844",
+      "status": "verified",
+      "sources": [
+        "S94"
+      ],
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "subject_id": "person:jun-sun-nju",
+      "object_id": "person:hao-guo-nju"
+    },
+    {
+      "key": "Fan Yang|共同第一作者|Ziqian Wang|DEPO；arXiv:2612.15351",
+      "subject": "Fan Yang",
+      "relation": "共同第一作者",
+      "object": "Ziqian Wang",
+      "period": "DEPO；arXiv:2612.15351",
+      "status": "verified",
+      "sources": [
+        "S95"
+      ],
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "subject_id": "person:fan-yang-umich",
+      "object_id": "person:ziqian-wang-umich"
+    },
+    {
+      "key": "Black Forest Labs|宣布已收购|mimic robotics|2026-12-10公告；实际交割日期未披露",
+      "subject": "Black Forest Labs",
+      "relation": "宣布已收购",
+      "object": "mimic robotics",
+      "period": "2026-12-10公告；实际交割日期未披露",
+      "status": "verified",
+      "sources": [
+        "S96"
+      ],
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "subject_id": "organization:black-forest-labs",
+      "object_id": "organization:mimic-robotics"
+    },
+    {
+      "key": "Elvis Nava|联合创办及CEO|mimic robotics|2026-12-10公告所称身份；并购后具体职务待核实",
+      "subject": "Elvis Nava",
+      "relation": "联合创办及CEO",
+      "object": "mimic robotics",
+      "period": "2026-12-10公告所称身份；并购后具体职务待核实",
+      "status": "verified",
+      "sources": [
+        "S96"
+      ],
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "subject_id": "person:elvis-nava",
+      "object_id": "organization:mimic-robotics"
     }
   ],
   "pending": [
@@ -4685,6 +5021,75 @@
       ],
       "first_seen": "2026-12-10",
       "last_verified": "2026-12-10"
+    },
+    {
+      "id": "arxiv:2606.17408",
+      "title": "LeaP",
+      "first_published": "2026-06-16",
+      "kind": "historical_backfill",
+      "venue": "CoRL 2026（作者主页列示）；arXiv v1",
+      "authors_focus": [
+        "Meipo Dai",
+        "Qiyuan Zhuang",
+        "He-Yang Xu",
+        "Xiu-Shen Wei"
+      ],
+      "summary": "利用本体状态预测动作块源分布的均值和方差，保留下游生成器。",
+      "protocol": "RoboTwin 15项操作任务平均81.6%，高于四种对照6.5–25.5个百分点；非单一基线。",
+      "sources": [
+        "S92",
+        "S93"
+      ],
+      "version": "v1",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11"
+    },
+    {
+      "id": "arxiv:2612.14844",
+      "title": "PAD-WAM",
+      "first_published": "2026-12-09",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Jun Sun",
+        "Hao Guo",
+        "Shangke Lyu"
+      ],
+      "affiliation_scope": "南京大学、港大、西澳大学、CMU、上海交大、西湖大学署名；不由共同署名推断师承。",
+      "summary": "预测前门控选择冻结预测分支或带可训练适配器的直接动作分支，以混合策略回报训练。",
+      "baseline": "Fast-WAM-IDM（始终预测）",
+      "baseline_value": 68.4,
+      "result_value": 73.7,
+      "delta_percentage_points": 5.3,
+      "protocol": "LIBERO-Plus仿真平均，58.9%已执行动作块调用预测，推理1.35倍加速。",
+      "sources": [
+        "S94"
+      ],
+      "version": "v1",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11"
+    },
+    {
+      "id": "arxiv:2612.15351",
+      "title": "DEPO",
+      "first_published": "2026-12-09",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Fan Yang",
+        "Ziqian Wang",
+        "Jialan Wu",
+        "Dmitry Berenson"
+      ],
+      "affiliation_scope": "密歇根大学；Dmitry Berenson同时署名Samsung Research America。",
+      "summary": "使用旧示教预训练动力学和价值函数，引导新环境探索并提供模型梯度优化流匹配策略。",
+      "protocol": "两项接触丰富的OOD真机任务，同训练episode数最强对照56.7%→96.7%、13.3%→73.3%；训练墙时75/54分钟；不额外采集目标环境示教。",
+      "sources": [
+        "S95"
+      ],
+      "version": "v1",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11"
     }
   ],
   "sources": [
@@ -5497,6 +5902,60 @@
       "evidence": "作者、署名、TRFO及Figure 4–5真机同数据对照",
       "checked_at": "2026-12-10",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S91",
+      "title": "Tianyuan Dai 本人主页",
+      "url": "https://rogerdai1217.github.io/",
+      "published": "现行主页；含2026-11动态",
+      "evidence": "UT Austin在读与Yuke Zhu指导、Stanford硕士与李飞飞指导、HKUST本科、2025-06 GEAR夏季实习",
+      "checked_at": "2026-12-11",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S92",
+      "title": "Qiyuan Zhuang 本人主页",
+      "url": "https://watereand.github.io/",
+      "published": "现行主页；含2026条目",
+      "evidence": "东南大学与Monash联合硕士、魏秀参指导、兰大2024本科、2026-07起北京人形机器人创新中心实习",
+      "checked_at": "2026-12-11",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S93",
+      "title": "LeaP arXiv 原始记录",
+      "url": "https://arxiv.org/abs/2606.17408",
+      "published": "2026-06-16 v1",
+      "evidence": "作者、条件源分布与RoboTwin十五任务实验",
+      "checked_at": "2026-12-11",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S94",
+      "title": "PAD-WAM 论文正文",
+      "url": "https://arxiv.org/html/2612.14844v1",
+      "published": "2026-12-09 v1",
+      "evidence": "署名、共同一作、门控及LIBERO-Plus实验",
+      "checked_at": "2026-12-11",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S95",
+      "title": "DEPO 论文正文",
+      "url": "https://arxiv.org/html/2612.15351v1",
+      "published": "2026-12-09 v1",
+      "evidence": "共同一作、密歇根大学/Samsung署名及同训练episode真机RL比较",
+      "checked_at": "2026-12-11",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S96",
+      "title": "Black Forest Labs 官方并购公告",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "published": "2026-12-10",
+      "evidence": "宣布已收购mimic、Elvis Nava联创兼CEO、团队并入专设事业部；未披露交割日及具体价格",
+      "checked_at": "2026-12-11",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -5581,6 +6040,16 @@
       "new_works": 4,
       "new_sources": 8,
       "description": "历史补录Yixiang Chen、张同和及FlowWAM；新增SPARK、CRISP、PIVOT三项12月8日预印本。Peiyan Li个人主页正文未能取得，暂仅按论文共同一作建辅助节点；原3项待核实不变。"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 10,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 6,
+      "description": "历史补录Tianyuan Dai、Qiyuan Zhuang及LeaP；新增PAD-WAM、DEPO两项12月9日预印本；12月10日Black Forest Labs宣布已收购mimic，记录Elvis Nava公告身份，不推断并购后个人任职。"
     }
   ]
 }
