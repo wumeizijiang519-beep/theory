@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 31,
-    "verified_relations": 127,
+    "core_profiles": 33,
+    "verified_relations": 140,
     "pending_items": 3,
-    "works": 32,
-    "source_references": 96,
-    "history_scope": "2026-12-04独立基线；截至2026-12-11三项任务第62/59/65期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。"
+    "works": 35,
+    "source_references": 102,
+    "history_scope": "2026-12-04独立基线；截至2026-12-12三项任务第63/60/66期各返回12000字符，均截断；已比对前期运行标识，选取可回到一手资料核验的线索，未返回及未入库内容待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -1758,6 +1758,163 @@
       "sources": [
         "S96"
       ]
+    },
+    {
+      "id": "person:yifu-yuan",
+      "type": "person",
+      "name": "袁逸夫 Yifu Yuan",
+      "aliases": [
+        "Yifu Yuan",
+        "袁逸夫"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://yifu-yuan.github.io/",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "person:yunhai-han",
+      "type": "person",
+      "name": "Yunhai Han",
+      "aliases": [
+        "Yunhai Han"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://star-lab.cc.gatech.edu/team/yunhai-han/",
+      "sources": [
+        "S98"
+      ]
+    },
+    {
+      "id": "person:jianye-hao",
+      "type": "person",
+      "name": "郝建业 Jianye Hao",
+      "aliases": [
+        "郝建业 Jianye Hao"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "person:han-hu-tencent",
+      "type": "person",
+      "name": "Han Hu",
+      "aliases": [
+        "Han Hu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "person:shuyang-gu",
+      "type": "person",
+      "name": "Shuyang Gu",
+      "aliases": [
+        "Shuyang Gu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "organization:netease-fuxi",
+      "type": "organization",
+      "name": "网易伏羲",
+      "aliases": [
+        "网易伏羲"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "organization:tencent-juewu",
+      "type": "organization",
+      "name": "腾讯绝悟",
+      "aliases": [
+        "腾讯绝悟"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "organization:tencent-hunyuan-embodied",
+      "type": "organization",
+      "name": "腾讯混元前沿与具身团队",
+      "aliases": [
+        "腾讯混元前沿与具身团队"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "person:harish-ravichandar",
+      "type": "person",
+      "name": "Harish Ravichandar",
+      "aliases": [
+        "Harish Ravichandar"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S98"
+      ]
+    },
+    {
+      "id": "person:kangye-ji",
+      "type": "person",
+      "name": "Kangye Ji",
+      "aliases": [
+        "Kangye Ji"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S99"
+      ]
+    },
+    {
+      "id": "person:zhi-wang-tsinghua",
+      "type": "person",
+      "name": "Zhi Wang",
+      "aliases": [
+        "Zhi Wang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S99"
+      ]
+    },
+    {
+      "id": "person:aneesh-muppidi",
+      "type": "person",
+      "name": "Aneesh Muppidi",
+      "aliases": [
+        "Aneesh Muppidi"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S102"
+      ]
     }
   ],
   "profiles": [
@@ -2380,6 +2537,43 @@
       ],
       "checked_at": "2026-12-11",
       "first_seen": "2026-12-11",
+      "profile_status": "core"
+    },
+    {
+      "id": "yifu-yuan",
+      "name": "袁逸夫 Yifu Yuan",
+      "group": "国内团队",
+      "home": "https://yifu-yuan.github.io/",
+      "education": "大连理工大学电子信息与电气工程学部本科2017–2021；天津大学智能与计算学部硕士阶段2021-09至2023-06，转博；2023-09起博士在读，两个阶段均由郝建业指导。硕士学位是否单独授予未确认。",
+      "academic": "天津大学DRL Lab博士候选人；世界模型、强化学习、具身推理与机器人决策。",
+      "industry": "网易伏羲2022-11至2024-05、腾讯绝悟2024-06至2025-06、腾讯混元前沿与具身团队2025-07至2026-06研究实习；混元阶段由Han Hu和Shuyang Gu指导，非正式学位导师。",
+      "sources": [
+        "S97"
+      ],
+      "aliases": [
+        "Yifu Yuan",
+        "袁逸夫"
+      ],
+      "checked_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "profile_status": "core"
+    },
+    {
+      "id": "yunhai-han",
+      "name": "Yunhai Han",
+      "group": "机器人学习",
+      "home": "https://star-lab.cc.gatech.edu/team/yunhai-han/",
+      "education": "燕山大学机械工程本科2019；UC San Diego机械工程硕士2021；Georgia Tech机器人博士在读，由Harish Ravichandar指导。博士入学年份未核实。",
+      "academic": "Georgia Tech STAR Lab；接触丰富的操作、运动控制与触觉残差适应。",
+      "industry": "正式企业任职未核实。",
+      "sources": [
+        "S98"
+      ],
+      "aliases": [
+        "Yunhai Han"
+      ],
+      "checked_at": "2026-12-12",
+      "first_seen": "2026-12-12",
       "profile_status": "core"
     }
   ],
@@ -4303,6 +4497,203 @@
       "last_verified": "2026-12-11",
       "subject_id": "person:elvis-nava",
       "object_id": "organization:mimic-robotics"
+    },
+    {
+      "key": "郝建业 Jianye Hao|硕士阶段指导|袁逸夫 Yifu Yuan|2021-09至2023-06；转博前；不确认独立硕士学位",
+      "subject": "郝建业 Jianye Hao",
+      "relation": "硕士阶段指导",
+      "object": "袁逸夫 Yifu Yuan",
+      "period": "2021-09至2023-06；转博前；不确认独立硕士学位",
+      "status": "verified",
+      "sources": [
+        "S97"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:jianye-hao",
+      "object_id": "person:yifu-yuan"
+    },
+    {
+      "key": "郝建业 Jianye Hao|博士指导|袁逸夫 Yifu Yuan|2023-09起天津大学博士在读",
+      "subject": "郝建业 Jianye Hao",
+      "relation": "博士指导",
+      "object": "袁逸夫 Yifu Yuan",
+      "period": "2023-09起天津大学博士在读",
+      "status": "verified",
+      "sources": [
+        "S97"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:jianye-hao",
+      "object_id": "person:yifu-yuan"
+    },
+    {
+      "key": "Han Hu|企业实习指导|袁逸夫 Yifu Yuan|腾讯混元2025-07至2026-06",
+      "subject": "Han Hu",
+      "relation": "企业实习指导",
+      "object": "袁逸夫 Yifu Yuan",
+      "period": "腾讯混元2025-07至2026-06",
+      "status": "verified",
+      "sources": [
+        "S97"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:han-hu-tencent",
+      "object_id": "person:yifu-yuan"
+    },
+    {
+      "key": "Shuyang Gu|企业实习指导|袁逸夫 Yifu Yuan|腾讯混元2025-07至2026-06",
+      "subject": "Shuyang Gu",
+      "relation": "企业实习指导",
+      "object": "袁逸夫 Yifu Yuan",
+      "period": "腾讯混元2025-07至2026-06",
+      "status": "verified",
+      "sources": [
+        "S97"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:shuyang-gu",
+      "object_id": "person:yifu-yuan"
+    },
+    {
+      "key": "Harish Ravichandar|博士指导|Yunhai Han|Georgia Tech博士在读阶段；入学日未核实",
+      "subject": "Harish Ravichandar",
+      "relation": "博士指导",
+      "object": "Yunhai Han",
+      "period": "Georgia Tech博士在读阶段；入学日未核实",
+      "status": "verified",
+      "sources": [
+        "S98"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:harish-ravichandar",
+      "object_id": "person:yunhai-han"
+    },
+    {
+      "key": "袁逸夫 Yifu Yuan|研究实习|网易伏羲|2022-11至2024-05",
+      "subject": "袁逸夫 Yifu Yuan",
+      "relation": "研究实习",
+      "object": "网易伏羲",
+      "period": "2022-11至2024-05",
+      "status": "verified",
+      "sources": [
+        "S97"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:yifu-yuan",
+      "object_id": "organization:netease-fuxi"
+    },
+    {
+      "key": "袁逸夫 Yifu Yuan|研究实习|腾讯绝悟|2024-06至2025-06",
+      "subject": "袁逸夫 Yifu Yuan",
+      "relation": "研究实习",
+      "object": "腾讯绝悟",
+      "period": "2024-06至2025-06",
+      "status": "verified",
+      "sources": [
+        "S97"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:yifu-yuan",
+      "object_id": "organization:tencent-juewu"
+    },
+    {
+      "key": "袁逸夫 Yifu Yuan|研究实习|腾讯混元前沿与具身团队|2025-07至2026-06",
+      "subject": "袁逸夫 Yifu Yuan",
+      "relation": "研究实习",
+      "object": "腾讯混元前沿与具身团队",
+      "period": "2025-07至2026-06",
+      "status": "verified",
+      "sources": [
+        "S97"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:yifu-yuan",
+      "object_id": "organization:tencent-hunyuan-embodied"
+    },
+    {
+      "key": "Kangye Ji|共同作者|Zhi Wang|WM4VLA；arXiv:2612.17132",
+      "subject": "Kangye Ji",
+      "relation": "共同作者",
+      "object": "Zhi Wang",
+      "period": "WM4VLA；arXiv:2612.17132",
+      "status": "verified",
+      "sources": [
+        "S99"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:kangye-ji",
+      "object_id": "person:zhi-wang-tsinghua"
+    },
+    {
+      "key": "Peiyan Li|共同作者|Yixiang Chen|OpenSauce；arXiv:2612.17072",
+      "subject": "Peiyan Li",
+      "relation": "共同作者",
+      "object": "Yixiang Chen",
+      "period": "OpenSauce；arXiv:2612.17072",
+      "status": "verified",
+      "sources": [
+        "S100",
+        "S101"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:peiyan-li-casia",
+      "object_id": "person:yixiang-chen-casia"
+    },
+    {
+      "key": "Peiyan Li|共同作者|Yingdong Hu|OpenSauce；arXiv:2612.17072",
+      "subject": "Peiyan Li",
+      "relation": "共同作者",
+      "object": "Yingdong Hu",
+      "period": "OpenSauce；arXiv:2612.17072",
+      "status": "verified",
+      "sources": [
+        "S100",
+        "S101"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:peiyan-li-casia",
+      "object_id": "person:yingdong-hu"
+    },
+    {
+      "key": "Aneesh Muppidi|共同作者|Lars Ankile|Live Imitation；arXiv:2612.16126",
+      "subject": "Aneesh Muppidi",
+      "relation": "共同作者",
+      "object": "Lars Ankile",
+      "period": "Live Imitation；arXiv:2612.16126",
+      "status": "verified",
+      "sources": [
+        "S102"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:aneesh-muppidi",
+      "object_id": "person:lars-ankile"
+    },
+    {
+      "key": "Aneesh Muppidi|共同作者|Chelsea Finn|Live Imitation；arXiv:2612.16126",
+      "subject": "Aneesh Muppidi",
+      "relation": "共同作者",
+      "object": "Chelsea Finn",
+      "period": "Live Imitation；arXiv:2612.16126",
+      "status": "verified",
+      "sources": [
+        "S102"
+      ],
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "subject_id": "person:aneesh-muppidi",
+      "object_id": "person:chelsea-finn"
     }
   ],
   "pending": [
@@ -5090,6 +5481,87 @@
       "version": "v1",
       "first_seen": "2026-12-11",
       "last_verified": "2026-12-11"
+    },
+    {
+      "id": "arxiv:2612.17132",
+      "title": "WM4VLA",
+      "authors_focus": [
+        "Kangye Ji",
+        "Zhi Wang",
+        "Yuan Meng"
+      ],
+      "affiliation_scope": "清华深圳国际研究生院、北大软件与微电子学院、Velabot AI、清华计算机系署名；不推断师承。",
+      "summary": "按异步动作实际开始时刻预测观测，联合多时域动作条件世界模型与图像预测加速。",
+      "baseline": "原始世界模型图像到图像延迟",
+      "baseline_value": 4178.7,
+      "result_value": 31.3,
+      "metric": "ms（非整体控制周期）",
+      "protocol": "Table 4单RTX4090，133.5倍加速；同适配VLA的MT50教师63.40%、学生63.17%平均成功率，不能视为成功率提升。",
+      "sources": [
+        "S99"
+      ],
+      "first_published": "2026-12-10",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "id": "arxiv:2612.17072",
+      "title": "OpenSauce",
+      "authors_focus": [
+        "Peiyan Li",
+        "Yixiang Chen",
+        "Yingdong Hu",
+        "Yan Huang",
+        "Liang Wang"
+      ],
+      "affiliation_scope": "多机构论文合作；仅记录明确作者关系，不推断导师或任职。",
+      "summary": "编码Agent把源端调试经验提炼为显式技能，与本体相关的环境MCP接口分离，再适配到目标平台。",
+      "baseline": "无技能、从零开发",
+      "baseline_value": 41.1,
+      "result_value": 93.3,
+      "delta_percentage_points": 52.2,
+      "protocol": "Table 2九组仿真到仿真；另四组仿真到真机30.0%→89.4%，四组真机到真机30.0%→94.4%，后两组共享无技能对照；八仿真平台、两真机本体，不将不同训练预算比较视为等预算。",
+      "sources": [
+        "S100",
+        "S101"
+      ],
+      "first_published": "2026-12-10",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "id": "arxiv:2612.16126",
+      "title": "Live Imitation",
+      "authors_focus": [
+        "Aneesh Muppidi",
+        "Lars Ankile",
+        "John Hua Yao",
+        "Ajay Sridhar",
+        "Ji Woong Kim",
+        "Chelsea Finn"
+      ],
+      "affiliation_scope": "Stanford University署名。",
+      "summary": "将人工接管数据采集、模仿策略在线更新和执行并行；困难任务可衔接残差RL。",
+      "baseline": "同一初始策略继续模仿学习",
+      "baseline_value": 13,
+      "result_value": 63,
+      "delta_percentage_points": 50,
+      "protocol": "穿针任务第30分钟分叉，后30分钟继续IL 13%、残差RL 63%；九项真机双臂任务中七项17–40分钟达88–100%，另两项一小时内63–69%；§4.5；非无人监督。",
+      "sources": [
+        "S102"
+      ],
+      "first_published": "2026-12-10",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
     }
   ],
   "sources": [
@@ -5956,6 +6428,60 @@
       "evidence": "宣布已收购mimic、Elvis Nava联创兼CEO、团队并入专设事业部；未披露交割日及具体价格",
       "checked_at": "2026-12-11",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S97",
+      "title": "袁逸夫本人主页",
+      "url": "https://yifu-yuan.github.io/",
+      "published": "2026-12更新",
+      "evidence": "教育阶段、硕转博、学位指导、实习时间与企业指导",
+      "checked_at": "2026-12-12",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S98",
+      "title": "Georgia Tech STAR Lab Yunhai Han 官方档案",
+      "url": "https://star-lab.cc.gatech.edu/team/yunhai-han/",
+      "published": "未署更新日；列2026论文",
+      "evidence": "2019本科、2021硕士、博士在读及导师、研究方向",
+      "checked_at": "2026-12-12",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S99",
+      "title": "WM4VLA 论文正文",
+      "url": "https://arxiv.org/html/2612.17132v1",
+      "published": "2026-12-10 v1",
+      "evidence": "作者、机构、Table 4图像预测延迟及适配策略对照",
+      "checked_at": "2026-12-12",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S100",
+      "title": "OpenSauce arXiv 原始作者记录",
+      "url": "https://arxiv.org/abs/2612.17072",
+      "published": "2026-12-10 v1",
+      "evidence": "提交日期、作者与摘要",
+      "checked_at": "2026-12-12",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S101",
+      "title": "OpenSauce 论文正文",
+      "url": "https://arxiv.org/html/2612.17072v1",
+      "published": "2026-12-10 v1",
+      "evidence": "Table 2跨平台适配及§4.3非等预算比较",
+      "checked_at": "2026-12-12",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S102",
+      "title": "Live Imitation 论文正文",
+      "url": "https://arxiv.org/html/2612.16126v1",
+      "published": "2026-12-10 v1",
+      "evidence": "Stanford作者、九项真机任务、在线时间对照和残差RL消融",
+      "checked_at": "2026-12-12",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -6050,6 +6576,16 @@
       "new_works": 3,
       "new_sources": 6,
       "description": "历史补录Tianyuan Dai、Qiyuan Zhuang及LeaP；新增PAD-WAM、DEPO两项12月9日预印本；12月10日Black Forest Labs宣布已收购mimic，记录Elvis Nava公告身份，不推断并购后个人任职。"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 13,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 6,
+      "description": "历史补录袁逸夫、Yunhai Han的教育和指导经历；新增WM4VLA、OpenSauce及Live Imitation三项12月10日预印本。硕转博不等于独立硕士学位；跨论文共著不认定为师承。"
     }
   ]
 }
