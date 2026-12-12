@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **31份核心人物档案、127条已证实关系、3项待核实记录、32项研究成果索引**。其中14项为历史代表成果或补录，18项为近期成果（含企业技术报告）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入31份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **33份核心人物档案、140条已证实关系、3项待核实记录、35项研究成果索引**。其中14项为历史代表成果或补录，21项为近期成果（含企业技术报告）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入33份完整人物档案。
 
 # 最近更新
+
+**2026年12月12日 增量核验**
+
+- 历史补录袁逸夫、Yunhai Han的教育和指导经历；新增WM4VLA、OpenSauce及Live Imitation三项12月10日预印本。硕转博不等于独立硕士学位；跨论文共著不认定为师承。
+- 新增2份核心档案、13条已证实关系、3项成果、6份来源；原3项待核实不变。
+- 截至2026-12-12三项任务第63/60/66期各返回12000字符，均截断；已比对前期运行标识，选取可回到一手资料核验的线索，未返回及未入库内容待回填。 OpenSauce项目页未直接获取，使用arXiv作者页和正文核实。
 
 **2026年12月11日 增量核验**
 
@@ -67,15 +73,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-11 第62期，可访问部分 | Tianyuan Dai、Qiyuan Zhuang、LeaP |
-| 具身智能核心实验室每日介绍 | 2026-12-11 第59期，可访问部分 | PAD-WAM、DEPO |
-| 国内外具身智能行业情报汇总 | 2026-12-11 第65期，可访问部分 | BFL收购mimic；PAD-WAM及DEPO去重 |
+| 具身智能领域人物工作经历介绍 | 2026-12-12 第63期，可访问部分 | 袁逸夫、Yunhai Han |
+| 具身智能核心实验室每日介绍 | 2026-12-12 第60期，可访问部分 | WM4VLA |
+| 国内外具身智能行业情报汇总 | 2026-12-12 第66期，可访问部分 | OpenSauce、Live Imitation |
 
-**历史覆盖范围：** 截至2026-12-11三项任务第62/59/65期各返回12000字符，均截断；对照前期运行标识后核验选取线索，未返回及未入库内容待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
+**历史覆盖范围：** 截至2026-12-12三项任务第63/60/66期各返回12000字符，均截断；已比对前期运行标识，选取可回到一手资料核验的线索，未返回及未入库内容待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–11日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–12日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -94,6 +100,7 @@
 | 魏松林 Songlin Wei | USC计算机博士在读（本人主页称二年级），导师Yue Wang；此前在北大CFCS与王鹤开展研究，本科学位及正式学位指导关系未核实。 | 人形机器人基础模型及面向评测的仿真；主页列Ψ₀、SIMPLE等成果。 | 企业任职未核实。 | [S77](https://songlin.github.io/) |
 | 张同和 Tonghe Zhang | 清华电子工程本科2021-09至2025-06；CMU机器人硕士在读（2025年入学，主页教育栏与动态月份有差异），导师Guanya Shi。 | CMU RI LeCAR Lab；在线RL与流策略、人形控制、机器人策略自主改进。 | 2024-07至10松延动力实习；2025-08至11 CMU×Meta FAIR合作；2026-01至05 CMU×NVIDIA GEAR合作；2026-06起Amazon FAR预训练实习（本人主页）。合作不等于雇佣。 | [S84](https://tonghezhang.com/) [S85](https://www.ri.cmu.edu/ri-people/tonghe-zhang/) |
 | Tianyuan (Roger) Dai | HKUST计算机与数学本科；Stanford计算机硕士，导师李飞飞；2025-08起UT Austin博士在读，导师Yuke Zhu。 | UT Austin RPL；机器人仿真、操作及Real-to-Sim-to-Real。 | 2025-06开始NVIDIA GEAR暑期实习；结束日未公开，不认定目前仍实习。 | [S91](https://rogerdai1217.github.io/) |
+| Yunhai Han | 燕山大学机械工程本科2019；UC San Diego机械工程硕士2021；Georgia Tech机器人博士在读，由Harish Ravichandar指导。博士入学年份未核实。 | Georgia Tech STAR Lab；接触丰富的操作、运动控制与触觉残差适应。 | 正式企业任职未核实。 | [S98](https://star-lab.cc.gatech.edu/team/yunhai-han/) |
 
 ## 视觉与操作
 
@@ -122,6 +129,7 @@
 | Lixin Xu | 青岛大学机械工程本科2021-06；Georgia Tech ECE硕士2024-12；2025-08起HKUST（广州）机器人博士在读，导师许人镜 Renjing Xu。 | 灵巧操作策略、Sim-to-Real与机器人基础模型；2024-06至12月访问NUS邵林组，2025-01至06月访问清华AIR陈亦伦组；2025-06至08月港科大（广州）研究助理。 | 企业任职未核实；上述访问为研究实习。 | [S78](https://davidlxu.github.io/) [S79](https://arxiv.org/html/2609.06009v1) [S80](https://whirl-dexterous.github.io/) |
 | Yixiang Chen | 哈尔滨工业大学自动化工学学士；CASIA计算机博士在读，王亮指导、黄岩联合指导；入学时间未明确。 | MAIS全国重点实验室；WAM、视频机器人学习、VLA；FlowWAM共同一作。 | 企业实习与任职未核实；论文企业署名不等于本人任职。 | [S83](https://yixiang-chen.cn/) [S86](https://arxiv.org/abs/2607.13017) [S87](https://flow-wam.github.io/) |
 | Qiyuan Zhuang | 兰州大学数学与应用数学本科2024；东南大学与Monash人工智能联合硕士在读，东南大学导师魏秀参 Xiu-Shen Wei。 | 具身操作、VLA/WAM、视觉运动策略与可供性学习；LeaP共同第一作者（本人主页）。 | 2024-07至09 UniX AI算法实习；2026-07起北京人形机器人创新中心VLA研究实习（本人主页）。 | [S92](https://watereand.github.io/) [S93](https://arxiv.org/abs/2606.17408) |
+| 袁逸夫 Yifu Yuan | 大连理工大学电子信息与电气工程学部本科2017–2021；天津大学智能与计算学部硕士阶段2021-09至2023-06，转博；2023-09起博士在读，两个阶段均由郝建业指导。硕士学位是否单独授予未确认。 | 天津大学DRL Lab博士候选人；世界模型、强化学习、具身推理与机器人决策。 | 网易伏羲2022-11至2024-05、腾讯绝悟2024-06至2025-06、腾讯混元前沿与具身团队2025-07至2026-06研究实习；混元阶段由Han Hu和Shuyang Gu指导，非正式学位导师。 | [S97](https://yifu-yuan.github.io/) |
 
 # 关系图谱
 
@@ -336,6 +344,31 @@ flowchart TD
 
 证据：[S96](https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics)。并购后个人职务未公开。
 
+## 天津大学—企业实习与Georgia Tech：研究训练路径
+
+```mermaid
+flowchart TD
+  JH["郝建业"] -->|"硕士阶段及博士指导"| YY["袁逸夫"]
+  HH["Han Hu"] -->|"混元实习指导"| YY
+  SG["Shuyang Gu"] -->|"混元实习指导"| YY
+  YY -->|"2025-07至2026-06实习"| HY["腾讯混元"]
+  HR["Harish Ravichandar"] -->|"博士指导"| YH["Yunhai Han"]
+```
+
+证据：[S97](https://yifu-yuan.github.io/) [S98](https://star-lab.cc.gatech.edu/team/yunhai-han/)。两条独立训练路径并列，不表示两组存在合作。
+
+## 机器人技能程序与在线模仿：论文共著连接
+
+```mermaid
+flowchart TD
+  PL["Peiyan Li"] ---|"OpenSauce共著"| YC["Yixiang Chen"]
+  PL ---|"OpenSauce共著"| YDH["Yingdong Hu"]
+  AM["Aneesh Muppidi"] ---|"Live Imitation共著"| LA["Lars Ankile"]
+  AM ---|"Live Imitation共著"| CF["Chelsea Finn"]
+```
+
+证据：[S100](https://arxiv.org/abs/2612.17072) [S101](https://arxiv.org/html/2612.17072v1) [S102](https://arxiv.org/html/2612.16126v1)。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -359,6 +392,7 @@ flowchart TD
 | 持续学习、后缀安全与部署后训练（分析） | SPARK、CRISP、PIVOT | 分别稳定知识读取、利用未执行动作做风险优化、用异质经验更新策略；是三个互补问题。[S88](https://arxiv.org/html/2612.13298v1) [S89](https://arxiv.org/html/2612.13380v1) [S90](https://arxiv.org/html/2612.13002v1) |
 | 仿真扩展与生成式策略 | Tianyuan Dai、李飞飞、Yuke Zhu；Qiyuan Zhuang、魏秀参 | 主题分析：从仿真数据扩展与生成策略初始分布两端研究操作泛化；不表示正式共同团队。[S91](https://rogerdai1217.github.io/) [S92](https://watereand.github.io/) [S93](https://arxiv.org/abs/2606.17408) |
 | 按需预测与动力学引导RL | PAD-WAM、DEPO | 主题分析：前者调度预测计算，后者利用已有动力学改善探索与策略优化。[S94](https://arxiv.org/html/2612.14844v1) [S95](https://arxiv.org/html/2612.15351v1) |
+| 显式技能与快速在线模仿 | Peiyan Li、Yixiang Chen、Yingdong Hu；Aneesh Muppidi、Lars Ankile、Chelsea Finn | 主题分析：外部技能程序与人在环在线策略学习是两条降低适配成本的不同路线，不代表固定派系。[S100](https://arxiv.org/abs/2612.17072) [S101](https://arxiv.org/html/2612.17072v1) [S102](https://arxiv.org/html/2612.16126v1) |
 
 # 研究成果索引
 
@@ -384,6 +418,9 @@ flowchart TD
 | PIVOT；2026-12-08；预印本 | Shenghan Lin、Zhecheng Yuan、Huazhe Xu；清华IIIS、上海期智研究院、PokeBot署名；Lin论文标注共同贡献及项目负责人。 | TRFO利用带符号优势及冻结参考策略约束，在flow matching目标中吸收示教、人工纠正和自主rollout。 Figure 5扎带双臂真机任务；同异质数据预算HG-DAgger 51%、RECAP 55%、TRFO 86%。Figure 4初始策略49%→86%，纸盒60%→82%，袋装32%→76%。 | [S90](https://arxiv.org/html/2612.13002v1) |
 | PAD-WAM；2026-12-09；预印本 | Jun Sun、Hao Guo、Shangke Lyu。南京大学、港大、西澳大学、CMU、上海交大、西湖大学署名；不由共同署名推断师承。 | 预测前门控选择冻结预测分支或带可训练适配器的直接动作分支，以混合策略回报训练。 LIBERO-Plus仿真平均：Fast-WAM-IDM（始终预测）68.4%→73.7%（+5.3个百分点），58.9%已执行动作块调用预测，推理1.35倍加速。 | [S94](https://arxiv.org/html/2612.14844v1) |
 | DEPO；2026-12-09；预印本 | Fan Yang、Ziqian Wang、Jialan Wu、Dmitry Berenson。密歇根大学；Dmitry Berenson同时署名Samsung Research America。 | 使用旧示教预训练动力学和价值函数，引导新环境探索并提供模型梯度优化流匹配策略。 两项接触丰富的OOD真机任务，同训练episode数最强对照56.7%→96.7%、13.3%→73.3%；训练墙时75/54分钟；不额外采集目标环境示教。 | [S95](https://arxiv.org/html/2612.15351v1) |
+| WM4VLA；2026-12-10；预印本 | Kangye Ji、Zhi Wang、Yuan Meng；清华深圳国际研究生院、北大软件与微电子学院、Velabot AI、清华计算机系署名；不推断师承。 | 按异步动作实际开始时刻预测观测，联合多时域动作条件世界模型与图像预测加速。 Table 4单RTX4090，133.5倍加速；同适配VLA的MT50教师63.40%、学生63.17%平均成功率，不能视为成功率提升。 | [S99](https://arxiv.org/html/2612.17132v1) |
+| OpenSauce；2026-12-10；预印本 | Peiyan Li、Yixiang Chen、Yingdong Hu、Yan Huang、Liang Wang；多机构论文合作；仅记录明确作者关系，不推断导师或任职。 | 编码Agent把源端调试经验提炼为显式技能，与本体相关的环境MCP接口分离，再适配到目标平台。 Table 2九组仿真到仿真；另四组仿真到真机30.0%→89.4%，四组真机到真机30.0%→94.4%，后两组共享无技能对照；八仿真平台、两真机本体，不将不同训练预算比较视为等预算。 | [S100](https://arxiv.org/abs/2612.17072) [S101](https://arxiv.org/html/2612.17072v1) |
+| Live Imitation；2026-12-10；预印本 | Aneesh Muppidi、Lars Ankile、John Hua Yao、Ajay Sridhar、Ji Woong Kim、Chelsea Finn；Stanford University署名。 | 将人工接管数据采集、模仿策略在线更新和执行并行；困难任务可衔接残差RL。 穿针任务第30分钟分叉，后30分钟继续IL 13%、残差RL 63%；九项真机双臂任务中七项17–40分钟达88–100%，另两项一小时内63–69%；§4.5；非无人监督。 | [S102](https://arxiv.org/html/2612.16126v1) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -408,7 +445,7 @@ flowchart TD
 
 # 关系证据明细
 
-以下127条为截至2026年12月11日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下140条为截至2026年12月12日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -468,6 +505,11 @@ flowchart TD
 | 李飞飞 Fei-Fei Li | 硕士指导 | Tianyuan (Roger) Dai | Stanford硕士阶段；具体起止未公开 | [S91](https://rogerdai1217.github.io/) |
 | Yuke Zhu | 博士指导 | Tianyuan (Roger) Dai | UT Austin；2025-08起博士阶段 | [S91](https://rogerdai1217.github.io/) |
 | 魏秀参 Xiu-Shen Wei | 硕士指导 | Qiyuan Zhuang | 东南大学人工智能硕士阶段 | [S92](https://watereand.github.io/) |
+| 郝建业 Jianye Hao | 硕士阶段指导 | 袁逸夫 Yifu Yuan | 2021-09至2023-06；转博前；不确认独立硕士学位 | [S97](https://yifu-yuan.github.io/) |
+| 郝建业 Jianye Hao | 博士指导 | 袁逸夫 Yifu Yuan | 2023-09起天津大学博士在读 | [S97](https://yifu-yuan.github.io/) |
+| Han Hu | 企业实习指导 | 袁逸夫 Yifu Yuan | 腾讯混元2025-07至2026-06 | [S97](https://yifu-yuan.github.io/) |
+| Shuyang Gu | 企业实习指导 | 袁逸夫 Yifu Yuan | 腾讯混元2025-07至2026-06 | [S97](https://yifu-yuan.github.io/) |
+| Harish Ravichandar | 博士指导 | Yunhai Han | Georgia Tech博士在读阶段；入学日未核实 | [S98](https://star-lab.cc.gatech.edu/team/yunhai-han/) |
 
 ## 学术机构、企业任职与创业
 
@@ -507,6 +549,9 @@ flowchart TD
 | Qiyuan Zhuang | 研究实习 | 北京人形机器人创新中心 | 2026-07起；本人主页现列 | [S92](https://watereand.github.io/) |
 | Black Forest Labs | 宣布已收购 | mimic robotics | 2026-12-10公告；实际交割日期未披露 | [S96](https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics) |
 | Elvis Nava | 联合创办及CEO | mimic robotics | 2026-12-10公告所称身份；并购后具体职务待核实 | [S96](https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics) |
+| 袁逸夫 Yifu Yuan | 研究实习 | 网易伏羲 | 2022-11至2024-05 | [S97](https://yifu-yuan.github.io/) |
+| 袁逸夫 Yifu Yuan | 研究实习 | 腾讯绝悟 | 2024-06至2025-06 | [S97](https://yifu-yuan.github.io/) |
+| 袁逸夫 Yifu Yuan | 研究实习 | 腾讯混元前沿与具身团队 | 2025-07至2026-06 | [S97](https://yifu-yuan.github.io/) |
 
 ## 论文合作与项目角色
 
@@ -551,6 +596,11 @@ flowchart TD
 | Qiyuan Zhuang | 共同作者 | 魏秀参 Xiu-Shen Wei | LeaP；arXiv:2606.17408 | [S93](https://arxiv.org/abs/2606.17408) |
 | Jun Sun | 共同第一作者 | Hao Guo | PAD-WAM；arXiv:2612.14844 | [S94](https://arxiv.org/html/2612.14844v1) |
 | Fan Yang | 共同第一作者 | Ziqian Wang | DEPO；arXiv:2612.15351 | [S95](https://arxiv.org/html/2612.15351v1) |
+| Kangye Ji | 共同作者 | Zhi Wang | WM4VLA；arXiv:2612.17132 | [S99](https://arxiv.org/html/2612.17132v1) |
+| Peiyan Li | 共同作者 | Yixiang Chen | OpenSauce；arXiv:2612.17072 | [S100](https://arxiv.org/abs/2612.17072) [S101](https://arxiv.org/html/2612.17072v1) |
+| Peiyan Li | 共同作者 | Yingdong Hu | OpenSauce；arXiv:2612.17072 | [S100](https://arxiv.org/abs/2612.17072) [S101](https://arxiv.org/html/2612.17072v1) |
+| Aneesh Muppidi | 共同作者 | Lars Ankile | Live Imitation；arXiv:2612.16126 | [S102](https://arxiv.org/html/2612.16126v1) |
+| Aneesh Muppidi | 共同作者 | Chelsea Finn | Live Imitation；arXiv:2612.16126 | [S102](https://arxiv.org/html/2612.16126v1) |
 
 # 待核实关系与字段
 
@@ -579,7 +629,7 @@ flowchart TD
 
 # 来源索引
 
-S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -679,3 +729,9 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S94 PAD-WAM 论文正文](https://arxiv.org/html/2612.14844v1) | 2026-12-09 v1 | 署名、共同一作、门控及LIBERO-Plus实验 |
 | [S95 DEPO 论文正文](https://arxiv.org/html/2612.15351v1) | 2026-12-09 v1 | 共同一作、密歇根大学/Samsung署名及同训练episode真机RL比较 |
 | [S96 Black Forest Labs 官方并购公告](https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics) | 2026-12-10 | 宣布已收购mimic、Elvis Nava联创兼CEO、团队并入专设事业部；未披露交割日及具体价格 |
+| [S97 袁逸夫本人主页](https://yifu-yuan.github.io/) | 2026-12更新 | 教育阶段、硕转博、学位指导、实习时间与企业指导 |
+| [S98 Georgia Tech STAR Lab Yunhai Han 官方档案](https://star-lab.cc.gatech.edu/team/yunhai-han/) | 未署更新日；列2026论文 | 2019本科、2021硕士、博士在读及导师、研究方向 |
+| [S99 WM4VLA 论文正文](https://arxiv.org/html/2612.17132v1) | 2026-12-10 v1 | 作者、机构、Table 4图像预测延迟及适配策略对照 |
+| [S100 OpenSauce arXiv 原始作者记录](https://arxiv.org/abs/2612.17072) | 2026-12-10 v1 | 提交日期、作者与摘要 |
+| [S101 OpenSauce 论文正文](https://arxiv.org/html/2612.17072v1) | 2026-12-10 v1 | Table 2跨平台适配及§4.3非等预算比较 |
+| [S102 Live Imitation 论文正文](https://arxiv.org/html/2612.16126v1) | 2026-12-10 v1 | Stanford作者、九项真机任务、在线时间对照和残差RL消融 |
