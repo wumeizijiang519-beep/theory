@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **33份核心人物档案、140条已证实关系、3项待核实记录、35项研究成果索引**。其中14项为历史代表成果或补录，21项为近期成果（含企业技术报告）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入33份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **35份核心人物档案、153条已证实关系、3项待核实记录、39项研究成果索引**。其中15项为历史代表成果或补录，24项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入35份完整人物档案。
 
 # 最近更新
+
+**2026年12月13日 增量核验**
+
+- 补录Kevin Lin、王彥仁；新增SimScale历史成果及VSAS、ASRC近期预印本、Unitree RobotSkills公开代码项目。王彥仁FAR实习按较新履历记为2026-08结束；RobotSkills以现行官方README核验，非全部任务已真机验证。
+- 新增2份核心档案、13条已证实关系、4项成果、8份来源；原3项待核实不变。
+- 截至2026-12-13三项任务第64/61/67期均返回截断内容；只接入可复核线索，历史和未返回及未入库部分待回填。 VSAS、ASRC仅复核原始摘要，TouchMeter原文未取得，暂缓入库；WM4VLA、OpenSauce已去重。
 
 **2026年12月12日 增量核验**
 
@@ -73,15 +79,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-12 第63期，可访问部分 | 袁逸夫、Yunhai Han |
-| 具身智能核心实验室每日介绍 | 2026-12-12 第60期，可访问部分 | WM4VLA |
-| 国内外具身智能行业情报汇总 | 2026-12-12 第66期，可访问部分 | OpenSauce、Live Imitation |
+| 具身智能领域人物工作经历介绍 | 2026-12-13 第64期，可访问部分 | Kevin Lin、王彥仁、SimScale |
+| 具身智能核心实验室每日介绍 | 2026-12-13 第61期，可访问部分 | VSAS、ASRC |
+| 国内外具身智能行业情报汇总 | 2026-12-13 第67期，可访问部分 | Unitree RobotSkills；WM4VLA/OpenSauce去重 |
 
-**历史覆盖范围：** 截至2026-12-12三项任务第63/60/66期各返回12000字符，均截断；已比对前期运行标识，选取可回到一手资料核验的线索，未返回及未入库内容待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
+**历史覆盖范围：** 截至2026-12-13三项任务第64/61/67期均返回截断内容；只接入可复核线索，历史和未返回及未入库部分待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–12日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–13日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -101,6 +107,8 @@
 | 张同和 Tonghe Zhang | 清华电子工程本科2021-09至2025-06；CMU机器人硕士在读（2025年入学，主页教育栏与动态月份有差异），导师Guanya Shi。 | CMU RI LeCAR Lab；在线RL与流策略、人形控制、机器人策略自主改进。 | 2024-07至10松延动力实习；2025-08至11 CMU×Meta FAIR合作；2026-01至05 CMU×NVIDIA GEAR合作；2026-06起Amazon FAR预训练实习（本人主页）。合作不等于雇佣。 | [S84](https://tonghezhang.com/) [S85](https://www.ri.cmu.edu/ri-people/tonghe-zhang/) |
 | Tianyuan (Roger) Dai | HKUST计算机与数学本科；Stanford计算机硕士，导师李飞飞；2025-08起UT Austin博士在读，导师Yuke Zhu。 | UT Austin RPL；机器人仿真、操作及Real-to-Sim-to-Real。 | 2025-06开始NVIDIA GEAR暑期实习；结束日未公开，不认定目前仍实习。 | [S91](https://rogerdai1217.github.io/) |
 | Yunhai Han | 燕山大学机械工程本科2019；UC San Diego机械工程硕士2021；Georgia Tech机器人博士在读，由Harish Ravichandar指导。博士入学年份未核实。 | Georgia Tech STAR Lab；接触丰富的操作、运动控制与触觉残差适应。 | 正式企业任职未核实。 | [S98](https://star-lab.cc.gatech.edu/team/yunhai-han/) |
+| Kevin Lin | UC Berkeley EECS本科；Stanford计算机硕士，与Jeannette Bohg开展硕士阶段研究；UT Austin计算机博士在读，由Yuke Zhu指导。正式硕士导师登记未另核。 | NVIDIA GEAR研究人员；机器人合成数据、模仿学习、Sim-to-Real。曾在Waabi与Raquel Urtasun合作，在BAIR与Abbeel组成员合作；不等同学位指导。 | GEAR研究身份见本人主页；具体劳动关系及起止未公开。 | [S103](https://kevin-thankyou-lin.github.io/) [S105](https://arxiv.org/abs/2611.41502) [S106](https://research.nvidia.com/labs/gear/publications/) |
+| 王彥仁 Yen-Jen Wang | 台湾大学计算机本科（2017–2021）；清华IIIS计算机硕士（2021–2024），导师陈建宇；UC Berkeley计算机博士在读（2024-08起），Pieter Abbeel、Shankar Sastry指导。 | BAIR、EMBER Center；人形机器人全身控制、具身学习与灵巧操作。与Haozhi Qi、Koushil Sreenath、Jitendra Malik合作，不据此添加正式指导。 | Robot Era早期机器人工程师（2023-12至2024-07）；Amazon FAR Applied Scientist Intern（2025-09至2026-08）；按更新较新的Journey记为历史实习，不沿用较旧主页的现任标签。 | [S104](https://yenjen.me/) |
 
 ## 视觉与操作
 
@@ -369,6 +377,22 @@ flowchart TD
 
 证据：[S100](https://arxiv.org/abs/2612.17072) [S101](https://arxiv.org/html/2612.17072v1) [S102](https://arxiv.org/html/2612.16126v1)。
 
+## 合成数据与人形机器人研究训练
+
+```mermaid
+flowchart TD
+  YZ["Yuke Zhu"] -->|"博士指导"| KL["Kevin Lin"]
+  JB["Jeannette Bohg"] ---|"硕士阶段研究合作"| KL
+  KL ---|"SimScale共著"| TD["Tianyuan Dai"]
+  PA["Pieter Abbeel"] -->|"博士共同指导"| YW["王彥仁"]
+  SS["Shankar Sastry"] -->|"博士共同指导"| YW
+  JC["陈建宇"] -->|"硕士指导"| YW
+  YW -->|"历史实习"| FAR["Amazon FAR"]
+  YW -->|"历史早期工程师"| RE["Robot Era"]
+```
+
+证据：[S103](https://kevin-thankyou-lin.github.io/) [S104](https://yenjen.me/) [S105](https://arxiv.org/abs/2611.41502) [S106](https://research.nvidia.com/labs/gear/publications/)。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -393,6 +417,7 @@ flowchart TD
 | 仿真扩展与生成式策略 | Tianyuan Dai、李飞飞、Yuke Zhu；Qiyuan Zhuang、魏秀参 | 主题分析：从仿真数据扩展与生成策略初始分布两端研究操作泛化；不表示正式共同团队。[S91](https://rogerdai1217.github.io/) [S92](https://watereand.github.io/) [S93](https://arxiv.org/abs/2606.17408) |
 | 按需预测与动力学引导RL | PAD-WAM、DEPO | 主题分析：前者调度预测计算，后者利用已有动力学改善探索与策略优化。[S94](https://arxiv.org/html/2612.14844v1) [S95](https://arxiv.org/html/2612.15351v1) |
 | 显式技能与快速在线模仿 | Peiyan Li、Yixiang Chen、Yingdong Hu；Aneesh Muppidi、Lars Ankile、Chelsea Finn | 主题分析：外部技能程序与人在环在线策略学习是两条降低适配成本的不同路线，不代表固定派系。[S100](https://arxiv.org/abs/2612.17072) [S101](https://arxiv.org/html/2612.17072v1) [S102](https://arxiv.org/html/2612.16126v1) |
+| 合成数据、内部失效监测与异步强化学习（分析） | Kevin Lin、Tianyuan Dai；VSAS、ASRC作者团队 | 分别通过训练数据扩展、策略内部监测与异步在线优化提升机器人能力，属于技术路线归纳，不代表正式合作或派系。[S105](https://arxiv.org/abs/2611.41502) [S107](https://arxiv.org/abs/2612.16143) [S109](https://arxiv.org/abs/2612.16584) |
 
 # 研究成果索引
 
@@ -421,6 +446,9 @@ flowchart TD
 | WM4VLA；2026-12-10；预印本 | Kangye Ji、Zhi Wang、Yuan Meng；清华深圳国际研究生院、北大软件与微电子学院、Velabot AI、清华计算机系署名；不推断师承。 | 按异步动作实际开始时刻预测观测，联合多时域动作条件世界模型与图像预测加速。 Table 4单RTX4090，133.5倍加速；同适配VLA的MT50教师63.40%、学生63.17%平均成功率，不能视为成功率提升。 | [S99](https://arxiv.org/html/2612.17132v1) |
 | OpenSauce；2026-12-10；预印本 | Peiyan Li、Yixiang Chen、Yingdong Hu、Yan Huang、Liang Wang；多机构论文合作；仅记录明确作者关系，不推断导师或任职。 | 编码Agent把源端调试经验提炼为显式技能，与本体相关的环境MCP接口分离，再适配到目标平台。 Table 2九组仿真到仿真；另四组仿真到真机30.0%→89.4%，四组真机到真机30.0%→94.4%，后两组共享无技能对照；八仿真平台、两真机本体，不将不同训练预算比较视为等预算。 | [S100](https://arxiv.org/abs/2612.17072) [S101](https://arxiv.org/html/2612.17072v1) |
 | Live Imitation；2026-12-10；预印本 | Aneesh Muppidi、Lars Ankile、John Hua Yao、Ajay Sridhar、Ji Woong Kim、Chelsea Finn；Stanford University署名。 | 将人工接管数据采集、模仿策略在线更新和执行并行；困难任务可衔接残差RL。 穿针任务第30分钟分叉，后30分钟继续IL 13%、残差RL 63%；九项真机双臂任务中七项17–40分钟达88–100%，另两项一小时内63–69%；§4.5；非无人监督。 | [S102](https://arxiv.org/html/2612.16126v1) |
+| VSAS；2026-12-10；arXiv预印本 | Hyeonbeom Choi、Daechul Ahn、Taewook Kang、Jonghyun Choi；Jonghyun Choi为首尔大学MPR Lab学者；其他作者归属未独立核验。 | 免训练检测连续决策的视觉状态及动作相关注意力停滞；AVS按停滞门控放大视觉状态变化以打破重复动作循环。 摘要报告四种VLA、分布内外及真机实验；原文表格不可访问，本次不入库AUROC或成功率数值。 | [S107](https://arxiv.org/abs/2612.16143) [S108](https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime?md=view&profid=p900) |
+| ASRC；2026-12-10；arXiv预印本 | Liangzhi Shi、Yinghan Wang、Yitao Wang、Bingwen Wei、Hongzhi Zang、Jiakai Zhou、Yajun Gao、Xinlei Chen、Tongtong Cao、Chao Yu、Yu Wang；论文摘要作者列表；完整机构署名未独立核验。 | 异步解耦仿真/真机rollout与优化；按可用性控制真实数据比例和新鲜度，修正策略滞后的PPO用于直接策略训练与冻结π₀.₅的残差适应。 摘要报告三项真机操作任务与real-only、静态及off-policy对照；正文不可访问，不入库未经复核的定量结果。 | [S109](https://arxiv.org/abs/2612.16584) |
+| Unitree RobotSkills；首发日期未独立核实；2026-12-13已公开；官方开源项目（非论文） | 宇树官方仓库；宇树官方仓库。 | 利用显式技能文档与代码工具将通用Agent接入机器人；支持R1-D、R1-7a、G1-D等。 现行README列17项技能/15类任务，6项R1-D家庭技能端到端硬件验证尚待完成；演示不等于系统成功率，未推断商业交付。 | [S110](https://github.com/unitreerobotics/unitree_robotskills) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -442,10 +470,11 @@ flowchart TD
 | WHIRL；2026-09-05；CoRL 2026（作者项目页及arXiv接收声明） | Jiaju Yin、Zhenhui Zhang、Lixin Xu、Renjing Xu、Arash Ajoudani；港科大（广州）、IIT、浙江大学；共同署名不推断师承。 | 以人类接管标签训练潜在世界模型的风险头，对残差RL actor施加风险塑形；基于ResFiT式残差学习。五项16-DoF LEAP Hand真机任务；复杂抓取报告96.7%成功率，按步计干预负担最高降低84%；不同指标不混算。 | [S79](https://arxiv.org/html/2609.06009v1) [S80](https://whirl-dexterous.github.io/) |
 | FlowWAM；2026-07-14；预印本（历史补录） | CASIA、UCAS、FiveAges、MBZUAI、Alibaba Group；Chen与Li共同一作，Huang与Wang通讯作者。 | 共享视频生成先验的双流扩散，以光流作为动作表征；可用无动作标签视频预训练。RoboTwin Clean 92.94%、Random 92.14%；WorldArena EWMScore 63.71；作者报告结果，未摘录匹配基线。 | [S86](https://arxiv.org/abs/2607.13017) [S87](https://flow-wam.github.io/) |
 | LeaP；2026-06-16；CoRL 2026（本人主页列示） | Meipo Dai、Qiyuan Zhuang、He-Yang Xu、Xiu-Shen Wei | 利用本体状态预测动作块源分布的均值和方差，保留下游生成器。 RoboTwin 15项操作任务平均81.6%，高于四种对照6.5–25.5个百分点；非单一基线。 | [S92](https://watereand.github.io/) [S93](https://arxiv.org/abs/2606.17408) |
+| SimScale；2026-11-30；arXiv预印本 | Tianyuan Dai、Kevin Lin、Yunfan Jiang、Ajay Mandlekar、Jim Fan、Yuke Zhu；NVIDIA GEAR官方论文索引；署名合作不推断师承。 | Agent生成类别级程序化物体资产，将单次仿真示范扩展至多种物体几何和姿态的轨迹；训练视觉运动策略零样本迁移真机。 作者摘要：两种策略架构、三项双臂真机任务，超过5000次试验；每任务资产10→160、轨迹1000→16000，最终三项任务均超过96%；不将摘要约30%相对最强基线表述为百分点，未独立取得实验表。 | [S105](https://arxiv.org/abs/2611.41502) [S106](https://research.nvidia.com/labs/gear/publications/) |
 
 # 关系证据明细
 
-以下140条为截至2026年12月12日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下153条为截至2026年12月13日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -510,6 +539,11 @@ flowchart TD
 | Han Hu | 企业实习指导 | 袁逸夫 Yifu Yuan | 腾讯混元2025-07至2026-06 | [S97](https://yifu-yuan.github.io/) |
 | Shuyang Gu | 企业实习指导 | 袁逸夫 Yifu Yuan | 腾讯混元2025-07至2026-06 | [S97](https://yifu-yuan.github.io/) |
 | Harish Ravichandar | 博士指导 | Yunhai Han | Georgia Tech博士在读阶段；入学日未核实 | [S98](https://star-lab.cc.gatech.edu/team/yunhai-han/) |
+| Yuke Zhu | 博士指导 | Kevin Lin | UT Austin博士在读阶段；起始时间未核实 | [S103](https://kevin-thankyou-lin.github.io/) |
+| Kevin Lin | 硕士阶段研究合作 | Jeannette Bohg | Stanford硕士阶段；正式导师登记未另核 | [S103](https://kevin-thankyou-lin.github.io/) |
+| 陈建宇 Jianyu Chen | 硕士指导 | 王彥仁 Yen-Jen Wang | 清华IIIS 2021-08至2024-06 | [S104](https://yenjen.me/) |
+| Pieter Abbeel | 博士共同指导 | 王彥仁 Yen-Jen Wang | Berkeley博士阶段；2024-08起 | [S104](https://yenjen.me/) |
+| Shankar Sastry | 博士共同指导 | 王彥仁 Yen-Jen Wang | Berkeley博士阶段；2024-08起 | [S104](https://yenjen.me/) |
 
 ## 学术机构、企业任职与创业
 
@@ -552,6 +586,9 @@ flowchart TD
 | 袁逸夫 Yifu Yuan | 研究实习 | 网易伏羲 | 2022-11至2024-05 | [S97](https://yifu-yuan.github.io/) |
 | 袁逸夫 Yifu Yuan | 研究实习 | 腾讯绝悟 | 2024-06至2025-06 | [S97](https://yifu-yuan.github.io/) |
 | 袁逸夫 Yifu Yuan | 研究实习 | 腾讯混元前沿与具身团队 | 2025-07至2026-06 | [S97](https://yifu-yuan.github.io/) |
+| Kevin Lin | 研究人员 | NVIDIA GEAR | 本人主页现列；任职起始未公开 | [S103](https://kevin-thankyou-lin.github.io/) |
+| 王彥仁 Yen-Jen Wang | 研究实习 | Amazon FAR | 2025-09至2026-08 | [S104](https://yenjen.me/) |
+| 王彥仁 Yen-Jen Wang | 早期机器人工程师 | 星动纪元 Robot Era | 2023-12至2024-07 | [S104](https://yenjen.me/) |
 
 ## 论文合作与项目角色
 
@@ -601,6 +638,11 @@ flowchart TD
 | Peiyan Li | 共同作者 | Yingdong Hu | OpenSauce；arXiv:2612.17072 | [S100](https://arxiv.org/abs/2612.17072) [S101](https://arxiv.org/html/2612.17072v1) |
 | Aneesh Muppidi | 共同作者 | Lars Ankile | Live Imitation；arXiv:2612.16126 | [S102](https://arxiv.org/html/2612.16126v1) |
 | Aneesh Muppidi | 共同作者 | Chelsea Finn | Live Imitation；arXiv:2612.16126 | [S102](https://arxiv.org/html/2612.16126v1) |
+| Tianyuan (Roger) Dai | 共同作者 | Kevin Lin | SimScale；arXiv:2611.41502 | [S105](https://arxiv.org/abs/2611.41502) [S106](https://research.nvidia.com/labs/gear/publications/) |
+| Kevin Lin | 共同作者 | Yunfan Jiang | SimScale；arXiv:2611.41502 | [S105](https://arxiv.org/abs/2611.41502) [S106](https://research.nvidia.com/labs/gear/publications/) |
+| Hyeonbeom Choi | 共同作者 | Jonghyun Choi | VSAS；arXiv:2612.16143 | [S107](https://arxiv.org/abs/2612.16143) |
+| Liangzhi Shi | 共同作者 | 于超 Chao Yu | ASRC；arXiv:2612.16584 | [S109](https://arxiv.org/abs/2612.16584) |
+| 宇树科技 Unitree | 官方开源项目 | Unitree RobotSkills | 截至2026-12-13官方仓库；首发日期未独立核实 | [S110](https://github.com/unitreerobotics/unitree_robotskills) |
 
 # 待核实关系与字段
 
@@ -629,7 +671,7 @@ flowchart TD
 
 # 来源索引
 
-S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -735,3 +777,11 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S100 OpenSauce arXiv 原始作者记录](https://arxiv.org/abs/2612.17072) | 2026-12-10 v1 | 提交日期、作者与摘要 |
 | [S101 OpenSauce 论文正文](https://arxiv.org/html/2612.17072v1) | 2026-12-10 v1 | Table 2跨平台适配及§4.3非等预算比较 |
 | [S102 Live Imitation 论文正文](https://arxiv.org/html/2612.16126v1) | 2026-12-10 v1 | Stanford作者、九项真机任务、在线时间对照和残差RL消融 |
+| [S103 Kevin Lin 本人主页](https://kevin-thankyou-lin.github.io/) | 现行主页；检索含2026-11成果 | 学历、Yuke Zhu博士指导、Bohg硕士阶段指导及GEAR研究 |
+| [S104 Yen-Jen Wang 本人主页](https://yenjen.me/) | 现行主页；2026-11动态及Journey | 学历、双博士导师、陈建宇硕士导师、Robot Era任职与FAR实习时间；较旧网页仍列实习为现职 |
+| [S105 SimScale arXiv作者及摘要](https://arxiv.org/abs/2611.41502) | 2026-11-30 | 作者、仿真数据生成、真机评测摘要 |
+| [S106 NVIDIA GEAR 论文索引](https://research.nvidia.com/labs/gear/publications/) | 2026-11 SimScale条目 | GEAR项目与共同署名 |
+| [S107 VSAS arXiv作者及摘要](https://arxiv.org/abs/2612.16143) | 2026-12-10 | 作者、视觉及注意力停滞检测和AVS干预 |
+| [S108 首尔大学 Jonghyun Choi 官方简介](https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime?md=view&profid=p900) | 未署更新日 | 教育、MPR Lab与历史任职；不用于推断学生导师关系 |
+| [S109 ASRC arXiv作者及摘要](https://arxiv.org/abs/2612.16584) | 2026-12-10 | 作者、异步仿真真机联合在线RL与三项真机评测摘要 |
+| [S110 Unitree RobotSkills 官方代码仓库](https://github.com/unitreerobotics/unitree_robotskills) | 现行README，首发日期未独立核实 | 开源技能框架、17技能/15类任务、6项家庭技能端到端硬件验证待完成 |

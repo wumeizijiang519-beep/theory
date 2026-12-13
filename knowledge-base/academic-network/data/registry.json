@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 33,
-    "verified_relations": 140,
+    "core_profiles": 35,
+    "verified_relations": 153,
     "pending_items": 3,
-    "works": 35,
-    "source_references": 102,
-    "history_scope": "2026-12-04独立基线；截至2026-12-12三项任务第63/60/66期各返回12000字符，均截断；已比对前期运行标识，选取可回到一手资料核验的线索，未返回及未入库内容待回填。"
+    "works": 39,
+    "source_references": 110,
+    "history_scope": "2026-12-04独立基线；截至2026-12-13三项任务第64/61/67期均返回截断内容；只接入可复核线索，历史和未返回及未入库部分待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -1915,6 +1915,180 @@
       "sources": [
         "S102"
       ]
+    },
+    {
+      "id": "person:kevin-lin-robotics",
+      "type": "person",
+      "name": "Kevin Lin",
+      "aliases": [
+        "Kevin Lin"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://kevin-thankyou-lin.github.io/",
+      "sources": [
+        "S103",
+        "S105",
+        "S106"
+      ]
+    },
+    {
+      "id": "person:yen-jen-wang",
+      "type": "person",
+      "name": "王彥仁 Yen-Jen Wang",
+      "aliases": [
+        "Yen-Jen Wang",
+        "王彥仁",
+        "王彦仁"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://yenjen.me/",
+      "sources": [
+        "S104"
+      ]
+    },
+    {
+      "id": "person:jeannette-bohg",
+      "type": "person",
+      "name": "Jeannette Bohg",
+      "aliases": [
+        "Jeannette Bohg"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料与具体关系",
+      "sources": [
+        "S103"
+      ]
+    },
+    {
+      "id": "person:jianyu-chen",
+      "type": "person",
+      "name": "陈建宇 Jianyu Chen",
+      "aliases": [
+        "陈建宇 Jianyu Chen"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料与具体关系",
+      "sources": [
+        "S104"
+      ]
+    },
+    {
+      "id": "person:shankar-sastry",
+      "type": "person",
+      "name": "Shankar Sastry",
+      "aliases": [
+        "Shankar Sastry"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料与具体关系",
+      "sources": [
+        "S104"
+      ]
+    },
+    {
+      "id": "organization:robot-era",
+      "type": "organization",
+      "name": "星动纪元 Robot Era",
+      "aliases": [
+        "星动纪元 Robot Era"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料与具体关系",
+      "sources": [
+        "S104"
+      ]
+    },
+    {
+      "id": "person:yunfan-jiang",
+      "type": "person",
+      "name": "Yunfan Jiang",
+      "aliases": [
+        "Yunfan Jiang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料与具体关系",
+      "sources": [
+        "S105"
+      ]
+    },
+    {
+      "id": "person:hyeonbeom-choi",
+      "type": "person",
+      "name": "Hyeonbeom Choi",
+      "aliases": [
+        "Hyeonbeom Choi"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料与具体关系",
+      "sources": [
+        "S107"
+      ]
+    },
+    {
+      "id": "person:jonghyun-choi-snu",
+      "type": "person",
+      "name": "Jonghyun Choi",
+      "aliases": [
+        "Jonghyun Choi"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料与具体关系",
+      "sources": [
+        "S107",
+        "S108"
+      ]
+    },
+    {
+      "id": "person:liangzhi-shi",
+      "type": "person",
+      "name": "Liangzhi Shi",
+      "aliases": [
+        "Liangzhi Shi"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料与具体关系",
+      "sources": [
+        "S109"
+      ]
+    },
+    {
+      "id": "person:chao-yu",
+      "type": "person",
+      "name": "于超 Chao Yu",
+      "aliases": [
+        "于超 Chao Yu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料与具体关系",
+      "sources": [
+        "S109"
+      ]
+    },
+    {
+      "id": "organization:unitree",
+      "type": "organization",
+      "name": "宇树科技 Unitree",
+      "aliases": [
+        "宇树科技 Unitree"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料与具体关系",
+      "sources": [
+        "S110"
+      ]
+    },
+    {
+      "id": "work:unitree-robotskills",
+      "type": "work",
+      "name": "Unitree RobotSkills",
+      "aliases": [
+        "Unitree RobotSkills"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料与具体关系",
+      "sources": [
+        "S110"
+      ]
     }
   ],
   "profiles": [
@@ -2574,6 +2748,46 @@
       ],
       "checked_at": "2026-12-12",
       "first_seen": "2026-12-12",
+      "profile_status": "core"
+    },
+    {
+      "id": "kevin-lin-robotics",
+      "name": "Kevin Lin",
+      "group": "机器人学习",
+      "home": "https://kevin-thankyou-lin.github.io/",
+      "education": "UC Berkeley EECS本科；Stanford计算机硕士，与Jeannette Bohg开展硕士阶段研究；UT Austin计算机博士在读，由Yuke Zhu指导。正式硕士导师登记未另核。",
+      "academic": "NVIDIA GEAR研究人员；机器人合成数据、模仿学习、Sim-to-Real。曾在Waabi与Raquel Urtasun合作，在BAIR与Abbeel组成员合作；不等同学位指导。",
+      "industry": "GEAR研究身份见本人主页；具体劳动关系及起止未公开。",
+      "sources": [
+        "S103",
+        "S105",
+        "S106"
+      ],
+      "aliases": [
+        "Kevin Lin"
+      ],
+      "checked_at": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "profile_status": "core"
+    },
+    {
+      "id": "yen-jen-wang",
+      "name": "王彥仁 Yen-Jen Wang",
+      "group": "机器人学习",
+      "home": "https://yenjen.me/",
+      "education": "台湾大学计算机本科（2017–2021）；清华IIIS计算机硕士（2021–2024），导师陈建宇；UC Berkeley计算机博士在读（2024-08起），Pieter Abbeel、Shankar Sastry指导。",
+      "academic": "BAIR、EMBER Center；人形机器人全身控制、具身学习与灵巧操作。与Haozhi Qi、Koushil Sreenath、Jitendra Malik合作，不据此添加正式指导。",
+      "industry": "Robot Era早期机器人工程师（2023-12至2024-07）；Amazon FAR Applied Scientist Intern（2025-09至2026-08）；按更新较新的Journey记为历史实习，不沿用较旧主页的现任标签。",
+      "sources": [
+        "S104"
+      ],
+      "aliases": [
+        "Yen-Jen Wang",
+        "王彥仁",
+        "王彦仁"
+      ],
+      "checked_at": "2026-12-13",
+      "first_seen": "2026-12-13",
       "profile_status": "core"
     }
   ],
@@ -4694,6 +4908,203 @@
       "last_verified": "2026-12-12",
       "subject_id": "person:aneesh-muppidi",
       "object_id": "person:chelsea-finn"
+    },
+    {
+      "key": "Yuke Zhu|博士指导|Kevin Lin|UT Austin博士在读阶段；起始时间未核实",
+      "subject": "Yuke Zhu",
+      "relation": "博士指导",
+      "object": "Kevin Lin",
+      "period": "UT Austin博士在读阶段；起始时间未核实",
+      "status": "verified",
+      "sources": [
+        "S103"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:yuke-zhu",
+      "object_id": "person:kevin-lin-robotics"
+    },
+    {
+      "key": "Kevin Lin|硕士阶段研究合作|Jeannette Bohg|Stanford硕士阶段；正式导师登记未另核",
+      "subject": "Kevin Lin",
+      "relation": "硕士阶段研究合作",
+      "object": "Jeannette Bohg",
+      "period": "Stanford硕士阶段；正式导师登记未另核",
+      "status": "verified",
+      "sources": [
+        "S103"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:kevin-lin-robotics",
+      "object_id": "person:jeannette-bohg"
+    },
+    {
+      "key": "Kevin Lin|研究人员|NVIDIA GEAR|本人主页现列；任职起始未公开",
+      "subject": "Kevin Lin",
+      "relation": "研究人员",
+      "object": "NVIDIA GEAR",
+      "period": "本人主页现列；任职起始未公开",
+      "status": "verified",
+      "sources": [
+        "S103"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:kevin-lin-robotics",
+      "object_id": "organization:nvidia-gear"
+    },
+    {
+      "key": "陈建宇 Jianyu Chen|硕士指导|王彥仁 Yen-Jen Wang|清华IIIS 2021-08至2024-06",
+      "subject": "陈建宇 Jianyu Chen",
+      "relation": "硕士指导",
+      "object": "王彥仁 Yen-Jen Wang",
+      "period": "清华IIIS 2021-08至2024-06",
+      "status": "verified",
+      "sources": [
+        "S104"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:jianyu-chen",
+      "object_id": "person:yen-jen-wang"
+    },
+    {
+      "key": "Pieter Abbeel|博士共同指导|王彥仁 Yen-Jen Wang|Berkeley博士阶段；2024-08起",
+      "subject": "Pieter Abbeel",
+      "relation": "博士共同指导",
+      "object": "王彥仁 Yen-Jen Wang",
+      "period": "Berkeley博士阶段；2024-08起",
+      "status": "verified",
+      "sources": [
+        "S104"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:pieter-abbeel",
+      "object_id": "person:yen-jen-wang"
+    },
+    {
+      "key": "Shankar Sastry|博士共同指导|王彥仁 Yen-Jen Wang|Berkeley博士阶段；2024-08起",
+      "subject": "Shankar Sastry",
+      "relation": "博士共同指导",
+      "object": "王彥仁 Yen-Jen Wang",
+      "period": "Berkeley博士阶段；2024-08起",
+      "status": "verified",
+      "sources": [
+        "S104"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:shankar-sastry",
+      "object_id": "person:yen-jen-wang"
+    },
+    {
+      "key": "王彥仁 Yen-Jen Wang|研究实习|Amazon FAR|2025-09至2026-08",
+      "subject": "王彥仁 Yen-Jen Wang",
+      "relation": "研究实习",
+      "object": "Amazon FAR",
+      "period": "2025-09至2026-08",
+      "status": "verified",
+      "sources": [
+        "S104"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:yen-jen-wang",
+      "object_id": "organization:amazon-far"
+    },
+    {
+      "key": "王彥仁 Yen-Jen Wang|早期机器人工程师|星动纪元 Robot Era|2023-12至2024-07",
+      "subject": "王彥仁 Yen-Jen Wang",
+      "relation": "早期机器人工程师",
+      "object": "星动纪元 Robot Era",
+      "period": "2023-12至2024-07",
+      "status": "verified",
+      "sources": [
+        "S104"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:yen-jen-wang",
+      "object_id": "organization:robot-era"
+    },
+    {
+      "key": "Tianyuan (Roger) Dai|共同作者|Kevin Lin|SimScale；arXiv:2611.41502",
+      "subject": "Tianyuan (Roger) Dai",
+      "relation": "共同作者",
+      "object": "Kevin Lin",
+      "period": "SimScale；arXiv:2611.41502",
+      "status": "verified",
+      "sources": [
+        "S105",
+        "S106"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:tianyuan-dai",
+      "object_id": "person:kevin-lin-robotics"
+    },
+    {
+      "key": "Kevin Lin|共同作者|Yunfan Jiang|SimScale；arXiv:2611.41502",
+      "subject": "Kevin Lin",
+      "relation": "共同作者",
+      "object": "Yunfan Jiang",
+      "period": "SimScale；arXiv:2611.41502",
+      "status": "verified",
+      "sources": [
+        "S105",
+        "S106"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:kevin-lin-robotics",
+      "object_id": "person:yunfan-jiang"
+    },
+    {
+      "key": "Hyeonbeom Choi|共同作者|Jonghyun Choi|VSAS；arXiv:2612.16143",
+      "subject": "Hyeonbeom Choi",
+      "relation": "共同作者",
+      "object": "Jonghyun Choi",
+      "period": "VSAS；arXiv:2612.16143",
+      "status": "verified",
+      "sources": [
+        "S107"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:hyeonbeom-choi",
+      "object_id": "person:jonghyun-choi-snu"
+    },
+    {
+      "key": "Liangzhi Shi|共同作者|于超 Chao Yu|ASRC；arXiv:2612.16584",
+      "subject": "Liangzhi Shi",
+      "relation": "共同作者",
+      "object": "于超 Chao Yu",
+      "period": "ASRC；arXiv:2612.16584",
+      "status": "verified",
+      "sources": [
+        "S109"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "person:liangzhi-shi",
+      "object_id": "person:chao-yu"
+    },
+    {
+      "key": "宇树科技 Unitree|官方开源项目|Unitree RobotSkills|截至2026-12-13官方仓库；首发日期未独立核实",
+      "subject": "宇树科技 Unitree",
+      "relation": "官方开源项目",
+      "object": "Unitree RobotSkills",
+      "period": "截至2026-12-13官方仓库；首发日期未独立核实",
+      "status": "verified",
+      "sources": [
+        "S110"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "subject_id": "organization:unitree",
+      "object_id": "work:unitree-robotskills"
     }
   ],
   "pending": [
@@ -5562,6 +5973,96 @@
       "venue": "arXiv预印本",
       "first_seen": "2026-12-12",
       "last_verified": "2026-12-12"
+    },
+    {
+      "id": "arxiv:2611.41502",
+      "title": "SimScale",
+      "first_published": "2026-11-30",
+      "kind": "historical_backfill",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Tianyuan Dai",
+        "Kevin Lin",
+        "Yunfan Jiang",
+        "Ajay Mandlekar",
+        "Jim Fan",
+        "Yuke Zhu"
+      ],
+      "affiliation_scope": "NVIDIA GEAR官方论文索引；署名合作不推断师承。",
+      "summary": "Agent生成类别级程序化物体资产，将单次仿真示范扩展至多种物体几何和姿态的轨迹；训练视觉运动策略零样本迁移真机。",
+      "protocol": "作者摘要：两种策略架构、三项双臂真机任务，超过5000次试验；每任务资产10→160、轨迹1000→16000，最终三项任务均超过96%；不将摘要约30%相对最强基线表述为百分点，未独立取得实验表。",
+      "sources": [
+        "S105",
+        "S106"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": "arxiv:2612.16143",
+      "title": "VSAS",
+      "first_published": "2026-12-10",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Hyeonbeom Choi",
+        "Daechul Ahn",
+        "Taewook Kang",
+        "Jonghyun Choi"
+      ],
+      "affiliation_scope": "Jonghyun Choi为首尔大学MPR Lab学者；其他作者归属未独立核验。",
+      "summary": "免训练检测连续决策的视觉状态及动作相关注意力停滞；AVS按停滞门控放大视觉状态变化以打破重复动作循环。",
+      "protocol": "摘要报告四种VLA、分布内外及真机实验；原文表格不可访问，本次不入库AUROC或成功率数值。",
+      "sources": [
+        "S107",
+        "S108"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": "arxiv:2612.16584",
+      "title": "ASRC",
+      "first_published": "2026-12-10",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Liangzhi Shi",
+        "Yinghan Wang",
+        "Yitao Wang",
+        "Bingwen Wei",
+        "Hongzhi Zang",
+        "Jiakai Zhou",
+        "Yajun Gao",
+        "Xinlei Chen",
+        "Tongtong Cao",
+        "Chao Yu",
+        "Yu Wang"
+      ],
+      "affiliation_scope": "论文摘要作者列表；完整机构署名未独立核验。",
+      "summary": "异步解耦仿真/真机rollout与优化；按可用性控制真实数据比例和新鲜度，修正策略滞后的PPO用于直接策略训练与冻结π₀.₅的残差适应。",
+      "protocol": "摘要报告三项真机操作任务与real-only、静态及off-policy对照；正文不可访问，不入库未经复核的定量结果。",
+      "sources": [
+        "S109"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": "project:github.com/unitreerobotics/unitree_robotskills",
+      "title": "Unitree RobotSkills",
+      "first_published": "首发日期未独立核实；2026-12-13已公开",
+      "kind": "recent",
+      "venue": "官方开源项目（非论文）",
+      "authors_focus": [],
+      "affiliation_scope": "宇树官方仓库。",
+      "summary": "利用显式技能文档与代码工具将通用Agent接入机器人；支持R1-D、R1-7a、G1-D等。",
+      "protocol": "现行README列17项技能/15类任务，6项R1-D家庭技能端到端硬件验证尚待完成；演示不等于系统成功率，未推断商业交付。",
+      "sources": [
+        "S110"
+      ],
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13"
     }
   ],
   "sources": [
@@ -6482,6 +6983,78 @@
       "evidence": "Stanford作者、九项真机任务、在线时间对照和残差RL消融",
       "checked_at": "2026-12-12",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S103",
+      "title": "Kevin Lin 本人主页",
+      "url": "https://kevin-thankyou-lin.github.io/",
+      "published": "现行主页；检索含2026-11成果",
+      "evidence": "学历、Yuke Zhu博士指导、Bohg硕士阶段指导及GEAR研究",
+      "checked_at": "2026-12-13",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S104",
+      "title": "Yen-Jen Wang 本人主页",
+      "url": "https://yenjen.me/",
+      "published": "现行主页；2026-11动态及Journey",
+      "evidence": "学历、双博士导师、陈建宇硕士导师、Robot Era任职与FAR实习时间；较旧网页仍列实习为现职",
+      "checked_at": "2026-12-13",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S105",
+      "title": "SimScale arXiv作者及摘要",
+      "url": "https://arxiv.org/abs/2611.41502",
+      "published": "2026-11-30",
+      "evidence": "作者、仿真数据生成、真机评测摘要",
+      "checked_at": "2026-12-13",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S106",
+      "title": "NVIDIA GEAR 论文索引",
+      "url": "https://research.nvidia.com/labs/gear/publications/",
+      "published": "2026-11 SimScale条目",
+      "evidence": "GEAR项目与共同署名",
+      "checked_at": "2026-12-13",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S107",
+      "title": "VSAS arXiv作者及摘要",
+      "url": "https://arxiv.org/abs/2612.16143",
+      "published": "2026-12-10",
+      "evidence": "作者、视觉及注意力停滞检测和AVS干预",
+      "checked_at": "2026-12-13",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S108",
+      "title": "首尔大学 Jonghyun Choi 官方简介",
+      "url": "https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime?md=view&profid=p900",
+      "published": "未署更新日",
+      "evidence": "教育、MPR Lab与历史任职；不用于推断学生导师关系",
+      "checked_at": "2026-12-13",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S109",
+      "title": "ASRC arXiv作者及摘要",
+      "url": "https://arxiv.org/abs/2612.16584",
+      "published": "2026-12-10",
+      "evidence": "作者、异步仿真真机联合在线RL与三项真机评测摘要",
+      "checked_at": "2026-12-13",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S110",
+      "title": "Unitree RobotSkills 官方代码仓库",
+      "url": "https://github.com/unitreerobotics/unitree_robotskills",
+      "published": "现行README，首发日期未独立核实",
+      "evidence": "开源技能框架、17技能/15类任务、6项家庭技能端到端硬件验证待完成",
+      "checked_at": "2026-12-13",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -6586,6 +7159,16 @@
       "new_works": 3,
       "new_sources": 6,
       "description": "历史补录袁逸夫、Yunhai Han的教育和指导经历；新增WM4VLA、OpenSauce及Live Imitation三项12月10日预印本。硕转博不等于独立硕士学位；跨论文共著不认定为师承。"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 13,
+      "new_pending_items": 0,
+      "new_works": 4,
+      "new_sources": 8,
+      "description": "补录Kevin Lin、王彥仁；新增SimScale历史成果及VSAS、ASRC近期预印本、Unitree RobotSkills公开代码项目。王彥仁FAR实习按较新履历记为2026-08结束；RobotSkills以现行官方README核验，非全部任务已真机验证。"
     }
   ]
 }
