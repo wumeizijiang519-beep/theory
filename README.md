@@ -37,3 +37,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 - 2026-12-11 · [第059讲：任务级能效与失败成本](lectures/059-energy-per-success.md)
 - 2026-12-12 · [第060讲：手眼标定与时空可观测性](lectures/060-hand-eye-calibration.md)
 - 2026-12-13 · [第061讲：异步强化学习中的策略滞后与重要性采样](lectures/061-policy-lag-importance-sampling.md)
+- 2026-12-14 · [第062讲：归一化流与动作块的精确似然](lectures/062-normalizing-flow-action-density.md)
