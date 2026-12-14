@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 35,
-    "verified_relations": 153,
+    "core_profiles": 37,
+    "verified_relations": 167,
     "pending_items": 3,
-    "works": 39,
-    "source_references": 110,
-    "history_scope": "2026-12-04独立基线；截至2026-12-13三项任务第64/61/67期均返回截断内容；只接入可复核线索，历史和未返回及未入库部分待回填。"
+    "works": 43,
+    "source_references": 119,
+    "history_scope": "2026-12-04独立基线；截至2026-12-14三项任务第65/62/68期各返回12000字符，均截断；本次只选取已核验线索，历史、未返回与未入库部分待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -2089,6 +2089,140 @@
       "sources": [
         "S110"
       ]
+    },
+    {
+      "id": "person:charles-xu",
+      "type": "person",
+      "name": "Charles Xu",
+      "aliases": [
+        "Charles Xu"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://charlesxu0124.github.io/",
+      "sources": [
+        "S111",
+        "S112",
+        "S113"
+      ]
+    },
+    {
+      "id": "person:ajay-sridhar",
+      "type": "person",
+      "name": "Ajay Sridhar",
+      "aliases": [
+        "Ajay Sridhar"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://ajaysridhar.com/",
+      "sources": [
+        "S114",
+        "S115",
+        "S116"
+      ]
+    },
+    {
+      "id": "person:dorsa-sadigh",
+      "type": "person",
+      "name": "Dorsa Sadigh",
+      "aliases": [
+        "Dorsa Sadigh"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S114"
+      ]
+    },
+    {
+      "id": "person:dhruv-shah",
+      "type": "person",
+      "name": "Dhruv Shah",
+      "aliases": [
+        "Dhruv Shah"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S114"
+      ]
+    },
+    {
+      "id": "person:ruoyu-wang-igac",
+      "type": "person",
+      "name": "Ruoyu Wang",
+      "aliases": [
+        "Ruoyu Wang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S117"
+      ]
+    },
+    {
+      "id": "person:wenqi-ren",
+      "type": "person",
+      "name": "Wenqi Ren",
+      "aliases": [
+        "Wenqi Ren"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S117"
+      ]
+    },
+    {
+      "id": "person:ruichen-deng",
+      "type": "person",
+      "name": "Ruichen Deng",
+      "aliases": [
+        "Ruichen Deng"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S118"
+      ]
+    },
+    {
+      "id": "person:jiatao-gu",
+      "type": "person",
+      "name": "Jiatao Gu",
+      "aliases": [
+        "Jiatao Gu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S118"
+      ]
+    },
+    {
+      "id": "organization:fmc3-robotics",
+      "type": "organization",
+      "name": "FMC³ Robotics",
+      "aliases": [
+        "FMC³ Robotics"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S119"
+      ]
+    },
+    {
+      "id": "person:wang-cheng-fmc3",
+      "type": "person",
+      "name": "Wang Cheng",
+      "aliases": [
+        "Wang Cheng"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引公开证据和对应关系",
+      "sources": [
+        "S119"
+      ]
     }
   ],
   "profiles": [
@@ -2789,6 +2923,46 @@
       "checked_at": "2026-12-13",
       "first_seen": "2026-12-13",
       "profile_status": "core"
+    },
+    {
+      "id": "charles-xu",
+      "name": "Charles Xu",
+      "group": "机器人学习",
+      "home": "https://charlesxu0124.github.io/",
+      "education": "UC Berkeley EECS本科2024年5月；Berkeley博士在读，导师Sergey Levine。",
+      "academic": "本科阶段与Levine研究合作；另与Intrinsic的Stefan Schaal合作。真机在线RL、VLA后训练；RLT第一作者，作者主页列CoRL 2026 Oral。",
+      "industry": "曾在Physical Intelligence实习，搭建真机VLA在线RL系统；实习起止时间未核实。",
+      "sources": [
+        "S111",
+        "S112",
+        "S113"
+      ],
+      "checked_at": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "profile_status": "core",
+      "aliases": [
+        "Charles Xu"
+      ]
+    },
+    {
+      "id": "ajay-sridhar",
+      "name": "Ajay Sridhar",
+      "group": "机器人学习",
+      "home": "https://ajaysridhar.com/",
+      "education": "UC Berkeley本科；Stanford计算机博士在读，Dorsa Sadigh和Chelsea Finn共同指导。",
+      "academic": "本科阶段在RAIL与Sergey Levine、Dhruv Shah研究合作；通用机器人学习、经验检索、跨本体迁移及在线策略学习。",
+      "industry": "企业实习未独立核实。",
+      "sources": [
+        "S114",
+        "S115",
+        "S116"
+      ],
+      "checked_at": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "profile_status": "core",
+      "aliases": [
+        "Ajay Sridhar"
+      ]
     }
   ],
   "relations": [
@@ -5105,6 +5279,217 @@
       "last_verified": "2026-12-13",
       "subject_id": "organization:unitree",
       "object_id": "work:unitree-robotskills"
+    },
+    {
+      "key": "Sergey Levine|博士指导|Charles Xu|UC Berkeley博士在读；开始时间未核实",
+      "subject": "Sergey Levine",
+      "relation": "博士指导",
+      "object": "Charles Xu",
+      "period": "UC Berkeley博士在读；开始时间未核实",
+      "status": "verified",
+      "sources": [
+        "S111"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:sergey-levine",
+      "object_id": "person:charles-xu"
+    },
+    {
+      "key": "Charles Xu|本科阶段研究合作|Sergey Levine|Berkeley本科至2024-05；不等同学位导师",
+      "subject": "Charles Xu",
+      "relation": "本科阶段研究合作",
+      "object": "Sergey Levine",
+      "period": "Berkeley本科至2024-05；不等同学位导师",
+      "status": "verified",
+      "sources": [
+        "S111"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:charles-xu",
+      "object_id": "person:sergey-levine"
+    },
+    {
+      "key": "Charles Xu|研究合作|Stefan Schaal|本人主页；具体时间未公开",
+      "subject": "Charles Xu",
+      "relation": "研究合作",
+      "object": "Stefan Schaal",
+      "period": "本人主页；具体时间未公开",
+      "status": "verified",
+      "sources": [
+        "S111"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:charles-xu",
+      "object_id": "person:stefan-schaal"
+    },
+    {
+      "key": "Dorsa Sadigh|博士共同指导|Ajay Sridhar|Stanford博士在读；开始时间未核实",
+      "subject": "Dorsa Sadigh",
+      "relation": "博士共同指导",
+      "object": "Ajay Sridhar",
+      "period": "Stanford博士在读；开始时间未核实",
+      "status": "verified",
+      "sources": [
+        "S114"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:dorsa-sadigh",
+      "object_id": "person:ajay-sridhar"
+    },
+    {
+      "key": "Chelsea Finn|博士共同指导|Ajay Sridhar|Stanford博士在读；开始时间未核实",
+      "subject": "Chelsea Finn",
+      "relation": "博士共同指导",
+      "object": "Ajay Sridhar",
+      "period": "Stanford博士在读；开始时间未核实",
+      "status": "verified",
+      "sources": [
+        "S114"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:chelsea-finn",
+      "object_id": "person:ajay-sridhar"
+    },
+    {
+      "key": "Ajay Sridhar|本科阶段研究合作|Sergey Levine|Berkeley RAIL本科阶段；不等同学位导师",
+      "subject": "Ajay Sridhar",
+      "relation": "本科阶段研究合作",
+      "object": "Sergey Levine",
+      "period": "Berkeley RAIL本科阶段；不等同学位导师",
+      "status": "verified",
+      "sources": [
+        "S114"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:ajay-sridhar",
+      "object_id": "person:sergey-levine"
+    },
+    {
+      "key": "Ajay Sridhar|本科阶段研究合作|Dhruv Shah|Berkeley RAIL本科阶段；不等同学位导师",
+      "subject": "Ajay Sridhar",
+      "relation": "本科阶段研究合作",
+      "object": "Dhruv Shah",
+      "period": "Berkeley RAIL本科阶段；不等同学位导师",
+      "status": "verified",
+      "sources": [
+        "S114"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:ajay-sridhar",
+      "object_id": "person:dhruv-shah"
+    },
+    {
+      "key": "Charles Xu|研究实习|Physical Intelligence|历史实习；起止日未核实",
+      "subject": "Charles Xu",
+      "relation": "研究实习",
+      "object": "Physical Intelligence",
+      "period": "历史实习；起止日未核实",
+      "status": "verified",
+      "sources": [
+        "S111"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:charles-xu",
+      "object_id": "organization:physical-intelligence"
+    },
+    {
+      "key": "Wang Cheng|CEO|FMC³ Robotics|2026-12-11公告署名；上任日期未公开",
+      "subject": "Wang Cheng",
+      "relation": "CEO",
+      "object": "FMC³ Robotics",
+      "period": "2026-12-11公告署名；上任日期未公开",
+      "status": "verified",
+      "sources": [
+        "S119"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:wang-cheng-fmc3",
+      "object_id": "organization:fmc3-robotics"
+    },
+    {
+      "key": "Charles Xu|共同作者|Sergey Levine|RL Token；arXiv:2604.23073",
+      "subject": "Charles Xu",
+      "relation": "共同作者",
+      "object": "Sergey Levine",
+      "period": "RL Token；arXiv:2604.23073",
+      "status": "verified",
+      "sources": [
+        "S112",
+        "S113"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:charles-xu",
+      "object_id": "person:sergey-levine"
+    },
+    {
+      "key": "Ajay Sridhar|共同作者|Chelsea Finn|LongContextVLA；arXiv:2612.03534",
+      "subject": "Ajay Sridhar",
+      "relation": "共同作者",
+      "object": "Chelsea Finn",
+      "period": "LongContextVLA；arXiv:2612.03534",
+      "status": "verified",
+      "sources": [
+        "S115"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:ajay-sridhar",
+      "object_id": "person:chelsea-finn"
+    },
+    {
+      "key": "Ajay Sridhar|共同作者|Chelsea Finn|Live Imitation；arXiv:2612.16126",
+      "subject": "Ajay Sridhar",
+      "relation": "共同作者",
+      "object": "Chelsea Finn",
+      "period": "Live Imitation；arXiv:2612.16126",
+      "status": "verified",
+      "sources": [
+        "S116"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:ajay-sridhar",
+      "object_id": "person:chelsea-finn"
+    },
+    {
+      "key": "Ruoyu Wang|共同作者|Wenqi Ren|IGAC；arXiv:2612.16123",
+      "subject": "Ruoyu Wang",
+      "relation": "共同作者",
+      "object": "Wenqi Ren",
+      "period": "IGAC；arXiv:2612.16123",
+      "status": "verified",
+      "sources": [
+        "S117"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:ruoyu-wang-igac",
+      "object_id": "person:wenqi-ren"
+    },
+    {
+      "key": "Ruichen Deng|共同作者|Jiatao Gu|STARFlow Policy；arXiv:2612.16334",
+      "subject": "Ruichen Deng",
+      "relation": "共同作者",
+      "object": "Jiatao Gu",
+      "period": "STARFlow Policy；arXiv:2612.16334",
+      "status": "verified",
+      "sources": [
+        "S118"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "subject_id": "person:ruichen-deng",
+      "object_id": "person:jiatao-gu"
     }
   ],
   "pending": [
@@ -5333,6 +5718,9 @@
       "authors_focus": [
         "Ji Woong Kim",
         "Ke Wang",
+        "Ajay Sridhar",
+        "Aneesh Muppidi",
+        "Marcel Torne",
         "Chelsea Finn"
       ],
       "affiliation_scope": "Stanford；Kim与Ke Wang共同一作；不推断师承。",
@@ -5343,10 +5731,11 @@
       "delta_percentage_points": 30,
       "protocol": "三种真机测试条件各30次：五/六次换杯及抽屉归位；不混入仿真或独立延迟测试",
       "sources": [
-        "S36"
+        "S36",
+        "S115"
       ],
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-04"
+      "last_verified": "2026-12-14"
     },
     {
       "id": "arxiv:2609.36107",
@@ -5954,7 +6343,7 @@
         "Lars Ankile",
         "John Hua Yao",
         "Ajay Sridhar",
-        "Ji Woong Kim",
+        "Brian Kim",
         "Chelsea Finn"
       ],
       "affiliation_scope": "Stanford University署名。",
@@ -5965,14 +6354,15 @@
       "delta_percentage_points": 50,
       "protocol": "穿针任务第30分钟分叉，后30分钟继续IL 13%、残差RL 63%；九项真机双臂任务中七项17–40分钟达88–100%，另两项一小时内63–69%；§4.5；非无人监督。",
       "sources": [
-        "S102"
+        "S102",
+        "S116"
       ],
       "first_published": "2026-12-10",
       "version": "v1",
       "kind": "recent",
       "venue": "arXiv预印本",
       "first_seen": "2026-12-12",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-14"
     },
     {
       "id": "arxiv:2611.41502",
@@ -6063,6 +6453,110 @@
       ],
       "first_seen": "2026-12-13",
       "last_verified": "2026-12-13"
+    },
+    {
+      "id": "arxiv:2604.23073",
+      "title": "RL Token",
+      "first_published": "2026-04-24",
+      "kind": "historical_backfill",
+      "venue": "作者主页列CoRL 2026 Oral；arXiv v1",
+      "authors_focus": [
+        "Charles Xu",
+        "Jost Tobias Springenberg",
+        "Michael Equi",
+        "Ali Amin",
+        "Adnan Esmail",
+        "Sergey Levine",
+        "Liyiming Ke"
+      ],
+      "affiliation_scope": "Physical Intelligence官方研究页；2026-03-19已公开研究介绍，arXiv首次提交2026-04-24。",
+      "summary": "压缩VLA表征为RL token，以小型actor-critic对动作进行在线优化并约束在原策略附近；四项真机精细操作，最难环节速度最高达约3倍，练习耗时数分钟至数小时。未将不同任务的成功率合并。",
+      "sources": [
+        "S112",
+        "S113",
+        "S111"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "version": "v1"
+    },
+    {
+      "id": "arxiv:2612.16123",
+      "title": "IGAC",
+      "first_published": "2026-12-10",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Ruoyu Wang",
+        "Mingyu Ma",
+        "Xintong Liu",
+        "Shengyao Zhou",
+        "Ying Wang",
+        "Rui Qian",
+        "Dawen Tian",
+        "Wenqi Ren"
+      ],
+      "affiliation_scope": "HTML机构字段不完整；不将同名Ying Wang与NYU档案合并。",
+      "summary": "由候选动作分歧确定初始执行长度，利用夹爪与腕视反馈驱动隐半马尔可夫状态估计并调整执行长度。",
+      "sources": [
+        "S117"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "version": "v1",
+      "baseline": "GR00T N1.5默认h=16",
+      "baseline_value": 90.9,
+      "result_value": 93.2,
+      "delta_percentage_points": 2.3,
+      "protocol": "§4.1四套LIBERO仿真平均；Long 85.6→89.8%；RoboCasa加权57.6→61.9%，Button小幅下降。"
+    },
+    {
+      "id": "arxiv:2612.16334",
+      "title": "STARFlow Policy",
+      "first_published": "2026-12-10",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Ruichen Deng",
+        "Mutian Tong",
+        "Qinyu Zhao",
+        "Wanxi Dong",
+        "Yong-Hyun Park",
+        "Liang Zheng",
+        "Lingjie Liu",
+        "Jiatao Gu"
+      ],
+      "affiliation_scope": "University of Pennsylvania与Australian National University论文署名；不推断正式师承。",
+      "summary": "以可逆自回归normalizing flow表示动作块的联合分布，精确求动作块对数似然，可用于RL概率比。",
+      "sources": [
+        "S118"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "version": "v1",
+      "baseline": "π₀.₅",
+      "baseline_value": 40,
+      "result_value": 75,
+      "delta_percentage_points": 35,
+      "protocol": "Table 2 UFACTORY xArm 7红杯初始侧卧置柜；每策略每任务50条示教、LoRA微调、20次评估，8/20→15/20；蓝块置柜90→85%，非全任务均领先。"
+    },
+    {
+      "id": "event:neurips2026-robosynchallenge-fmc3",
+      "title": "FMC³ RoboSynChallenge 双阶段第一",
+      "first_published": "2026-12-11",
+      "kind": "recent",
+      "venue": "企业竞赛公告（非论文）",
+      "authors_focus": [
+        "fmc3-no1"
+      ],
+      "affiliation_scope": "FMC³ Robotics参赛团队；CEO Wang Cheng见公告署名，未披露所有具名参赛者。",
+      "summary": "公司公告称十项双臂操作任务仿真808/1000（80.8%），统一真机平台156/200（78%），两阶段均第一；尚未独立取得组织方榜单，不能据此推导工业生产收益。",
+      "sources": [
+        "S119"
+      ],
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "protocol": "两个不同阶段的竞赛评估，不作为同协议基线差值；成绩为企业自报。"
     }
   ],
   "sources": [
@@ -7055,6 +7549,87 @@
       "evidence": "开源技能框架、17技能/15类任务、6项家庭技能端到端硬件验证待完成",
       "checked_at": "2026-12-13",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S111",
+      "title": "Charles Xu 本人主页",
+      "url": "https://charlesxu0124.github.io/",
+      "published": "现行主页；含2026会议记录",
+      "evidence": "Berkeley本科、博士指导、PI实习与研究合作；RLT口头报告由作者自述",
+      "checked_at": "2026-12-14",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S112",
+      "title": "RL Token arXiv 原始记录",
+      "url": "https://arxiv.org/abs/2604.23073",
+      "published": "2026-04-24 v1",
+      "evidence": "作者、RL token与在线RL方法、四项真机实验摘要",
+      "checked_at": "2026-12-14",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S113",
+      "title": "Physical Intelligence RLT 官方研究页",
+      "url": "https://www.pi.website/research/rlt",
+      "published": "2026-03-19",
+      "evidence": "企业公开研究发布日期、作者与精细操作研究",
+      "checked_at": "2026-12-14",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S114",
+      "title": "Ajay Sridhar 本人主页",
+      "url": "https://ajaysridhar.com/",
+      "published": "现行主页；含2026成果",
+      "evidence": "Stanford博士共同指导、Berkeley本科研究合作、经验检索与跨本体操作",
+      "checked_at": "2026-12-14",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S115",
+      "title": "LongContextVLA arXiv 作者记录",
+      "url": "https://arxiv.org/abs/2612.03534",
+      "published": "2026-12-02 v1",
+      "evidence": "完整作者列表与记忆方法；补充既有S36",
+      "checked_at": "2026-12-14",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S116",
+      "title": "Live Imitation arXiv 作者记录",
+      "url": "https://arxiv.org/abs/2612.16126",
+      "published": "2026-12-10 v1",
+      "evidence": "完整作者列表；纠正旧记录中的Ji Woong Kim为Brian Kim",
+      "checked_at": "2026-12-14",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S117",
+      "title": "IGAC 论文正文",
+      "url": "https://arxiv.org/html/2612.16123v1",
+      "published": "2026-12-10 v1",
+      "evidence": "作者、交互反馈自适应执行长度、LIBERO及RoboCasa实验；机构署名不完整",
+      "checked_at": "2026-12-14",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S118",
+      "title": "STARFlow Policy 论文正文",
+      "url": "https://arxiv.org/html/2612.16334v1",
+      "published": "2026-12-10 v1",
+      "evidence": "UPenn与ANU署名、归一化流及Table 2真机数据",
+      "checked_at": "2026-12-14",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S119",
+      "title": "FMC³ Robotics 官方竞赛公告",
+      "url": "https://www.fmc3-robotics.ai/News/show?id=39",
+      "published": "2026-12-11",
+      "evidence": "CEO署名、fmc3-no1双阶段第一及两阶段试验次数；企业自报竞赛结果",
+      "checked_at": "2026-12-14",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -7169,6 +7744,20 @@
       "new_works": 4,
       "new_sources": 8,
       "description": "补录Kevin Lin、王彥仁；新增SimScale历史成果及VSAS、ASRC近期预印本、Unitree RobotSkills公开代码项目。王彥仁FAR实习按较新履历记为2026-08结束；RobotSkills以现行官方README核验，非全部任务已真机验证。"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 14,
+      "new_pending_items": 0,
+      "new_works": 4,
+      "new_sources": 9,
+      "description": "历史补录Charles Xu、Ajay Sridhar及RL Token；新增IGAC、STARFlow Policy及FMC³ RoboSynChallenge公告；修正Live Imitation作者列表、补齐LongContextVLA作者。",
+      "corrected_works": [
+        "arxiv:2612.16126",
+        "arxiv:2612.03534"
+      ]
     }
   ]
 }
