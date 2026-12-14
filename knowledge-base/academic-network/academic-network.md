@@ -825,7 +825,6 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S108 首尔大学 Jonghyun Choi 官方简介](https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime?md=view&profid=p900) | 未署更新日 | 教育、MPR Lab与历史任职；不用于推断学生导师关系 |
 | [S109 ASRC arXiv作者及摘要](https://arxiv.org/abs/2612.16584) | 2026-12-10 | 作者、异步仿真真机联合在线RL与三项真机评测摘要 |
 | [S110 Unitree RobotSkills 官方代码仓库](https://github.com/unitreerobotics/unitree_robotskills) | 现行README，首发日期未独立核实 | 开源技能框架、17技能/15类任务、6项家庭技能端到端硬件验证待完成 |
-
 | [S111 Charles Xu 本人主页](https://charlesxu0124.github.io/) | 现行主页；含2026会议记录 | Berkeley本科、博士指导、PI实习与研究合作；RLT口头报告由作者自述 |
 | [S112 RL Token arXiv 原始记录](https://arxiv.org/abs/2604.23073) | 2026-04-24 v1 | 作者、RL token与在线RL方法、四项真机实验摘要 |
 | [S113 Physical Intelligence RLT 官方研究页](https://www.pi.website/research/rlt) | 2026-03-19 | 企业公开研究发布日期、作者与精细操作研究 |
