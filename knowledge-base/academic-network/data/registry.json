@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 37,
-    "verified_relations": 167,
+    "core_profiles": 39,
+    "verified_relations": 186,
     "pending_items": 3,
-    "works": 43,
-    "source_references": 119,
-    "history_scope": "2026-12-04独立基线；截至2026-12-14三项任务第65/62/68期各返回12000字符，均截断；本次只选取已核验线索，历史、未返回与未入库部分待回填。"
+    "works": 48,
+    "source_references": 129,
+    "history_scope": "2026-12-04独立基线；截至2026-12-15三项任务第66/63/69期各返回12000字符，均截断；仅选取一手核验线索，历史、未返回与未入库部分待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -2223,6 +2223,299 @@
       "sources": [
         "S119"
       ]
+    },
+    {
+      "id": "person:yifei-simon-shao",
+      "type": "person",
+      "name": "邵逸飞 Yifei Simon Shao",
+      "aliases": [
+        "邵逸飞",
+        "Yifei Simon Shao",
+        "Yifei Shao"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://shaoyifei96.github.io/",
+      "sources": [
+        "S120",
+        "S121",
+        "S122",
+        "S123"
+      ]
+    },
+    {
+      "id": "person:hongsuk-benjamin-choi",
+      "type": "person",
+      "name": "Hongsuk Benjamin Choi",
+      "aliases": [
+        "Hongsuk Benjamin Choi",
+        "Hongsuk Choi"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://hongsukchoi.github.io/",
+      "sources": [
+        "S124",
+        "S125",
+        "S126"
+      ]
+    },
+    {
+      "id": "person:vijay-kumar",
+      "type": "person",
+      "name": "Vijay Kumar",
+      "aliases": [
+        "Vijay Kumar"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S120",
+        "S121",
+        "S122"
+      ]
+    },
+    {
+      "id": "person:pratik-chaudhari",
+      "type": "person",
+      "name": "Pratik Chaudhari",
+      "aliases": [
+        "Pratik Chaudhari"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S120",
+        "S121",
+        "S122"
+      ]
+    },
+    {
+      "id": "person:nadia-figueroa",
+      "type": "person",
+      "name": "Nadia Figueroa",
+      "aliases": [
+        "Nadia Figueroa"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S120",
+        "S121",
+        "S122"
+      ]
+    },
+    {
+      "id": "person:ram-vasudevan",
+      "type": "person",
+      "name": "Ram Vasudevan",
+      "aliases": [
+        "Ram Vasudevan"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S121"
+      ]
+    },
+    {
+      "id": "organization:dyna-robotics",
+      "type": "organization",
+      "name": "Dyna Robotics",
+      "aliases": [
+        "Dyna Robotics"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S120",
+        "S121"
+      ]
+    },
+    {
+      "id": "organization:amazon-robotics",
+      "type": "organization",
+      "name": "Amazon Robotics",
+      "aliases": [
+        "Amazon Robotics"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S120",
+        "S121"
+      ]
+    },
+    {
+      "id": "person:angjoo-kanazawa",
+      "type": "person",
+      "name": "Angjoo Kanazawa",
+      "aliases": [
+        "Angjoo Kanazawa"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S124",
+        "S125",
+        "S126"
+      ]
+    },
+    {
+      "id": "person:jitendra-malik",
+      "type": "person",
+      "name": "Jitendra Malik",
+      "aliases": [
+        "Jitendra Malik"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S124",
+        "S125"
+      ]
+    },
+    {
+      "id": "person:kyoung-mu-lee",
+      "type": "person",
+      "name": "Kyoung Mu Lee",
+      "aliases": [
+        "Kyoung Mu Lee"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S125"
+      ]
+    },
+    {
+      "id": "person:brent-yi",
+      "type": "person",
+      "name": "Brent Yi",
+      "aliases": [
+        "Brent Yi"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S124",
+        "S126"
+      ]
+    },
+    {
+      "id": "person:sara-pieri",
+      "type": "person",
+      "name": "Sara Pieri",
+      "aliases": [
+        "Sara Pieri"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S127"
+      ]
+    },
+    {
+      "id": "person:shizhe-chen",
+      "type": "person",
+      "name": "Shizhe Chen",
+      "aliases": [
+        "Shizhe Chen"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S127"
+      ]
+    },
+    {
+      "id": "person:cordelia-schmid",
+      "type": "person",
+      "name": "Cordelia Schmid",
+      "aliases": [
+        "Cordelia Schmid"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S127"
+      ]
+    },
+    {
+      "id": "person:juncheng-mu",
+      "type": "person",
+      "name": "Juncheng Mu",
+      "aliases": [
+        "Juncheng Mu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S128"
+      ]
+    },
+    {
+      "id": "person:chengyu-bai",
+      "type": "person",
+      "name": "Chengyu Bai",
+      "aliases": [
+        "Chengyu Bai"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S128"
+      ]
+    },
+    {
+      "id": "person:shanghang-zhang",
+      "type": "person",
+      "name": "Shanghang Zhang",
+      "aliases": [
+        "Shanghang Zhang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S128"
+      ]
+    },
+    {
+      "id": "person:itamar-mishani",
+      "type": "person",
+      "name": "Itamar Mishani",
+      "aliases": [
+        "Itamar Mishani"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S129"
+      ]
+    },
+    {
+      "id": "person:mukund-krishnakumar",
+      "type": "person",
+      "name": "Mukund Krishnakumar",
+      "aliases": [
+        "Mukund Krishnakumar"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S129"
+      ]
+    },
+    {
+      "id": "person:maxim-likhachev",
+      "type": "person",
+      "name": "Maxim Likhachev",
+      "aliases": [
+        "Maxim Likhachev"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S129"
+      ]
     }
   ],
   "profiles": [
@@ -2963,6 +3256,50 @@
       "aliases": [
         "Ajay Sridhar"
       ]
+    },
+    {
+      "id": "yifei-simon-shao",
+      "name": "邵逸飞 Yifei Simon Shao",
+      "group": "机器人学习",
+      "home": "https://shaoyifei96.github.io/",
+      "education": "University of Michigan Robotics & Mechanical Engineering硕士（2019-09至2021-12），导师Ram Vasudevan；UPenn计算机博士阶段2022-09起，Vijay Kumar、Pratik Chaudhari共同指导；CV另列Nadia Figueroa为导师，主页称密切合作。主页预计2026-12毕业，CV预计2027-01，实际学位授予未核实。本科院校本次未独立核实。",
+      "academic": "UPenn GRASP Lab；符号技能学习、WAM、长时序操作及安全物理人机协作；SymSkill获ICRA 2026 Best Conference Paper（IEEE RAS名单）。",
+      "industry": "CV列Dyna Robotics WAM研究实习2026-05至11、Amazon Robotics研究科学家实习2024-09至2025-01。主页仍称Dyna在职，按明确起止的CV记历史，续期未证实。",
+      "sources": [
+        "S120",
+        "S121",
+        "S122",
+        "S123"
+      ],
+      "aliases": [
+        "邵逸飞",
+        "Yifei Simon Shao",
+        "Yifei Shao"
+      ],
+      "checked_at": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "profile_status": "core"
+    },
+    {
+      "id": "hongsuk-benjamin-choi",
+      "name": "Hongsuk Benjamin Choi",
+      "group": "机器人学习",
+      "home": "https://hongsukchoi.github.io/",
+      "education": "首尔大学商学及计算机科学与工程双学士（2020-02）；电子与计算机工程硕士（2022-02），导师Kyoung Mu Lee；2024-08起UC Berkeley博士在读，Angjoo Kanazawa、Jitendra Malik、Pieter Abbeel共同指导。",
+      "academic": "BAIR；生成式策略、机器人强化学习与多模态表征。Flow Policy Gradients for Robot Control共同一作，主页列CoRL 2026 Oral。",
+      "industry": "本人主页列当前Amazon FAR实习；博士前在Samsung Research纽约研究约两年，确切任职起止本次未逐页核验。",
+      "sources": [
+        "S124",
+        "S125",
+        "S126"
+      ],
+      "aliases": [
+        "Hongsuk Benjamin Choi",
+        "Hongsuk Choi"
+      ],
+      "checked_at": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "profile_status": "core"
     }
   ],
   "relations": [
@@ -5490,6 +5827,299 @@
       "last_verified": "2026-12-14",
       "subject_id": "person:ruichen-deng",
       "object_id": "person:jiatao-gu"
+    },
+    {
+      "key": "Vijay Kumar|博士共同指导|邵逸飞 Yifei Simon Shao|UPenn博士阶段；2022-09起，具体共同指导起点未公开",
+      "subject": "Vijay Kumar",
+      "relation": "博士共同指导",
+      "object": "邵逸飞 Yifei Simon Shao",
+      "period": "UPenn博士阶段；2022-09起，具体共同指导起点未公开",
+      "status": "verified",
+      "sources": [
+        "S120",
+        "S121"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:vijay-kumar",
+      "object_id": "person:yifei-simon-shao"
+    },
+    {
+      "key": "Pratik Chaudhari|博士共同指导|邵逸飞 Yifei Simon Shao|UPenn博士阶段；具体起点未公开",
+      "subject": "Pratik Chaudhari",
+      "relation": "博士共同指导",
+      "object": "邵逸飞 Yifei Simon Shao",
+      "period": "UPenn博士阶段；具体起点未公开",
+      "status": "verified",
+      "sources": [
+        "S120",
+        "S121"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:pratik-chaudhari",
+      "object_id": "person:yifei-simon-shao"
+    },
+    {
+      "key": "Nadia Figueroa|博士阶段指导（CV列导师）|邵逸飞 Yifei Simon Shao|UPenn博士阶段；主页称密切合作，正式登记及起点未独立核实",
+      "subject": "Nadia Figueroa",
+      "relation": "博士阶段指导（CV列导师）",
+      "object": "邵逸飞 Yifei Simon Shao",
+      "period": "UPenn博士阶段；主页称密切合作，正式登记及起点未独立核实",
+      "status": "verified",
+      "sources": [
+        "S120",
+        "S121"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:nadia-figueroa",
+      "object_id": "person:yifei-simon-shao"
+    },
+    {
+      "key": "Ram Vasudevan|硕士指导|邵逸飞 Yifei Simon Shao|Michigan硕士阶段2019-09至2021-12",
+      "subject": "Ram Vasudevan",
+      "relation": "硕士指导",
+      "object": "邵逸飞 Yifei Simon Shao",
+      "period": "Michigan硕士阶段2019-09至2021-12",
+      "status": "verified",
+      "sources": [
+        "S121"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:ram-vasudevan",
+      "object_id": "person:yifei-simon-shao"
+    },
+    {
+      "key": "邵逸飞 Yifei Simon Shao|历史研究实习|Dyna Robotics|CV列2026-05至2026-11；主页仍称在职，未证实续期",
+      "subject": "邵逸飞 Yifei Simon Shao",
+      "relation": "历史研究实习",
+      "object": "Dyna Robotics",
+      "period": "CV列2026-05至2026-11；主页仍称在职，未证实续期",
+      "status": "verified",
+      "sources": [
+        "S120",
+        "S121"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:yifei-simon-shao",
+      "object_id": "organization:dyna-robotics"
+    },
+    {
+      "key": "邵逸飞 Yifei Simon Shao|历史研究科学家实习|Amazon Robotics|2024-09至2025-01；Personal Robotics Group",
+      "subject": "邵逸飞 Yifei Simon Shao",
+      "relation": "历史研究科学家实习",
+      "object": "Amazon Robotics",
+      "period": "2024-09至2025-01；Personal Robotics Group",
+      "status": "verified",
+      "sources": [
+        "S121"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:yifei-simon-shao",
+      "object_id": "organization:amazon-robotics"
+    },
+    {
+      "key": "Angjoo Kanazawa|博士共同指导|Hongsuk Benjamin Choi|Berkeley博士阶段2024-08起；具体指导起点未公开",
+      "subject": "Angjoo Kanazawa",
+      "relation": "博士共同指导",
+      "object": "Hongsuk Benjamin Choi",
+      "period": "Berkeley博士阶段2024-08起；具体指导起点未公开",
+      "status": "verified",
+      "sources": [
+        "S124",
+        "S125"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:angjoo-kanazawa",
+      "object_id": "person:hongsuk-benjamin-choi"
+    },
+    {
+      "key": "Jitendra Malik|博士共同指导|Hongsuk Benjamin Choi|Berkeley博士阶段2024-08起；具体指导起点未公开",
+      "subject": "Jitendra Malik",
+      "relation": "博士共同指导",
+      "object": "Hongsuk Benjamin Choi",
+      "period": "Berkeley博士阶段2024-08起；具体指导起点未公开",
+      "status": "verified",
+      "sources": [
+        "S124",
+        "S125"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:jitendra-malik",
+      "object_id": "person:hongsuk-benjamin-choi"
+    },
+    {
+      "key": "Pieter Abbeel|博士共同指导|Hongsuk Benjamin Choi|Berkeley博士阶段；具体加入指导时间未公开",
+      "subject": "Pieter Abbeel",
+      "relation": "博士共同指导",
+      "object": "Hongsuk Benjamin Choi",
+      "period": "Berkeley博士阶段；具体加入指导时间未公开",
+      "status": "verified",
+      "sources": [
+        "S124",
+        "S125"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:pieter-abbeel",
+      "object_id": "person:hongsuk-benjamin-choi"
+    },
+    {
+      "key": "Kyoung Mu Lee|硕士指导|Hongsuk Benjamin Choi|首尔大学硕士2020-03至2022-02",
+      "subject": "Kyoung Mu Lee",
+      "relation": "硕士指导",
+      "object": "Hongsuk Benjamin Choi",
+      "period": "首尔大学硕士2020-03至2022-02",
+      "status": "verified",
+      "sources": [
+        "S125"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:kyoung-mu-lee",
+      "object_id": "person:hongsuk-benjamin-choi"
+    },
+    {
+      "key": "Hongsuk Benjamin Choi|研究实习|Amazon FAR|本人现行主页；起始日未核实",
+      "subject": "Hongsuk Benjamin Choi",
+      "relation": "研究实习",
+      "object": "Amazon FAR",
+      "period": "本人现行主页；起始日未核实",
+      "status": "verified",
+      "sources": [
+        "S124"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:hongsuk-benjamin-choi",
+      "object_id": "organization:amazon-far"
+    },
+    {
+      "key": "Hongsuk Benjamin Choi|共同第一作者|Brent Yi|Flow Policy Gradients for Robot Control；arXiv:2602.02481",
+      "subject": "Hongsuk Benjamin Choi",
+      "relation": "共同第一作者",
+      "object": "Brent Yi",
+      "period": "Flow Policy Gradients for Robot Control；arXiv:2602.02481",
+      "status": "verified",
+      "sources": [
+        "S124",
+        "S126"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:hongsuk-benjamin-choi",
+      "object_id": "person:brent-yi"
+    },
+    {
+      "key": "Sara Pieri|共同作者|Shizhe Chen|PLAMI；arXiv:2612.19034",
+      "subject": "Sara Pieri",
+      "relation": "共同作者",
+      "object": "Shizhe Chen",
+      "period": "PLAMI；arXiv:2612.19034",
+      "status": "verified",
+      "sources": [
+        "S127"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:sara-pieri",
+      "object_id": "person:shizhe-chen"
+    },
+    {
+      "key": "Sara Pieri|共同作者|Cordelia Schmid|PLAMI；arXiv:2612.19034",
+      "subject": "Sara Pieri",
+      "relation": "共同作者",
+      "object": "Cordelia Schmid",
+      "period": "PLAMI；arXiv:2612.19034",
+      "status": "verified",
+      "sources": [
+        "S127"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:sara-pieri",
+      "object_id": "person:cordelia-schmid"
+    },
+    {
+      "key": "Juncheng Mu|共同第一作者|Chengyu Bai|VTA；arXiv:2612.19032",
+      "subject": "Juncheng Mu",
+      "relation": "共同第一作者",
+      "object": "Chengyu Bai",
+      "period": "VTA；arXiv:2612.19032",
+      "status": "verified",
+      "sources": [
+        "S128"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:juncheng-mu",
+      "object_id": "person:chengyu-bai"
+    },
+    {
+      "key": "Juncheng Mu|共同作者|Huazhe Xu|VTA；arXiv:2612.19032",
+      "subject": "Juncheng Mu",
+      "relation": "共同作者",
+      "object": "Huazhe Xu",
+      "period": "VTA；arXiv:2612.19032",
+      "status": "verified",
+      "sources": [
+        "S128"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:juncheng-mu",
+      "object_id": "person:huazhe-xu"
+    },
+    {
+      "key": "Chengyu Bai|共同作者|Shanghang Zhang|VTA；arXiv:2612.19032",
+      "subject": "Chengyu Bai",
+      "relation": "共同作者",
+      "object": "Shanghang Zhang",
+      "period": "VTA；arXiv:2612.19032",
+      "status": "verified",
+      "sources": [
+        "S128"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:chengyu-bai",
+      "object_id": "person:shanghang-zhang"
+    },
+    {
+      "key": "Itamar Mishani|共同第一作者|Mukund Krishnakumar|Fast-Mosaic；arXiv:2612.17692",
+      "subject": "Itamar Mishani",
+      "relation": "共同第一作者",
+      "object": "Mukund Krishnakumar",
+      "period": "Fast-Mosaic；arXiv:2612.17692",
+      "status": "verified",
+      "sources": [
+        "S129"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:itamar-mishani",
+      "object_id": "person:mukund-krishnakumar"
+    },
+    {
+      "key": "Itamar Mishani|共同作者|Maxim Likhachev|Fast-Mosaic；arXiv:2612.17692",
+      "subject": "Itamar Mishani",
+      "relation": "共同作者",
+      "object": "Maxim Likhachev",
+      "period": "Fast-Mosaic；arXiv:2612.17692",
+      "status": "verified",
+      "sources": [
+        "S129"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "subject_id": "person:itamar-mishani",
+      "object_id": "person:maxim-likhachev"
     }
   ],
   "pending": [
@@ -6557,6 +7187,131 @@
       "first_seen": "2026-12-14",
       "last_verified": "2026-12-14",
       "protocol": "两个不同阶段的竞赛评估，不作为同协议基线差值；成绩为企业自报。"
+    },
+    {
+      "id": "arxiv:2510.01661",
+      "title": "SymSkill",
+      "first_published": "2025-10",
+      "kind": "historical_backfill",
+      "venue": "ICRA 2026；IEEE RAS最佳会议论文奖",
+      "authors_focus": [
+        "Yifei Simon Shao",
+        "Yuchen Zheng",
+        "Sunan Sun",
+        "Pratik Chaudhari",
+        "Vijay Kumar",
+        "Nadia Figueroa"
+      ],
+      "affiliation_scope": "UPenn",
+      "summary": "从无标签连续play示教联合学习符号谓词、操作符和运动技能，在线组合及恢复。RoboCasa 12项单步任务85%；Franka用5分钟play数据执行12步任务。未摘录同协议基线。",
+      "sources": [
+        "S122",
+        "S123"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "arxiv:2602.02481",
+      "title": "Flow Policy Gradients for Robot Control",
+      "first_published": "2026-02-02",
+      "version": "v2",
+      "kind": "historical_backfill",
+      "venue": "CoRL 2026 Oral（作者主页）",
+      "authors_focus": [
+        "Brent Yi",
+        "Hongsuk Choi",
+        "Pieter Abbeel",
+        "Angjoo Kanazawa"
+      ],
+      "summary": "改进不依赖显式动作似然的流匹配策略梯度目标，验证运动控制、操作及Sim-to-Real。v2发布于2026-10-13；本次未摘录量化基线。",
+      "sources": [
+        "S124",
+        "S126"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "arxiv:2612.19034",
+      "title": "PLAMI",
+      "first_published": "2026-12-11",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "affiliation_scope": "Inria、ENS、CNRS、PSL、捷克理工大学CIIRC",
+      "summary": "Agent做任务分解、结构化执行反馈与失败恢复，冻结VLA负责子任务；必要时直接干预。",
+      "baseline": "仅Agent基础工具",
+      "baseline_value": 63.3,
+      "result_value": 80,
+      "delta_percentage_points": 16.7,
+      "protocol": "RoboCasa365 Table 1，15/50项任务各10次、相同初始化；每episode Agent推理API成本7.75→2.16美元，非总计算成本。",
+      "sources": [
+        "S127"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "arxiv:2612.19032",
+      "title": "Visual Thought Action Model (VTA)",
+      "first_published": "2026-12-11",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Juncheng Mu",
+        "Chengyu Bai",
+        "Shanghang Zhang",
+        "Boyi Li",
+        "Huazhe Xu",
+        "Qian Wang"
+      ],
+      "affiliation_scope": "ByteDance Seed、清华、北大、香港中文大学；Mu与Bai共同一作；四位通讯作者，不据此推断师承",
+      "summary": "视频专家按语义子任务生成视觉计划，逆动力学编译为紧凑动作记忆，VLA结合实时观测执行。",
+      "baseline": "π₀.₅",
+      "baseline_value": 14,
+      "result_value": 81,
+      "delta_percentage_points": 67,
+      "protocol": "Table III，五项未见真机任务、每项20次（Astra仅5次）；非统一模型/训练预算。",
+      "sources": [
+        "S128"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "arxiv:2612.17692",
+      "title": "Fast-Mosaic",
+      "first_published": "2026-12-10",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Itamar Mishani",
+        "Mukund Krishnakumar",
+        "Oren Salzman",
+        "Maxim Likhachev"
+      ],
+      "affiliation_scope": "CMU Robotics Institute、Technion；前两位共同一作",
+      "summary": "将技能图的构造和高保真技能验证解耦，并行生成、连接与验证技能，减少长时序规划串行依赖。",
+      "baseline": "串行Lazy-Mosaic",
+      "baseline_value": 70,
+      "result_value": 93.3,
+      "delta_percentage_points": 23.3,
+      "protocol": "60种仿真布局，16 workers中位规划时间45.6→6.7秒；算力非匹配，另有相同worker数比较（Independent Lazy-Mosaic 83.3%、11.6秒）。",
+      "sources": [
+        "S129"
+      ],
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15"
     }
   ],
   "sources": [
@@ -7630,6 +8385,96 @@
       "evidence": "CEO署名、fmc3-no1双阶段第一及两阶段试验次数；企业自报竞赛结果",
       "checked_at": "2026-12-14",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S120",
+      "title": "邵逸飞本人主页",
+      "url": "https://shaoyifei96.github.io/",
+      "published": "现行主页，含2026-11活动",
+      "evidence": "博士共同指导、WAM方向及实习；毕业和实习时间与CV有差异",
+      "checked_at": "2026-12-15",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S121",
+      "title": "邵逸飞本人在线CV",
+      "url": "https://shaoyifei96.github.io/cv/",
+      "published": "现行CV，未署更新日",
+      "evidence": "硕士及导师、博士导师名单、实习明确起止；预计2027-01毕业",
+      "checked_at": "2026-12-15",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S122",
+      "title": "IEEE RAS ICRA最佳会议论文奖名单",
+      "url": "https://www.ieee-ras.org/awards-recognition/conference-awards/ieee-icra-best-conference-paper-award/",
+      "published": "2026年度",
+      "evidence": "SymSkill获奖及作者名单",
+      "checked_at": "2026-12-15",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S123",
+      "title": "SymSkill作者项目页",
+      "url": "https://symskill.github.io/",
+      "published": "2025预印本；ICRA 2026",
+      "evidence": "作者、arXiv编号及仿真/真机实验",
+      "checked_at": "2026-12-15",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S124",
+      "title": "Hongsuk Benjamin Choi本人主页",
+      "url": "https://hongsukchoi.github.io/",
+      "published": "含2026-12 CV",
+      "evidence": "三位博士导师、FAR实习、CoRL 2026 Oral作者自报",
+      "checked_at": "2026-12-15",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S125",
+      "title": "Hongsuk Benjamin Choi 2026-12 CV",
+      "url": "https://hongsukchoi.github.io/cv.pdf",
+      "published": "2026-12",
+      "evidence": "教育、硕士导师及博士导师（第1页）",
+      "checked_at": "2026-12-15",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S126",
+      "title": "Flow Policy Gradients for Robot Control 原始记录",
+      "url": "https://arxiv.org/abs/2602.02481",
+      "published": "2026-02-02 v1；2026-10-13 v2",
+      "evidence": "作者、版本、方法；录用另见本人主页",
+      "checked_at": "2026-12-15",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S127",
+      "title": "PLAMI 论文正文",
+      "url": "https://arxiv.org/html/2612.19034v1",
+      "published": "2026-12-11 v1",
+      "evidence": "作者机构、Table 1同协议消融",
+      "checked_at": "2026-12-15",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S128",
+      "title": "Visual Thought Action Model 论文正文",
+      "url": "https://arxiv.org/html/2612.19032v1",
+      "published": "2026-12-11 v1",
+      "evidence": "作者机构、Table III真机协议",
+      "checked_at": "2026-12-15",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S129",
+      "title": "Fast-Mosaic 论文正文",
+      "url": "https://arxiv.org/html/2612.17692v1",
+      "published": "2026-12-10 v1",
+      "evidence": "作者机构、仿真60布局并行搜索对比",
+      "checked_at": "2026-12-15",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -7758,6 +8603,16 @@
         "arxiv:2612.16126",
         "arxiv:2612.03534"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 19,
+      "new_pending_items": 0,
+      "new_works": 5,
+      "new_sources": 10,
+      "description": "历史补录邵逸飞、Hongsuk Benjamin Choi及SymSkill、Flow Policy Gradients for Robot Control；新增PLAMI、VTA、Fast-Mosaic三项近期预印本。邵逸飞主页与CV毕业预期、实习状态有差异，按CV明确起止记录历史实习，学位授予待证实。 截至2026-12-15三项上游第66/63/69期各返回12000字符，均截断；仅选取有一手证据线索，历史、未返回及未入库部分待回填。PLAMI与VTA跨报告去重；不从共同署名推断导师。"
     }
   ]
 }
