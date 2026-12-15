@@ -39,3 +39,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 - 2026-12-13 · [第061讲：异步强化学习中的策略滞后与重要性采样](lectures/061-policy-lag-importance-sampling.md)
 - 2026-12-14 · [第062讲：归一化流与动作块的精确似然](lectures/062-normalizing-flow-action-density.md)
 - 2026-12-15 · [第063讲：接触声事件检测与跨域奖励](lectures/063-acoustic-reward-event-detection.md)
+- 2026-12-16 · [第064讲：三维点轨迹的刚体配准与鲁棒位姿估计](lectures/064-rigid-point-registration.md)
