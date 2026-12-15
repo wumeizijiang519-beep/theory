@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **37份核心人物档案、167条已证实关系、3项待核实记录、43项研究成果索引**。其中16项为历史代表成果或补录，27项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入37份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **39份核心人物档案、186条已证实关系、3项待核实记录、48项研究成果索引**。其中18项为历史代表成果或补录，30项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入39份完整人物档案。
 
 # 最近更新
+
+**2026年12月15日 增量核验**
+
+- 历史补录邵逸飞、Hongsuk Benjamin Choi及SymSkill、Flow Policy Gradients for Robot Control；新增PLAMI、VTA、Fast-Mosaic三项近期预印本。邵逸飞主页与CV毕业预期、实习状态有差异，按CV明确起止记录历史实习，学位授予待证实。
+- 新增2份核心档案、19条已证实关系、5项成果、10份来源；原3项待核实不变。
+- 截至2026-12-15三项上游第66/63/69期各返回12000字符，均截断；仅选取有一手证据线索，历史、未返回及未入库部分待回填。PLAMI与VTA跨报告去重；不从共同署名推断导师。
 
 **2026年12月14日 增量核验**
 
@@ -85,15 +91,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-14 第65期，可访问部分 | Charles Xu、Ajay Sridhar、RL Token；已有论文作者修正 |
-| 具身智能核心实验室每日介绍 | 2026-12-14 第62期，可访问部分 | IGAC、STARFlow Policy；Live Imitation去重 |
-| 国内外具身智能行业情报汇总 | 2026-12-14 第68期，可访问部分 | FMC³ RoboSynChallenge；ASRC去重 |
+| 具身智能领域人物工作经历介绍 | 2026-12-15 第66期，可访问部分 | 邵逸飞、Hongsuk Benjamin Choi及历史成果 |
+| 具身智能核心实验室每日介绍 | 2026-12-15 第63期，可访问部分 | PLAMI、Fast-Mosaic；VTA交叉去重 |
+| 国内外具身智能行业情报汇总 | 2026-12-15 第69期，可访问部分 | VTA；PLAMI交叉去重 |
 
-**历史覆盖范围：** 截至2026-12-14三项任务第65/62/68期各返回12000字符，均截断；本次只选取已核验线索，历史、未返回与未入库部分待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
+**历史覆盖范围：** 截至2026-12-15三项上游第66/63/69期各返回12000字符，均截断；仅选取有一手证据线索，历史、未返回及未入库部分待回填。PLAMI与VTA跨报告去重；不从共同署名推断导师。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–14日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–15日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -117,6 +123,8 @@
 | 王彥仁 Yen-Jen Wang | 台湾大学计算机本科（2017–2021）；清华IIIS计算机硕士（2021–2024），导师陈建宇；UC Berkeley计算机博士在读（2024-08起），Pieter Abbeel、Shankar Sastry指导。 | BAIR、EMBER Center；人形机器人全身控制、具身学习与灵巧操作。与Haozhi Qi、Koushil Sreenath、Jitendra Malik合作，不据此添加正式指导。 | Robot Era早期机器人工程师（2023-12至2024-07）；Amazon FAR Applied Scientist Intern（2025-09至2026-08）；按更新较新的Journey记为历史实习，不沿用较旧主页的现任标签。 | [S104](https://yenjen.me/) |
 | Charles Xu | UC Berkeley EECS本科2024年5月；Berkeley博士在读，导师Sergey Levine。 | 本科阶段与Levine研究合作；另与Intrinsic的Stefan Schaal合作。真机在线RL、VLA后训练；RLT第一作者，作者主页列CoRL 2026 Oral。 | 曾在Physical Intelligence实习，搭建真机VLA在线RL系统；实习起止时间未核实。 | [S111](https://charlesxu0124.github.io/) [S112](https://arxiv.org/abs/2604.23073) [S113](https://www.pi.website/research/rlt) |
 | Ajay Sridhar | UC Berkeley本科；Stanford计算机博士在读，Dorsa Sadigh和Chelsea Finn共同指导。 | 本科阶段在RAIL与Sergey Levine、Dhruv Shah研究合作；通用机器人学习、经验检索、跨本体迁移及在线策略学习。 | 企业实习未独立核实。 | [S114](https://ajaysridhar.com/) [S115](https://arxiv.org/abs/2612.03534) [S116](https://arxiv.org/abs/2612.16126) |
+| 邵逸飞 Yifei Simon Shao | University of Michigan Robotics & Mechanical Engineering硕士（2019-09至2021-12），导师Ram Vasudevan；UPenn计算机博士阶段2022-09起，Vijay Kumar、Pratik Chaudhari共同指导；CV另列Nadia Figueroa为导师，主页称密切合作。主页预计2026-12毕业，CV预计2027-01，实际学位授予未核实。本科院校本次未独立核实。 | UPenn GRASP Lab；符号技能学习、WAM、长时序操作及安全物理人机协作；SymSkill获ICRA 2026 Best Conference Paper（IEEE RAS名单）。 | CV列Dyna Robotics WAM研究实习2026-05至11、Amazon Robotics研究科学家实习2024-09至2025-01。主页仍称Dyna在职，按明确起止的CV记历史，续期未证实。 | [S120](https://shaoyifei96.github.io/) [S121](https://shaoyifei96.github.io/cv/) [S122](https://www.ieee-ras.org/awards-recognition/conference-awards/ieee-icra-best-conference-paper-award/) [S123](https://symskill.github.io/) |
+| Hongsuk Benjamin Choi | 首尔大学商学及计算机科学与工程双学士（2020-02）；电子与计算机工程硕士（2022-02），导师Kyoung Mu Lee；2024-08起UC Berkeley博士在读，Angjoo Kanazawa、Jitendra Malik、Pieter Abbeel共同指导。 | BAIR；生成式策略、机器人强化学习与多模态表征。Flow Policy Gradients for Robot Control共同一作，主页列CoRL 2026 Oral。 | 本人主页列当前Amazon FAR实习；博士前在Samsung Research纽约研究约两年，确切任职起止本次未逐页核验。 | [S124](https://hongsukchoi.github.io/) [S125](https://hongsukchoi.github.io/cv.pdf) [S126](https://arxiv.org/abs/2602.02481) |
 
 ## 视觉与操作
 
@@ -414,6 +422,23 @@ flowchart TD
 
 证据：[S111](https://charlesxu0124.github.io/) [S114](https://ajaysridhar.com/)。
 
+## UPenn—Dyna Robotics 与 Berkeley—FAR：技能组合及流策略
+
+```mermaid
+flowchart TD
+  VK["Vijay Kumar"] -->|"博士共同指导"| YS["邵逸飞"]
+  PC["Pratik Chaudhari"] -->|"博士共同指导"| YS
+  RV["Ram Vasudevan"] -->|"硕士指导"| YS
+  YS -->|"历史实习 2026-05至11"| DY["Dyna Robotics"]
+  AK["Angjoo Kanazawa"] -->|"博士共同指导"| HC["Hongsuk Choi"]
+  JM["Jitendra Malik"] -->|"博士共同指导"| HC
+  PA["Pieter Abbeel"] -->|"博士共同指导"| HC
+  HC -->|"研究实习"| AF["Amazon FAR"]
+  HC ---|"Flow Policy Gradients共同一作"| BY["Brent Yi"]
+```
+
+证据：[S120](https://shaoyifei96.github.io/) [S121](https://shaoyifei96.github.io/cv/) [S124](https://hongsukchoi.github.io/) [S125](https://hongsukchoi.github.io/cv.pdf) [S126](https://arxiv.org/abs/2602.02481)。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -440,6 +465,7 @@ flowchart TD
 | 显式技能与快速在线模仿 | Peiyan Li、Yixiang Chen、Yingdong Hu；Aneesh Muppidi、Lars Ankile、Chelsea Finn | 主题分析：外部技能程序与人在环在线策略学习是两条降低适配成本的不同路线，不代表固定派系。[S100](https://arxiv.org/abs/2612.17072) [S101](https://arxiv.org/html/2612.17072v1) [S102](https://arxiv.org/html/2612.16126v1) |
 | 合成数据、内部失效监测与异步强化学习（分析） | Kevin Lin、Tianyuan Dai；VSAS、ASRC作者团队 | 分别通过训练数据扩展、策略内部监测与异步在线优化提升机器人能力，属于技术路线归纳，不代表正式合作或派系。[S105](https://arxiv.org/abs/2611.41502) [S107](https://arxiv.org/abs/2612.16143) [S109](https://arxiv.org/abs/2612.16584) |
 | 在线强化学习与经验检索 | Charles Xu、Ajay Sridhar、Sergey Levine、Chelsea Finn、Dorsa Sadigh | 前者通过紧凑动作表征进行真机在线RL；后者通过经验检索与在线模仿促进持续学习；主题归纳，不代表正式派系。[S111](https://charlesxu0124.github.io/) [S114](https://ajaysridhar.com/) [S115](https://arxiv.org/abs/2612.03534) [S116](https://arxiv.org/abs/2612.16126) |
+| 长时序符号技能、流策略与闭环执行（分析） | Shao、Choi、PLAMI、VTA、Fast-Mosaic | 从技能抽象与组合、生成式策略优化、执行监督、计划记忆到并行搜索的不同技术路线；不代表统一学术派系。 [S123](https://symskill.github.io/) [S126](https://arxiv.org/abs/2602.02481) [S127](https://arxiv.org/html/2612.19034v1) [S128](https://arxiv.org/html/2612.19032v1) [S129](https://arxiv.org/html/2612.17692v1) |
 
 # 研究成果索引
 
@@ -474,6 +500,9 @@ flowchart TD
 | IGAC；2026-12-10；arXiv预印本 | Ruoyu Wang、Mingyu Ma、Xintong Liu、Shengyao Zhou、Ying Wang、Rui Qian、Dawen Tian、Wenqi Ren；HTML机构字段不完整；不将同名Ying Wang与NYU档案合并。 | 由候选动作分歧确定初始执行长度，利用夹爪与腕视反馈驱动隐半马尔可夫状态估计并调整执行长度。 Baseline：GR00T N1.5默认h=16 90.9% → 93.2%（+2.3pp）。 §4.1四套LIBERO仿真平均；Long 85.6→89.8%；RoboCasa加权57.6→61.9%，Button小幅下降。 | [S117](https://arxiv.org/html/2612.16123v1) |
 | STARFlow Policy；2026-12-10；arXiv预印本 | Ruichen Deng、Mutian Tong、Qinyu Zhao、Wanxi Dong、Yong-Hyun Park、Liang Zheng、Lingjie Liu、Jiatao Gu；University of Pennsylvania与Australian National University论文署名；不推断正式师承。 | 以可逆自回归normalizing flow表示动作块的联合分布，精确求动作块对数似然，可用于RL概率比。 Baseline：π₀.₅ 40% → 75%（+35pp）。 Table 2 UFACTORY xArm 7红杯初始侧卧置柜；每策略每任务50条示教、LoRA微调、20次评估，8/20→15/20；蓝块置柜90→85%，非全任务均领先。 | [S118](https://arxiv.org/html/2612.16334v1) |
 | FMC³ RoboSynChallenge 双阶段第一；2026-12-11；企业竞赛公告（非论文） | fmc3-no1；FMC³ Robotics参赛团队；CEO Wang Cheng见公告署名，未披露所有具名参赛者。 | 公司公告称十项双臂操作任务仿真808/1000（80.8%），统一真机平台156/200（78%），两阶段均第一；尚未独立取得组织方榜单，不能据此推导工业生产收益。 两个不同阶段的竞赛评估，不作为同协议基线差值；成绩为企业自报。 | [S119](https://www.fmc3-robotics.ai/News/show?id=39) |
+| PLAMI；2026-12-11；arXiv预印本 | Sara Pieri、Paul Pacaud、Josef Sivic、Shizhe Chen、Cordelia Schmid；Inria、ENS、CNRS、PSL、捷克理工大学CIIRC | Agent做任务分解、结构化执行反馈与失败恢复，冻结VLA负责子任务；必要时直接干预。 Baseline：仅Agent基础工具 63.3% → 80%（+16.7pp）。RoboCasa365 Table 1，15/50项任务各10次、相同初始化；每episode Agent推理API成本7.75→2.16美元，非总计算成本。 | [S127](https://arxiv.org/html/2612.19034v1) |
+| Visual Thought Action Model (VTA)；2026-12-11；arXiv预印本 | Juncheng Mu、Chengyu Bai、Shanghang Zhang、Boyi Li、Huazhe Xu、Qian Wang；ByteDance Seed、清华、北大、香港中文大学；Mu与Bai共同一作；四位通讯作者，不据此推断师承 | 视频专家按语义子任务生成视觉计划，逆动力学编译为紧凑动作记忆，VLA结合实时观测执行。 Baseline：π₀.₅ 14% → 81%（+67pp）。Table III，五项未见真机任务、每项20次（Astra仅5次）；非统一模型/训练预算。 | [S128](https://arxiv.org/html/2612.19032v1) |
+| Fast-Mosaic；2026-12-10；arXiv预印本 | Itamar Mishani、Mukund Krishnakumar、Oren Salzman、Maxim Likhachev；CMU Robotics Institute、Technion；前两位共同一作 | 将技能图的构造和高保真技能验证解耦，并行生成、连接与验证技能，减少长时序规划串行依赖。 Baseline：串行Lazy-Mosaic 70% → 93.3%（+23.3pp）。60种仿真布局，16 workers中位规划时间45.6→6.7秒；算力非匹配，另有相同worker数比较（Independent Lazy-Mosaic 83.3%、11.6秒）。 | [S129](https://arxiv.org/html/2612.17692v1) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -497,10 +526,12 @@ flowchart TD
 | LeaP；2026-06-16；CoRL 2026（本人主页列示） | Meipo Dai、Qiyuan Zhuang、He-Yang Xu、Xiu-Shen Wei | 利用本体状态预测动作块源分布的均值和方差，保留下游生成器。 RoboTwin 15项操作任务平均81.6%，高于四种对照6.5–25.5个百分点；非单一基线。 | [S92](https://watereand.github.io/) [S93](https://arxiv.org/abs/2606.17408) |
 | SimScale；2026-11-30；arXiv预印本 | Tianyuan Dai、Kevin Lin、Yunfan Jiang、Ajay Mandlekar、Jim Fan、Yuke Zhu；NVIDIA GEAR官方论文索引；署名合作不推断师承。 | Agent生成类别级程序化物体资产，将单次仿真示范扩展至多种物体几何和姿态的轨迹；训练视觉运动策略零样本迁移真机。 作者摘要：两种策略架构、三项双臂真机任务，超过5000次试验；每任务资产10→160、轨迹1000→16000，最终三项任务均超过96%；不将摘要约30%相对最强基线表述为百分点，未独立取得实验表。 | [S105](https://arxiv.org/abs/2611.41502) [S106](https://research.nvidia.com/labs/gear/publications/) |
 | RL Token；2026-04-24预印本（3月19日官方研究介绍）；作者主页列CoRL 2026 Oral | Charles Xu、Jost Tobias Springenberg、Michael Equi、Ali Amin、Adnan Esmail、Sergey Levine、Liyiming Ke；Physical Intelligence | 压缩VLA表征为RL token，以小型actor-critic对动作进行在线优化并约束在原策略附近；四项真机精细操作，最难环节速度最高达约3倍，练习耗时数分钟至数小时。未将不同任务的成功率合并。 | [S112](https://arxiv.org/abs/2604.23073) [S113](https://www.pi.website/research/rlt) [S111](https://charlesxu0124.github.io/) |
+| SymSkill；2025-10；ICRA 2026；IEEE RAS最佳会议论文奖 | Yifei Simon Shao、Yuchen Zheng、Sunan Sun、Pratik Chaudhari、Vijay Kumar、Nadia Figueroa；UPenn | 从无标签连续play示教联合学习符号谓词、操作符和运动技能，在线组合及恢复。RoboCasa 12项单步任务85%；Franka用5分钟play数据执行12步任务。未摘录同协议基线。 | [S122](https://www.ieee-ras.org/awards-recognition/conference-awards/ieee-icra-best-conference-paper-award/) [S123](https://symskill.github.io/) |
+| Flow Policy Gradients for Robot Control；2026-02-02；CoRL 2026 Oral（作者主页） | Brent Yi、Hongsuk Choi、Pieter Abbeel、Angjoo Kanazawa | 改进不依赖显式动作似然的流匹配策略梯度目标，验证运动控制、操作及Sim-to-Real。v2发布于2026-10-13；本次未摘录量化基线。 | [S124](https://hongsukchoi.github.io/) [S126](https://arxiv.org/abs/2602.02481) |
 
 # 关系证据明细
 
-以下167条为截至2026年12月14日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下186条为截至2026年12月15日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -577,6 +608,14 @@ flowchart TD
 | Chelsea Finn | 博士共同指导 | Ajay Sridhar | Stanford博士在读；开始时间未核实 | [S114](https://ajaysridhar.com/) |
 | Ajay Sridhar | 本科阶段研究合作 | Sergey Levine | Berkeley RAIL本科阶段；不等同学位导师 | [S114](https://ajaysridhar.com/) |
 | Ajay Sridhar | 本科阶段研究合作 | Dhruv Shah | Berkeley RAIL本科阶段；不等同学位导师 | [S114](https://ajaysridhar.com/) |
+| Vijay Kumar | 博士共同指导 | 邵逸飞 Yifei Simon Shao | UPenn博士阶段；2022-09起，具体共同指导起点未公开 | [S120](https://shaoyifei96.github.io/) [S121](https://shaoyifei96.github.io/cv/) |
+| Pratik Chaudhari | 博士共同指导 | 邵逸飞 Yifei Simon Shao | UPenn博士阶段；具体起点未公开 | [S120](https://shaoyifei96.github.io/) [S121](https://shaoyifei96.github.io/cv/) |
+| Nadia Figueroa | 博士阶段指导（CV列导师） | 邵逸飞 Yifei Simon Shao | UPenn博士阶段；主页称密切合作，正式登记及起点未独立核实 | [S120](https://shaoyifei96.github.io/) [S121](https://shaoyifei96.github.io/cv/) |
+| Ram Vasudevan | 硕士指导 | 邵逸飞 Yifei Simon Shao | Michigan硕士阶段2019-09至2021-12 | [S121](https://shaoyifei96.github.io/cv/) |
+| Angjoo Kanazawa | 博士共同指导 | Hongsuk Benjamin Choi | Berkeley博士阶段2024-08起；具体指导起点未公开 | [S124](https://hongsukchoi.github.io/) [S125](https://hongsukchoi.github.io/cv.pdf) |
+| Jitendra Malik | 博士共同指导 | Hongsuk Benjamin Choi | Berkeley博士阶段2024-08起；具体指导起点未公开 | [S124](https://hongsukchoi.github.io/) [S125](https://hongsukchoi.github.io/cv.pdf) |
+| Pieter Abbeel | 博士共同指导 | Hongsuk Benjamin Choi | Berkeley博士阶段；具体加入指导时间未公开 | [S124](https://hongsukchoi.github.io/) [S125](https://hongsukchoi.github.io/cv.pdf) |
+| Kyoung Mu Lee | 硕士指导 | Hongsuk Benjamin Choi | 首尔大学硕士2020-03至2022-02 | [S125](https://hongsukchoi.github.io/cv.pdf) |
 
 ## 学术机构、企业任职与创业
 
@@ -624,6 +663,9 @@ flowchart TD
 | 王彥仁 Yen-Jen Wang | 早期机器人工程师 | 星动纪元 Robot Era | 2023-12至2024-07 | [S104](https://yenjen.me/) |
 | Charles Xu | 研究实习 | Physical Intelligence | 历史实习；起止日未核实 | [S111](https://charlesxu0124.github.io/) |
 | Wang Cheng | CEO | FMC³ Robotics | 2026-12-11公告署名；上任日期未公开 | [S119](https://www.fmc3-robotics.ai/News/show?id=39) |
+| 邵逸飞 Yifei Simon Shao | 历史研究实习 | Dyna Robotics | CV列2026-05至2026-11；主页仍称在职，未证实续期 | [S120](https://shaoyifei96.github.io/) [S121](https://shaoyifei96.github.io/cv/) |
+| 邵逸飞 Yifei Simon Shao | 历史研究科学家实习 | Amazon Robotics | 2024-09至2025-01；Personal Robotics Group | [S121](https://shaoyifei96.github.io/cv/) |
+| Hongsuk Benjamin Choi | 研究实习 | Amazon FAR | 本人现行主页；起始日未核实 | [S124](https://hongsukchoi.github.io/) |
 
 ## 论文合作与项目角色
 
@@ -683,6 +725,14 @@ flowchart TD
 | Ajay Sridhar | 共同作者 | Chelsea Finn | Live Imitation；arXiv:2612.16126 | [S116](https://arxiv.org/abs/2612.16126) |
 | Ruoyu Wang | 共同作者 | Wenqi Ren | IGAC；arXiv:2612.16123 | [S117](https://arxiv.org/html/2612.16123v1) |
 | Ruichen Deng | 共同作者 | Jiatao Gu | STARFlow Policy；arXiv:2612.16334 | [S118](https://arxiv.org/html/2612.16334v1) |
+| Hongsuk Benjamin Choi | 共同第一作者 | Brent Yi | Flow Policy Gradients for Robot Control；arXiv:2602.02481 | [S124](https://hongsukchoi.github.io/) [S126](https://arxiv.org/abs/2602.02481) |
+| Sara Pieri | 共同作者 | Shizhe Chen | PLAMI；arXiv:2612.19034 | [S127](https://arxiv.org/html/2612.19034v1) |
+| Sara Pieri | 共同作者 | Cordelia Schmid | PLAMI；arXiv:2612.19034 | [S127](https://arxiv.org/html/2612.19034v1) |
+| Juncheng Mu | 共同第一作者 | Chengyu Bai | VTA；arXiv:2612.19032 | [S128](https://arxiv.org/html/2612.19032v1) |
+| Juncheng Mu | 共同作者 | Huazhe Xu | VTA；arXiv:2612.19032 | [S128](https://arxiv.org/html/2612.19032v1) |
+| Chengyu Bai | 共同作者 | Shanghang Zhang | VTA；arXiv:2612.19032 | [S128](https://arxiv.org/html/2612.19032v1) |
+| Itamar Mishani | 共同第一作者 | Mukund Krishnakumar | Fast-Mosaic；arXiv:2612.17692 | [S129](https://arxiv.org/html/2612.17692v1) |
+| Itamar Mishani | 共同作者 | Maxim Likhachev | Fast-Mosaic；arXiv:2612.17692 | [S129](https://arxiv.org/html/2612.17692v1) |
 
 # 待核实关系与字段
 
@@ -711,7 +761,7 @@ flowchart TD
 
 # 来源索引
 
-S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。 S120–S129核验日期为2026年12月15日。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -834,3 +884,13 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S117 IGAC 论文正文](https://arxiv.org/html/2612.16123v1) | 2026-12-10 v1 | 作者、交互反馈自适应执行长度、LIBERO及RoboCasa实验；机构署名不完整 |
 | [S118 STARFlow Policy 论文正文](https://arxiv.org/html/2612.16334v1) | 2026-12-10 v1 | UPenn与ANU署名、归一化流及Table 2真机数据 |
 | [S119 FMC³ Robotics 官方竞赛公告](https://www.fmc3-robotics.ai/News/show?id=39) | 2026-12-11 | CEO署名、fmc3-no1双阶段第一及两阶段试验次数；企业自报竞赛结果 |
+| [S120 邵逸飞本人主页](https://shaoyifei96.github.io/) | 现行主页，含2026-11活动 | 博士共同指导、WAM方向及实习；毕业和实习时间与CV有差异 |
+| [S121 邵逸飞本人在线CV](https://shaoyifei96.github.io/cv/) | 现行CV，未署更新日 | 硕士及导师、博士导师名单、实习明确起止；预计2027-01毕业 |
+| [S122 IEEE RAS ICRA最佳会议论文奖名单](https://www.ieee-ras.org/awards-recognition/conference-awards/ieee-icra-best-conference-paper-award/) | 2026年度 | SymSkill获奖及作者名单 |
+| [S123 SymSkill作者项目页](https://symskill.github.io/) | 2025预印本；ICRA 2026 | 作者、arXiv编号及仿真/真机实验 |
+| [S124 Hongsuk Benjamin Choi本人主页](https://hongsukchoi.github.io/) | 含2026-12 CV | 三位博士导师、FAR实习、CoRL 2026 Oral作者自报 |
+| [S125 Hongsuk Benjamin Choi 2026-12 CV](https://hongsukchoi.github.io/cv.pdf) | 2026-12 | 教育、硕士导师及博士导师（第1页） |
+| [S126 Flow Policy Gradients for Robot Control 原始记录](https://arxiv.org/abs/2602.02481) | 2026-02-02 v1；2026-10-13 v2 | 作者、版本、方法；录用另见本人主页 |
+| [S127 PLAMI 论文正文](https://arxiv.org/html/2612.19034v1) | 2026-12-11 v1 | 作者机构、Table 1同协议消融 |
+| [S128 Visual Thought Action Model 论文正文](https://arxiv.org/html/2612.19032v1) | 2026-12-11 v1 | 作者机构、Table III真机协议 |
+| [S129 Fast-Mosaic 论文正文](https://arxiv.org/html/2612.17692v1) | 2026-12-10 v1 | 作者机构、仿真60布局并行搜索对比 |
