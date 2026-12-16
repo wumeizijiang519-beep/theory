@@ -40,3 +40,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 - 2026-12-14 · [第062讲：归一化流与动作块的精确似然](lectures/062-normalizing-flow-action-density.md)
 - 2026-12-15 · [第063讲：接触声事件检测与跨域奖励](lectures/063-acoustic-reward-event-detection.md)
 - 2026-12-16 · [第064讲：三维点轨迹的刚体配准与鲁棒位姿估计](lectures/064-rigid-point-registration.md)
+- 2026-12-17 · [第065讲：物理任务时域与长时序可靠性](lectures/065-physical-task-horizon.md)
