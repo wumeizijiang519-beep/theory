@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **39份核心人物档案、186条已证实关系、3项待核实记录、48项研究成果索引**。其中18项为历史代表成果或补录，30项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入39份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **41份核心人物档案、201条已证实关系、5项待核实记录、51项研究成果索引**。其中18项为历史代表成果或补录，33项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入41份完整人物档案。
 
 # 最近更新
+
+**2026年12月16日 增量核验**
+
+- 历史补录Ying Yuan与Chenhao Li；新增MemoryDP、WindowWorld0、KeyTree三项近期成果。Ying Yuan硕士论文已公开但学位授予待核；Chenhao Li的DeepMind经历按明确结束月记历史实习。QYRO机构归属待核。
+- 新增2份核心档案、15条已证实关系、3项成果、8份来源；新增2项待核实字段，原3项未升级。
+- 截至2026-12-16三项上游第67/64/70期各返回12000字符，均截断；仅选取经一手核验线索，未返回及未入库部分待回填。首次提交日期与公告日期分开。
 
 **2026年12月15日 增量核验**
 
@@ -91,15 +97,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-15 第66期，可访问部分 | 邵逸飞、Hongsuk Benjamin Choi及历史成果 |
-| 具身智能核心实验室每日介绍 | 2026-12-15 第63期，可访问部分 | PLAMI、Fast-Mosaic；VTA交叉去重 |
-| 国内外具身智能行业情报汇总 | 2026-12-15 第69期，可访问部分 | VTA；PLAMI交叉去重 |
+| 具身智能领域人物工作经历介绍 | 2026-12-16 第67期，可访问部分 | Ying Yuan、Chenhao Li |
+| 具身智能核心实验室每日介绍 | 2026-12-16 第64期，可访问部分 | MemoryDP、WindowWorld0 |
+| 国内外具身智能行业情报汇总 | 2026-12-16 第70期，可访问部分 | KeyTree |
 
-**历史覆盖范围：** 截至2026-12-15三项上游第66/63/69期各返回12000字符，均截断；仅选取有一手证据线索，历史、未返回及未入库部分待回填。PLAMI与VTA跨报告去重；不从共同署名推断导师。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
+**历史覆盖范围：** 截至2026-12-16三项上游第67/64/70期各返回12000字符，均截断；仅选取经一手核验线索，未返回及未入库部分待回填。首次提交日期与公告日期分开。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–15日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–16日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -125,6 +131,8 @@
 | Ajay Sridhar | UC Berkeley本科；Stanford计算机博士在读，Dorsa Sadigh和Chelsea Finn共同指导。 | 本科阶段在RAIL与Sergey Levine、Dhruv Shah研究合作；通用机器人学习、经验检索、跨本体迁移及在线策略学习。 | 企业实习未独立核实。 | [S114](https://ajaysridhar.com/) [S115](https://arxiv.org/abs/2612.03534) [S116](https://arxiv.org/abs/2612.16126) |
 | 邵逸飞 Yifei Simon Shao | University of Michigan Robotics & Mechanical Engineering硕士（2019-09至2021-12），导师Ram Vasudevan；UPenn计算机博士阶段2022-09起，Vijay Kumar、Pratik Chaudhari共同指导；CV另列Nadia Figueroa为导师，主页称密切合作。主页预计2026-12毕业，CV预计2027-01，实际学位授予未核实。本科院校本次未独立核实。 | UPenn GRASP Lab；符号技能学习、WAM、长时序操作及安全物理人机协作；SymSkill获ICRA 2026 Best Conference Paper（IEEE RAS名单）。 | CV列Dyna Robotics WAM研究实习2026-05至11、Amazon Robotics研究科学家实习2024-09至2025-01。主页仍称Dyna在职，按明确起止的CV记历史，续期未证实。 | [S120](https://shaoyifei96.github.io/) [S121](https://shaoyifei96.github.io/cv/) [S122](https://www.ieee-ras.org/awards-recognition/conference-awards/ieee-icra-best-conference-paper-award/) [S123](https://symskill.github.io/) |
 | Hongsuk Benjamin Choi | 首尔大学商学及计算机科学与工程双学士（2020-02）；电子与计算机工程硕士（2022-02），导师Kyoung Mu Lee；2024-08起UC Berkeley博士在读，Angjoo Kanazawa、Jitendra Malik、Pieter Abbeel共同指导。 | BAIR；生成式策略、机器人强化学习与多模态表征。Flow Policy Gradients for Robot Control共同一作，主页列CoRL 2026 Oral。 | 本人主页列当前Amazon FAR实习；博士前在Samsung Research纽约研究约两年，确切任职起止本次未逐页核验。 | [S124](https://hongsukchoi.github.io/) [S125](https://hongsukchoi.github.io/cv.pdf) [S126](https://arxiv.org/abs/2602.02481) |
+| Ying Yuan | 清华姚班计算机工学本科2024-06毕业；CMU机器人博士在读，导师David Held；本科三年级于UCSD研究实习，由Xiaolong Wang指导，曾与Yi Wu开展研究合作。CMU 2026-12列硕士论文，独立硕士学位授予未核实。 | CMU Robotics Institute；灵巧操作、强化学习与模仿学习；研究抓取预训练与力反馈示教。 | 2026-06开始Amazon FAR实习；结束时间未公开，不认定仍在职。 | [S130](https://yingyuan0414.github.io/) [S131](https://publications.ri.cmu.edu/learning-dexterous-manipulation-from-grasp-priors-and-force-aware-demonstrations) |
+| Chenhao Li | 同济机械工程本科2015–2020；ETH Robotics, Systems and Control硕士2020–2023；2023-11起ETH AI Center博士在读，Marco Hutter与Andreas Krause共同指导；ETH官方列博士项目学生。 | 机器人学习、全身控制、世界模型与在线RL；2023-01至08访问MIT，与Sangbae Kim开展研究；2022-04至12在MPI智能系统研究所与Georg Martius开展研究。 | Google DeepMind Student Researcher 2026-04至09；新版主页列Gemini Robotics与Nicolas Heess研究合作，旧经历页仍写Present，按明确结束月记历史实习。 | [S132](https://breadli428.github.io/) [S133](https://mavt.ethz.ch/people/person-detail.MjgwMDcx.TGlzdC81NTksLTE3MDY5NzgwMTc%3D.html) [S137](https://breadli428.github.io/experience/) |
 
 ## 视觉与操作
 
@@ -439,6 +447,18 @@ flowchart TD
 
 证据：[S120](https://shaoyifei96.github.io/) [S121](https://shaoyifei96.github.io/cv/) [S124](https://hongsukchoi.github.io/) [S125](https://hongsukchoi.github.io/cv.pdf) [S126](https://arxiv.org/abs/2602.02481)。
 
+## CMU—ETH：灵巧操作与世界模型学习
+
+```mermaid
+graph TD
+  DH[David Held] -->|博士指导| YY[Ying Yuan]
+  XW[Xiaolong Wang] -->|本科研究实习指导| YY
+  YY -->|研究实习开始| FAR[Amazon FAR]
+  MH[Marco Hutter] -->|博士共同指导| CL[Chenhao Li]
+  AK[Andreas Krause] -->|博士共同指导| CL
+  CL -->|历史研究实习| GDM[Google DeepMind]
+```
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -466,6 +486,7 @@ flowchart TD
 | 合成数据、内部失效监测与异步强化学习（分析） | Kevin Lin、Tianyuan Dai；VSAS、ASRC作者团队 | 分别通过训练数据扩展、策略内部监测与异步在线优化提升机器人能力，属于技术路线归纳，不代表正式合作或派系。[S105](https://arxiv.org/abs/2611.41502) [S107](https://arxiv.org/abs/2612.16143) [S109](https://arxiv.org/abs/2612.16584) |
 | 在线强化学习与经验检索 | Charles Xu、Ajay Sridhar、Sergey Levine、Chelsea Finn、Dorsa Sadigh | 前者通过紧凑动作表征进行真机在线RL；后者通过经验检索与在线模仿促进持续学习；主题归纳，不代表正式派系。[S111](https://charlesxu0124.github.io/) [S114](https://ajaysridhar.com/) [S115](https://arxiv.org/abs/2612.03534) [S116](https://arxiv.org/abs/2612.16126) |
 | 长时序符号技能、流策略与闭环执行（分析） | Shao、Choi、PLAMI、VTA、Fast-Mosaic | 从技能抽象与组合、生成式策略优化、执行监督、计划记忆到并行搜索的不同技术路线；不代表统一学术派系。 [S123](https://symskill.github.io/) [S126](https://arxiv.org/abs/2602.02481) [S127](https://arxiv.org/html/2612.19034v1) [S128](https://arxiv.org/html/2612.19032v1) [S129](https://arxiv.org/html/2612.17692v1) |
+| 灵巧操作、记忆与世界模型后训练（分析） | Ying Yuan、Chenhao Li；复旦/TARS、QYRO、UT Arlington等 | 独立技术切入点：抓取预训练与力反馈、状态歧义记忆、多相机接口与物理关键事件后训练；不据此推断学术师承。[S130](https://yingyuan0414.github.io/) [S132](https://breadli428.github.io/) [S134](https://arxiv.org/html/2612.20459v1) [S135](https://arxiv.org/html/2612.22650v1) [S136](https://arxiv.org/html/2612.19717v1) |
 
 # 研究成果索引
 
@@ -503,6 +524,9 @@ flowchart TD
 | PLAMI；2026-12-11；arXiv预印本 | Sara Pieri、Paul Pacaud、Josef Sivic、Shizhe Chen、Cordelia Schmid；Inria、ENS、CNRS、PSL、捷克理工大学CIIRC | Agent做任务分解、结构化执行反馈与失败恢复，冻结VLA负责子任务；必要时直接干预。 Baseline：仅Agent基础工具 63.3% → 80%（+16.7pp）。RoboCasa365 Table 1，15/50项任务各10次、相同初始化；每episode Agent推理API成本7.75→2.16美元，非总计算成本。 | [S127](https://arxiv.org/html/2612.19034v1) |
 | Visual Thought Action Model (VTA)；2026-12-11；arXiv预印本 | Juncheng Mu、Chengyu Bai、Shanghang Zhang、Boyi Li、Huazhe Xu、Qian Wang；ByteDance Seed、清华、北大、香港中文大学；Mu与Bai共同一作；四位通讯作者，不据此推断师承 | 视频专家按语义子任务生成视觉计划，逆动力学编译为紧凑动作记忆，VLA结合实时观测执行。 Baseline：π₀.₅ 14% → 81%（+67pp）。Table III，五项未见真机任务、每项20次（Astra仅5次）；非统一模型/训练预算。 | [S128](https://arxiv.org/html/2612.19032v1) |
 | Fast-Mosaic；2026-12-10；arXiv预印本 | Itamar Mishani、Mukund Krishnakumar、Oren Salzman、Maxim Likhachev；CMU Robotics Institute、Technion；前两位共同一作 | 将技能图的构造和高保真技能验证解耦，并行生成、连接与验证技能，减少长时序规划串行依赖。 Baseline：串行Lazy-Mosaic 70% → 93.3%（+23.3pp）。60种仿真布局，16 workers中位规划时间45.6→6.7秒；算力非匹配，另有相同worker数比较（Independent Lazy-Mosaic 83.3%、11.6秒）。 | [S129](https://arxiv.org/html/2612.17692v1) |
+| MemoryDP；2026-12-13；arXiv；文稿注明2026-11-25接收，正式出版记录未另核 | Zhiwei Yang、Qingda Hu、Ke Wu、Ziheng Qiu、Shanshuai Yuan、Jieru Zhao、Wenchao Ding；复旦大学、上海创智学院、TARS Robotics、上海交大；Wenchao Ding通讯作者 | 三层记忆（anchor、working、episodic）配合历史动作前缀与因果扩散，针对相同观测下不同动作的状态歧义。 CDP3 8.5%→96.8%。SABench四任务，单任务50示教、100 rollout；去episodic后SABench 32.5%，RMBench 79.2%（完整80%）；交换episodic使Put Back Block的20/20次未见episode改变目标位置；随机配置平均64%。 | [S134](https://arxiv.org/html/2612.20459v1) |
+| WindowWorld0；2026-12-14；arXiv预印本 | QYRO Team、Hao Dong、Qian Zhu、Ran Cheng；QYRO Team集体署名；附录列18人，Hao Dong、Qian Zhu、Ran Cheng为项目领导；法人/机构归属待核 | 单Transformer联合预测视频潜变量与动作；独立相机编码、密集状态和相对实测动作接口。 同V1视频预训练checkpoint的canvas布局 39.7%→62.7%。七项双臂真机任务，同后训练数据；V5完整65.1%，固定tri-view布局下机器人预训练增益2.4pp；部分跨方法起始条件版本不同，不泛化为所有WAM。 | [S135](https://arxiv.org/html/2612.22650v1) |
+| KeyTree；2026-12-12；arXiv预印本 | Wenqi Jia、Sian Jin、Sheng Di、Miao Yin；UT Arlington、Temple University、Argonne National Laboratory；Miao Yin通讯作者 | 按物理关键事件共享前缀和KV缓存，在分支处探索，减少世界模型RL后训练重复计算。 在原始预训练MiniWorld中RL的π₀.₅ 40%→65%。Piper真机香蕉放盘、堆块、推块三任务各20次；原始策略33.3%。同生成帧和计分步数的1B DROID世界模型单次更新最高9倍加速，不是总训练加速。 | [S136](https://arxiv.org/html/2612.19717v1) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -616,6 +640,13 @@ flowchart TD
 | Jitendra Malik | 博士共同指导 | Hongsuk Benjamin Choi | Berkeley博士阶段2024-08起；具体指导起点未公开 | [S124](https://hongsukchoi.github.io/) [S125](https://hongsukchoi.github.io/cv.pdf) |
 | Pieter Abbeel | 博士共同指导 | Hongsuk Benjamin Choi | Berkeley博士阶段；具体加入指导时间未公开 | [S124](https://hongsukchoi.github.io/) [S125](https://hongsukchoi.github.io/cv.pdf) |
 | Kyoung Mu Lee | 硕士指导 | Hongsuk Benjamin Choi | 首尔大学硕士2020-03至2022-02 | [S125](https://hongsukchoi.github.io/cv.pdf) |
+| David Held | 博士指导 | Ying Yuan | CMU博士在读，2026-12核验 | [S130](https://yingyuan0414.github.io/) |
+| Xiaolong Wang | 本科研究实习指导 | Ying Yuan | 清华本科三年级UCSD访问 | [S130](https://yingyuan0414.github.io/) |
+| Yi Wu | 本科阶段研究合作 | Ying Yuan | 清华IIIS本科阶段，未核正式导师 | [S130](https://yingyuan0414.github.io/) |
+| Marco Hutter | 博士共同指导 | Chenhao Li | 2023-11起ETH博士阶段 | [S132](https://breadli428.github.io/) [S133](https://mavt.ethz.ch/people/person-detail.MjgwMDcx.TGlzdC81NTksLTE3MDY5NzgwMTc%3D.html) |
+| Andreas Krause | 博士共同指导 | Chenhao Li | 2023-11起ETH博士阶段 | [S132](https://breadli428.github.io/) [S133](https://mavt.ethz.ch/people/person-detail.MjgwMDcx.TGlzdC81NTksLTE3MDY5NzgwMTc%3D.html) |
+| Sangbae Kim | 访问研究合作 | Chenhao Li | MIT 2023-01至08，非学位指导 | [S132](https://breadli428.github.io/) |
+| Georg Martius | 科研实习合作 | Chenhao Li | MPI智能系统研究所 2022-04至12 | [S132](https://breadli428.github.io/) |
 
 ## 学术机构、企业任职与创业
 
@@ -666,6 +697,10 @@ flowchart TD
 | 邵逸飞 Yifei Simon Shao | 历史研究实习 | Dyna Robotics | CV列2026-05至2026-11；主页仍称在职，未证实续期 | [S120](https://shaoyifei96.github.io/) [S121](https://shaoyifei96.github.io/cv/) |
 | 邵逸飞 Yifei Simon Shao | 历史研究科学家实习 | Amazon Robotics | 2024-09至2025-01；Personal Robotics Group | [S121](https://shaoyifei96.github.io/cv/) |
 | Hongsuk Benjamin Choi | 研究实习 | Amazon FAR | 本人现行主页；起始日未核实 | [S124](https://hongsukchoi.github.io/) |
+| Ying Yuan | 研究实习 | Amazon FAR | 2026-06开始；结束未知 | [S130](https://yingyuan0414.github.io/) |
+| Chenhao Li | 博士项目成员 | ETH AI Center | 2023-11起；博士在读 | [S132](https://breadli428.github.io/) [S133](https://mavt.ethz.ch/people/person-detail.MjgwMDcx.TGlzdC81NTksLTE3MDY5NzgwMTc%3D.html) |
+| Chenhao Li | 历史研究实习 | Google DeepMind | 2026-04至09；较旧经历页仍写Present | [S132](https://breadli428.github.io/) [S137](https://breadli428.github.io/experience/) |
+| Chenhao Li | 研究合作 | Nicolas Heess | Gemini Robotics 2026-04至09 | [S132](https://breadli428.github.io/) |
 
 ## 论文合作与项目角色
 
@@ -733,6 +768,10 @@ flowchart TD
 | Chengyu Bai | 共同作者 | Shanghang Zhang | VTA；arXiv:2612.19032 | [S128](https://arxiv.org/html/2612.19032v1) |
 | Itamar Mishani | 共同第一作者 | Mukund Krishnakumar | Fast-Mosaic；arXiv:2612.17692 | [S129](https://arxiv.org/html/2612.17692v1) |
 | Itamar Mishani | 共同作者 | Maxim Likhachev | Fast-Mosaic；arXiv:2612.17692 | [S129](https://arxiv.org/html/2612.17692v1) |
+| Zhiwei Yang | 共同作者 | Wenchao Ding | MemoryDP；arXiv:2612.20459 | [S134](https://arxiv.org/html/2612.20459v1) |
+| Wenqi Jia | 共同作者 | Sian Jin | KeyTree；arXiv:2612.19717 | [S136](https://arxiv.org/html/2612.19717v1) |
+| Wenqi Jia | 共同作者 | Sheng Di | KeyTree；arXiv:2612.19717 | [S136](https://arxiv.org/html/2612.19717v1) |
+| Wenqi Jia | 共同作者 | Miao Yin | KeyTree；arXiv:2612.19717 | [S136](https://arxiv.org/html/2612.19717v1) |
 
 # 待核实关系与字段
 
@@ -743,6 +782,8 @@ flowchart TD
 | EPIC 中 CASIA 博士生成员—王鹤：正式或联合导师 | EPIC 名册可证明成员归属；跨机构成员不等于正式博士导师关系。 | 具名学生主页、学位论文或院校导师名单。 | [S42](https://pku-epic.github.io/) |
 | 朱松纯—DMAI：2026当前经营职务 | 官方履历只确认2017创办。 | 企业现行管理层名单或近期正式任命。 | [S26](https://www.bigai.ai/song-chun-zhu/) |
 | 黄思远—TongProgram学生：具名联合博士指导 | 本人主页确认联合指导机制，但未逐一明确所有学生的正式导师。 | 学生本人或院校的具名指导证据。 | [S28](https://siyuanhuang.com/) |
+| Ying Yuan：独立硕士学位授予 | 2026-12官方列Master's Thesis；本人仍列博士在读。 | 正式学位授予记录或更新CV；论文记录不等于学位。 | [S130](https://yingyuan0414.github.io/) [S131](https://publications.ri.cmu.edu/learning-dexterous-manipulation-from-grasp-priors-and-force-aware-demonstrations) |
+| QYRO Team：机构归属 | WindowWorld0为集体署名，附录列18人及3位项目领导。 | 官方团队介绍或完整机构署名；不按同名作者猜测。 | [S135](https://arxiv.org/html/2612.22650v1) |
 
 **已解决（2026-12-06）：** Xiao—Song早期博士指导从待核实升级，保留历史记录于JSON；转换时间未公开。[S41](https://www.cs.princeton.edu/news/shuran-song-wins-facebook-fellowship) [S58](https://www.cs.princeton.edu/people/gradalumni?page=16)。
 
@@ -894,3 +935,11 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S127 PLAMI 论文正文](https://arxiv.org/html/2612.19034v1) | 2026-12-11 v1 | 作者机构、Table 1同协议消融 |
 | [S128 Visual Thought Action Model 论文正文](https://arxiv.org/html/2612.19032v1) | 2026-12-11 v1 | 作者机构、Table III真机协议 |
 | [S129 Fast-Mosaic 论文正文](https://arxiv.org/html/2612.17692v1) | 2026-12-10 v1 | 作者机构、仿真60布局并行搜索对比 |
+| [S130 Ying Yuan 本人主页](https://yingyuan0414.github.io/) | 未署更新日；动态至2026-09 | 清华本科毕业、CMU博士在读及David Held导师、UCSD本科实习、吴翼合作、FAR实习；核验2026-12-16 |
+| [S131 CMU Robotics Institute 硕士论文记录](https://publications.ri.cmu.edu/learning-dexterous-manipulation-from-grasp-priors-and-force-aware-demonstrations) | 2026-12 | 硕士论文CMU-RI-TR-26-113；不单独证明学位授予；核验2026-12-16 |
+| [S132 Chenhao Li 本人主页](https://breadli428.github.io/) | 未署更新日；经历表含2026-09结束 | 教育、博士共同指导、访问及历史实习；核验2026-12-16 |
+| [S133 ETH Zurich 官方人物档案](https://mavt.ethz.ch/people/person-detail.MjgwMDcx.TGlzdC81NTksLTE3MDY5NzgwMTc%3D.html) | 未署更新日 | D-MAVT博士项目学生身份；核验2026-12-16 |
+| [S134 MemoryDP 论文正文](https://arxiv.org/html/2612.20459v1) | 2026-12-13 v1；文稿载2026-11-25接收 | 作者机构、Table I–II、记忆干预实验；核验2026-12-16 |
+| [S135 WindowWorld0 论文正文](https://arxiv.org/html/2612.22650v1) | 2026-12-14 v1 | 七项真机任务、相机接口消融、Appendix E项目领导；核验2026-12-16 |
+| [S136 KeyTree 论文正文](https://arxiv.org/html/2612.19717v1) | 2026-12-12 v1 | 作者机构、同训练步数的更新效率、Table 8真机测试；核验2026-12-16 |
+| [S137 Chenhao Li 旧版经历页](https://breadli428.github.io/experience/) | 未署更新日；较旧任职表 | 旧页仍写DeepMind在职，与现主页有冲突；按后者明确结束月份；核验2026-12-16 |
