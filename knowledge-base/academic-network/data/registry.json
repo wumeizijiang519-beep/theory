@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 39,
-    "verified_relations": 186,
-    "pending_items": 3,
-    "works": 48,
-    "source_references": 129,
-    "history_scope": "2026-12-04独立基线；截至2026-12-15三项任务第66/63/69期各返回12000字符，均截断；仅选取一手核验线索，历史、未返回与未入库部分待回填。"
+    "core_profiles": 41,
+    "verified_relations": 201,
+    "pending_items": 5,
+    "works": 51,
+    "source_references": 137,
+    "history_scope": "2026-12-04独立基线；截至2026-12-16三项上游第67/64/70期各返回12000字符，均截断；仅选取经一手核验线索，未返回及未入库部分待回填。首次提交日期与公告日期分开。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -392,7 +392,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "named organization or work",
       "sources": [
-        "S01"
+        "S01",
+        "S130"
       ]
     },
     {
@@ -728,7 +729,9 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "limited to cited evidence",
       "sources": [
-        "S48"
+        "S48",
+        "S132",
+        "S137"
       ]
     },
     {
@@ -787,7 +790,8 @@
       "identity_scope": "限于所引一手来源与对应关系",
       "sources": [
         "S49",
-        "S50"
+        "S50",
+        "S130"
       ]
     },
     {
@@ -2516,6 +2520,219 @@
       "sources": [
         "S129"
       ]
+    },
+    {
+      "id": "person:ying-yuan-cmu",
+      "type": "person",
+      "name": "Ying Yuan",
+      "aliases": [
+        "Ying Yuan"
+      ],
+      "profile_level": "core",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S130"
+      ]
+    },
+    {
+      "id": "person:xiaolong-wang",
+      "type": "person",
+      "name": "Xiaolong Wang",
+      "aliases": [
+        "Xiaolong Wang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S130"
+      ]
+    },
+    {
+      "id": "person:yi-wu",
+      "type": "person",
+      "name": "Yi Wu",
+      "aliases": [
+        "Yi Wu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S130"
+      ]
+    },
+    {
+      "id": "person:marco-hutter",
+      "type": "person",
+      "name": "Marco Hutter",
+      "aliases": [
+        "Marco Hutter"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S132",
+        "S133"
+      ]
+    },
+    {
+      "id": "person:chenhao-li-eth",
+      "type": "person",
+      "name": "Chenhao Li",
+      "aliases": [
+        "Chenhao Li"
+      ],
+      "profile_level": "core",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S132",
+        "S133",
+        "S137"
+      ]
+    },
+    {
+      "id": "person:andreas-krause",
+      "type": "person",
+      "name": "Andreas Krause",
+      "aliases": [
+        "Andreas Krause"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S132",
+        "S133"
+      ]
+    },
+    {
+      "id": "person:sangbae-kim",
+      "type": "person",
+      "name": "Sangbae Kim",
+      "aliases": [
+        "Sangbae Kim"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S132"
+      ]
+    },
+    {
+      "id": "person:georg-martius",
+      "type": "person",
+      "name": "Georg Martius",
+      "aliases": [
+        "Georg Martius"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S132"
+      ]
+    },
+    {
+      "id": "organization:eth-ai-center",
+      "type": "organization",
+      "name": "ETH AI Center",
+      "aliases": [
+        "ETH AI Center"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S132",
+        "S133"
+      ]
+    },
+    {
+      "id": "person:nicolas-heess",
+      "type": "person",
+      "name": "Nicolas Heess",
+      "aliases": [
+        "Nicolas Heess"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S132"
+      ]
+    },
+    {
+      "id": "person:zhiwei-yang",
+      "type": "person",
+      "name": "Zhiwei Yang",
+      "aliases": [
+        "Zhiwei Yang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S134"
+      ]
+    },
+    {
+      "id": "person:wenchao-ding",
+      "type": "person",
+      "name": "Wenchao Ding",
+      "aliases": [
+        "Wenchao Ding"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S134"
+      ]
+    },
+    {
+      "id": "person:wenqi-jia",
+      "type": "person",
+      "name": "Wenqi Jia",
+      "aliases": [
+        "Wenqi Jia"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S136"
+      ]
+    },
+    {
+      "id": "person:sian-jin",
+      "type": "person",
+      "name": "Sian Jin",
+      "aliases": [
+        "Sian Jin"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S136"
+      ]
+    },
+    {
+      "id": "person:sheng-di",
+      "type": "person",
+      "name": "Sheng Di",
+      "aliases": [
+        "Sheng Di"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S136"
+      ]
+    },
+    {
+      "id": "person:miao-yin",
+      "type": "person",
+      "name": "Miao Yin",
+      "aliases": [
+        "Miao Yin"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引一手资料与具体关系",
+      "sources": [
+        "S136"
+      ]
     }
   ],
   "profiles": [
@@ -3299,6 +3516,45 @@
       ],
       "checked_at": "2026-12-15",
       "first_seen": "2026-12-15",
+      "profile_status": "core"
+    },
+    {
+      "id": "ying-yuan-cmu",
+      "name": "Ying Yuan",
+      "group": "机器人学习",
+      "home": "https://yingyuan0414.github.io/",
+      "education": "清华姚班计算机工学本科2024-06毕业；CMU机器人博士在读，导师David Held；本科三年级于UCSD研究实习，由Xiaolong Wang指导，曾与Yi Wu开展研究合作。CMU 2026-12列硕士论文，独立硕士学位授予未核实。",
+      "academic": "CMU Robotics Institute；灵巧操作、强化学习与模仿学习；研究抓取预训练与力反馈示教。",
+      "industry": "2026-06开始Amazon FAR实习；结束时间未公开，不认定仍在职。",
+      "sources": [
+        "S130",
+        "S131"
+      ],
+      "aliases": [
+        "Ying Yuan"
+      ],
+      "checked_at": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "profile_status": "core"
+    },
+    {
+      "id": "chenhao-li-eth",
+      "name": "Chenhao Li",
+      "group": "机器人学习",
+      "home": "https://breadli428.github.io/",
+      "education": "同济机械工程本科2015–2020；ETH Robotics, Systems and Control硕士2020–2023；2023-11起ETH AI Center博士在读，Marco Hutter与Andreas Krause共同指导；ETH官方列博士项目学生。",
+      "academic": "机器人学习、全身控制、世界模型与在线RL；2023-01至08访问MIT，与Sangbae Kim开展研究；2022-04至12在MPI智能系统研究所与Georg Martius开展研究。",
+      "industry": "Google DeepMind Student Researcher 2026-04至09；新版主页列Gemini Robotics与Nicolas Heess研究合作，旧经历页仍写Present，按明确结束月记历史实习。",
+      "sources": [
+        "S132",
+        "S133",
+        "S137"
+      ],
+      "aliases": [
+        "Chenhao Li"
+      ],
+      "checked_at": "2026-12-16",
+      "first_seen": "2026-12-16",
       "profile_status": "core"
     }
   ],
@@ -6120,6 +6376,235 @@
       "last_verified": "2026-12-15",
       "subject_id": "person:itamar-mishani",
       "object_id": "person:maxim-likhachev"
+    },
+    {
+      "key": "David Held|博士指导|Ying Yuan|CMU博士在读，2026-12核验",
+      "subject": "David Held",
+      "relation": "博士指导",
+      "object": "Ying Yuan",
+      "period": "CMU博士在读，2026-12核验",
+      "status": "verified",
+      "sources": [
+        "S130"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:david-held",
+      "object_id": "person:ying-yuan-cmu"
+    },
+    {
+      "key": "Xiaolong Wang|本科研究实习指导|Ying Yuan|清华本科三年级UCSD访问",
+      "subject": "Xiaolong Wang",
+      "relation": "本科研究实习指导",
+      "object": "Ying Yuan",
+      "period": "清华本科三年级UCSD访问",
+      "status": "verified",
+      "sources": [
+        "S130"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:xiaolong-wang",
+      "object_id": "person:ying-yuan-cmu"
+    },
+    {
+      "key": "Yi Wu|本科阶段研究合作|Ying Yuan|清华IIIS本科阶段，未核正式导师",
+      "subject": "Yi Wu",
+      "relation": "本科阶段研究合作",
+      "object": "Ying Yuan",
+      "period": "清华IIIS本科阶段，未核正式导师",
+      "status": "verified",
+      "sources": [
+        "S130"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:yi-wu",
+      "object_id": "person:ying-yuan-cmu"
+    },
+    {
+      "key": "Marco Hutter|博士共同指导|Chenhao Li|2023-11起ETH博士阶段",
+      "subject": "Marco Hutter",
+      "relation": "博士共同指导",
+      "object": "Chenhao Li",
+      "period": "2023-11起ETH博士阶段",
+      "status": "verified",
+      "sources": [
+        "S132",
+        "S133"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:marco-hutter",
+      "object_id": "person:chenhao-li-eth"
+    },
+    {
+      "key": "Andreas Krause|博士共同指导|Chenhao Li|2023-11起ETH博士阶段",
+      "subject": "Andreas Krause",
+      "relation": "博士共同指导",
+      "object": "Chenhao Li",
+      "period": "2023-11起ETH博士阶段",
+      "status": "verified",
+      "sources": [
+        "S132",
+        "S133"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:andreas-krause",
+      "object_id": "person:chenhao-li-eth"
+    },
+    {
+      "key": "Sangbae Kim|访问研究合作|Chenhao Li|MIT 2023-01至08，非学位指导",
+      "subject": "Sangbae Kim",
+      "relation": "访问研究合作",
+      "object": "Chenhao Li",
+      "period": "MIT 2023-01至08，非学位指导",
+      "status": "verified",
+      "sources": [
+        "S132"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:sangbae-kim",
+      "object_id": "person:chenhao-li-eth"
+    },
+    {
+      "key": "Georg Martius|科研实习合作|Chenhao Li|MPI智能系统研究所 2022-04至12",
+      "subject": "Georg Martius",
+      "relation": "科研实习合作",
+      "object": "Chenhao Li",
+      "period": "MPI智能系统研究所 2022-04至12",
+      "status": "verified",
+      "sources": [
+        "S132"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:georg-martius",
+      "object_id": "person:chenhao-li-eth"
+    },
+    {
+      "key": "Ying Yuan|研究实习|Amazon FAR|2026-06开始；结束未知",
+      "subject": "Ying Yuan",
+      "relation": "研究实习",
+      "object": "Amazon FAR",
+      "period": "2026-06开始；结束未知",
+      "status": "verified",
+      "sources": [
+        "S130"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:ying-yuan-cmu",
+      "object_id": "organization:amazon-far"
+    },
+    {
+      "key": "Chenhao Li|博士项目成员|ETH AI Center|2023-11起；博士在读",
+      "subject": "Chenhao Li",
+      "relation": "博士项目成员",
+      "object": "ETH AI Center",
+      "period": "2023-11起；博士在读",
+      "status": "verified",
+      "sources": [
+        "S132",
+        "S133"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:chenhao-li-eth",
+      "object_id": "organization:eth-ai-center"
+    },
+    {
+      "key": "Chenhao Li|历史研究实习|Google DeepMind|2026-04至09；较旧经历页仍写Present",
+      "subject": "Chenhao Li",
+      "relation": "历史研究实习",
+      "object": "Google DeepMind",
+      "period": "2026-04至09；较旧经历页仍写Present",
+      "status": "verified",
+      "sources": [
+        "S132",
+        "S137"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:chenhao-li-eth",
+      "object_id": "org:google-deepmind"
+    },
+    {
+      "key": "Chenhao Li|研究合作|Nicolas Heess|Gemini Robotics 2026-04至09",
+      "subject": "Chenhao Li",
+      "relation": "研究合作",
+      "object": "Nicolas Heess",
+      "period": "Gemini Robotics 2026-04至09",
+      "status": "verified",
+      "sources": [
+        "S132"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:chenhao-li-eth",
+      "object_id": "person:nicolas-heess"
+    },
+    {
+      "key": "Zhiwei Yang|共同作者|Wenchao Ding|MemoryDP；arXiv:2612.20459",
+      "subject": "Zhiwei Yang",
+      "relation": "共同作者",
+      "object": "Wenchao Ding",
+      "period": "MemoryDP；arXiv:2612.20459",
+      "status": "verified",
+      "sources": [
+        "S134"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:zhiwei-yang",
+      "object_id": "person:wenchao-ding"
+    },
+    {
+      "key": "Wenqi Jia|共同作者|Sian Jin|KeyTree；arXiv:2612.19717",
+      "subject": "Wenqi Jia",
+      "relation": "共同作者",
+      "object": "Sian Jin",
+      "period": "KeyTree；arXiv:2612.19717",
+      "status": "verified",
+      "sources": [
+        "S136"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:wenqi-jia",
+      "object_id": "person:sian-jin"
+    },
+    {
+      "key": "Wenqi Jia|共同作者|Sheng Di|KeyTree；arXiv:2612.19717",
+      "subject": "Wenqi Jia",
+      "relation": "共同作者",
+      "object": "Sheng Di",
+      "period": "KeyTree；arXiv:2612.19717",
+      "status": "verified",
+      "sources": [
+        "S136"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:wenqi-jia",
+      "object_id": "person:sheng-di"
+    },
+    {
+      "key": "Wenqi Jia|共同作者|Miao Yin|KeyTree；arXiv:2612.19717",
+      "subject": "Wenqi Jia",
+      "relation": "共同作者",
+      "object": "Miao Yin",
+      "period": "KeyTree；arXiv:2612.19717",
+      "status": "verified",
+      "sources": [
+        "S136"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "subject_id": "person:wenqi-jia",
+      "object_id": "person:miao-yin"
     }
   ],
   "pending": [
@@ -6176,6 +6661,33 @@
       ],
       "status": "pending",
       "first_seen": "2026-12-04"
+    },
+    {
+      "id": "ying-yuan-masters-conferral",
+      "subject": "Ying Yuan",
+      "relation": "独立硕士学位授予",
+      "object": "CMU",
+      "evidence": "2026-12官方列Master's Thesis；本人仍列博士在读。",
+      "needed": "正式学位授予记录或更新CV；论文记录不等于学位。",
+      "sources": [
+        "S130",
+        "S131"
+      ],
+      "status": "pending",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "qyro-team-affiliation",
+      "subject": "QYRO Team",
+      "relation": "机构归属",
+      "object": "未核实机构",
+      "evidence": "WindowWorld0为集体署名，附录列18人及3位项目领导。",
+      "needed": "官方团队介绍或完整机构署名；不按同名作者猜测。",
+      "sources": [
+        "S135"
+      ],
+      "status": "pending",
+      "first_seen": "2026-12-16"
     }
   ],
   "works": [
@@ -7312,6 +7824,87 @@
       ],
       "first_seen": "2026-12-15",
       "last_verified": "2026-12-15"
+    },
+    {
+      "id": "arxiv:2612.20459",
+      "title": "MemoryDP",
+      "first_published": "2026-12-13",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv；文稿注明2026-11-25接收，正式出版记录未另核",
+      "authors_focus": [
+        "Zhiwei Yang",
+        "Qingda Hu",
+        "Ke Wu",
+        "Ziheng Qiu",
+        "Shanshuai Yuan",
+        "Jieru Zhao",
+        "Wenchao Ding"
+      ],
+      "affiliation_scope": "复旦大学、上海创智学院、TARS Robotics、上海交大；Wenchao Ding通讯作者",
+      "summary": "三层记忆（anchor、working、episodic）配合历史动作前缀与因果扩散，针对相同观测下不同动作的状态歧义。",
+      "baseline": "CDP3",
+      "baseline_value": 8.5,
+      "result_value": 96.8,
+      "delta_percentage_points": 88.3,
+      "protocol": "SABench四任务，单任务50示教、100 rollout；去episodic后SABench 32.5%，RMBench 79.2%（完整80%）；交换episodic使Put Back Block的20/20次未见episode改变目标位置；随机配置平均64%。",
+      "sources": [
+        "S134"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16"
+    },
+    {
+      "id": "arxiv:2612.22650",
+      "title": "WindowWorld0",
+      "first_published": "2026-12-14",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "QYRO Team",
+        "Hao Dong",
+        "Qian Zhu",
+        "Ran Cheng"
+      ],
+      "affiliation_scope": "QYRO Team集体署名；附录列18人，Hao Dong、Qian Zhu、Ran Cheng为项目领导；法人/机构归属待核",
+      "summary": "单Transformer联合预测视频潜变量与动作；独立相机编码、密集状态和相对实测动作接口。",
+      "baseline": "同V1视频预训练checkpoint的canvas布局",
+      "baseline_value": 39.7,
+      "result_value": 62.7,
+      "delta_percentage_points": 23,
+      "protocol": "七项双臂真机任务，同后训练数据；V5完整65.1%，固定tri-view布局下机器人预训练增益2.4pp；部分跨方法起始条件版本不同，不泛化为所有WAM。",
+      "sources": [
+        "S135"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16"
+    },
+    {
+      "id": "arxiv:2612.19717",
+      "title": "KeyTree",
+      "first_published": "2026-12-12",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Wenqi Jia",
+        "Sian Jin",
+        "Sheng Di",
+        "Miao Yin"
+      ],
+      "affiliation_scope": "UT Arlington、Temple University、Argonne National Laboratory；Miao Yin通讯作者",
+      "summary": "按物理关键事件共享前缀和KV缓存，在分支处探索，减少世界模型RL后训练重复计算。",
+      "baseline": "在原始预训练MiniWorld中RL的π₀.₅",
+      "baseline_value": 40,
+      "result_value": 65,
+      "delta_percentage_points": 25,
+      "protocol": "Piper真机香蕉放盘、堆块、推块三任务各20次；原始策略33.3%。同生成帧和计分步数的1B DROID世界模型单次更新最高9倍加速，不是总训练加速。",
+      "sources": [
+        "S136"
+      ],
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16"
     }
   ],
   "sources": [
@@ -8475,6 +9068,78 @@
       "evidence": "作者机构、仿真60布局并行搜索对比",
       "checked_at": "2026-12-15",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S130",
+      "title": "Ying Yuan 本人主页",
+      "url": "https://yingyuan0414.github.io/",
+      "published": "未署更新日；动态至2026-09",
+      "evidence": "清华本科毕业、CMU博士在读及David Held导师、UCSD本科实习、吴翼合作、FAR实习",
+      "checked_at": "2026-12-16",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S131",
+      "title": "CMU Robotics Institute 硕士论文记录",
+      "url": "https://publications.ri.cmu.edu/learning-dexterous-manipulation-from-grasp-priors-and-force-aware-demonstrations",
+      "published": "2026-12",
+      "evidence": "硕士论文CMU-RI-TR-26-113；不单独证明学位授予",
+      "checked_at": "2026-12-16",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S132",
+      "title": "Chenhao Li 本人主页",
+      "url": "https://breadli428.github.io/",
+      "published": "未署更新日；经历表含2026-09结束",
+      "evidence": "教育、博士共同指导、访问及历史实习",
+      "checked_at": "2026-12-16",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S133",
+      "title": "ETH Zurich 官方人物档案",
+      "url": "https://mavt.ethz.ch/people/person-detail.MjgwMDcx.TGlzdC81NTksLTE3MDY5NzgwMTc%3D.html",
+      "published": "未署更新日",
+      "evidence": "D-MAVT博士项目学生身份",
+      "checked_at": "2026-12-16",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S134",
+      "title": "MemoryDP 论文正文",
+      "url": "https://arxiv.org/html/2612.20459v1",
+      "published": "2026-12-13 v1；文稿载2026-11-25接收",
+      "evidence": "作者机构、Table I–II、记忆干预实验",
+      "checked_at": "2026-12-16",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S135",
+      "title": "WindowWorld0 论文正文",
+      "url": "https://arxiv.org/html/2612.22650v1",
+      "published": "2026-12-14 v1",
+      "evidence": "七项真机任务、相机接口消融、Appendix E项目领导",
+      "checked_at": "2026-12-16",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S136",
+      "title": "KeyTree 论文正文",
+      "url": "https://arxiv.org/html/2612.19717v1",
+      "published": "2026-12-12 v1",
+      "evidence": "作者机构、同训练步数的更新效率、Table 8真机测试",
+      "checked_at": "2026-12-16",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S137",
+      "title": "Chenhao Li 旧版经历页",
+      "url": "https://breadli428.github.io/experience/",
+      "published": "未署更新日；较旧任职表",
+      "evidence": "旧页仍写DeepMind在职，与现主页有冲突；按后者明确结束月份",
+      "checked_at": "2026-12-16",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -8613,6 +9278,16 @@
       "new_works": 5,
       "new_sources": 10,
       "description": "历史补录邵逸飞、Hongsuk Benjamin Choi及SymSkill、Flow Policy Gradients for Robot Control；新增PLAMI、VTA、Fast-Mosaic三项近期预印本。邵逸飞主页与CV毕业预期、实习状态有差异，按CV明确起止记录历史实习，学位授予待证实。 截至2026-12-15三项上游第66/63/69期各返回12000字符，均截断；仅选取有一手证据线索，历史、未返回及未入库部分待回填。PLAMI与VTA跨报告去重；不从共同署名推断导师。"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 15,
+      "new_pending_items": 2,
+      "new_works": 3,
+      "new_sources": 8,
+      "description": "历史补录Ying Yuan与Chenhao Li；新增MemoryDP、WindowWorld0、KeyTree三项近期成果。Ying Yuan硕士论文已公开但学位授予待核；Chenhao Li的DeepMind经历按明确结束月记历史实习。QYRO机构归属待核。 截至2026-12-16三项上游第67/64/70期各返回12000字符，均截断；仅选取经一手核验线索，未返回及未入库部分待回填。首次提交日期与公告日期分开。"
     }
   ]
 }
