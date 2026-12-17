@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 41,
-    "verified_relations": 201,
+    "core_profiles": 43,
+    "verified_relations": 208,
     "pending_items": 5,
-    "works": 51,
-    "source_references": 137,
-    "history_scope": "2026-12-04独立基线；截至2026-12-16三项上游第67/64/70期各返回12000字符，均截断；仅选取经一手核验线索，未返回及未入库部分待回填。首次提交日期与公告日期分开。"
+    "works": 54,
+    "source_references": 144,
+    "history_scope": "2026-12-04独立基线；截至2026-12-17三项上游第68/65/71期各返回12000字符，均截断；仅选取经一手核验线索，未返回及未入库部分待回填。首次提交日期与发布日分开。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -761,7 +761,8 @@
       "sources": [
         "S52",
         "S53",
-        "S54"
+        "S54",
+        "S144"
       ]
     },
     {
@@ -1134,13 +1135,16 @@
       "type": "person",
       "name": "Pengwei Zhang",
       "aliases": [
-        "Pengwei Zhang"
+        "Pengwei Zhang",
+        "张鹏伟"
       ],
-      "profile_level": "relationship_anchor",
+      "profile_level": "core",
       "identity_scope": "限于所引一手来源与对应关系",
       "sources": [
-        "S68"
-      ]
+        "S68",
+        "S138"
+      ],
+      "identity_url": "https://awilekong.github.io/"
     },
     {
       "id": "person:long-cheng-casia",
@@ -1152,7 +1156,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "限于所引一手来源与对应关系",
       "sources": [
-        "S68"
+        "S68",
+        "S138"
       ]
     },
     {
@@ -1165,7 +1170,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "限于所引一手来源与对应关系",
       "sources": [
-        "S68"
+        "S68",
+        "S138"
       ]
     },
     {
@@ -2489,11 +2495,13 @@
       "aliases": [
         "Itamar Mishani"
       ],
-      "profile_level": "relationship_anchor",
+      "profile_level": "core",
       "identity_scope": "限于本次所引一手资料与具体关系",
       "sources": [
-        "S129"
-      ]
+        "S129",
+        "S139"
+      ],
+      "identity_url": "https://imishani.github.io/"
     },
     {
       "id": "person:mukund-krishnakumar",
@@ -2518,7 +2526,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "限于本次所引一手资料与具体关系",
       "sources": [
-        "S129"
+        "S129",
+        "S139"
       ]
     },
     {
@@ -2732,6 +2741,45 @@
       "identity_scope": "限于本次所引一手资料与具体关系",
       "sources": [
         "S136"
+      ]
+    },
+    {
+      "id": "person:avishai-sintov",
+      "type": "person",
+      "name": "Avishai Sintov",
+      "aliases": [
+        "Avishai Sintov"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引公开证据和具体关系",
+      "sources": [
+        "S139"
+      ]
+    },
+    {
+      "id": "person:ziyu-shan-ntu",
+      "type": "person",
+      "name": "Ziyu Shan",
+      "aliases": [
+        "Ziyu Shan"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引公开证据和具体关系",
+      "sources": [
+        "S144"
+      ]
+    },
+    {
+      "id": "person:duomin-wang-nvidia",
+      "type": "person",
+      "name": "Duomin Wang",
+      "aliases": [
+        "Duomin Wang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于本次所引公开证据和具体关系",
+      "sources": [
+        "S144"
       ]
     }
   ],
@@ -3555,6 +3603,45 @@
       ],
       "checked_at": "2026-12-16",
       "first_seen": "2026-12-16",
+      "profile_status": "core"
+    },
+    {
+      "id": "pengwei-zhang-finest",
+      "name": "Pengwei Zhang",
+      "group": "国内团队",
+      "home": "https://awilekong.github.io/",
+      "education": "北京交通大学自动化学士；中科院自动化所博士在读，导师程龙（Long Cheng）；中关村学院联合培养，与Ce Hao开展研究，不认定为正式联合导师。学位年份未公开。",
+      "academic": "CASIA；接触丰富操作、视觉触觉学习、力觉模仿与精密装配（研究方向归纳）；FINEST第一作者。",
+      "industry": "未取得企业任职的一手证据。",
+      "sources": [
+        "S68",
+        "S138"
+      ],
+      "aliases": [
+        "Pengwei Zhang",
+        "张鹏伟"
+      ],
+      "checked_at": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "profile_status": "core"
+    },
+    {
+      "id": "itamar-mishani",
+      "name": "Itamar Mishani",
+      "group": "机器人学习",
+      "home": "https://imishani.github.io/",
+      "education": "Tel Aviv University硕士阶段在TAU Robotics Lab与Avishai Sintov开展研究，未独立核实学位授予；CMU Robotics Institute博士候选人，导师Maxim Likhachev。",
+      "academic": "多机械臂操作、搜索与学习型规划、技能组合（研究方向归纳）；Fast-MOSAIC与Lazy-MOSAIC在本人主页列审稿中。",
+      "industry": "未取得企业任职的一手证据。",
+      "sources": [
+        "S129",
+        "S139"
+      ],
+      "aliases": [
+        "Itamar Mishani"
+      ],
+      "checked_at": "2026-12-17",
+      "first_seen": "2026-12-17",
       "profile_status": "core"
     }
   ],
@@ -6605,6 +6692,111 @@
       "last_verified": "2026-12-16",
       "subject_id": "person:wenqi-jia",
       "object_id": "person:miao-yin"
+    },
+    {
+      "key": "Long Cheng|博士指导|Pengwei Zhang|CASIA博士在读；起始日期未署",
+      "subject": "Long Cheng",
+      "relation": "博士指导",
+      "object": "Pengwei Zhang",
+      "period": "CASIA博士在读；起始日期未署",
+      "status": "verified",
+      "sources": [
+        "S138"
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "subject_id": "person:long-cheng-casia",
+      "object_id": "person:pengwei-zhang-finest"
+    },
+    {
+      "key": "Ce Hao|联合培养研究合作|Pengwei Zhang|中关村学院联合培养；不等同正式联合导师",
+      "subject": "Ce Hao",
+      "relation": "联合培养研究合作",
+      "object": "Pengwei Zhang",
+      "period": "中关村学院联合培养；不等同正式联合导师",
+      "status": "verified",
+      "sources": [
+        "S138"
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "subject_id": "person:ce-hao",
+      "object_id": "person:pengwei-zhang-finest"
+    },
+    {
+      "key": "Maxim Likhachev|博士指导|Itamar Mishani|CMU博士候选；起始日期未署",
+      "subject": "Maxim Likhachev",
+      "relation": "博士指导",
+      "object": "Itamar Mishani",
+      "period": "CMU博士候选；起始日期未署",
+      "status": "verified",
+      "sources": [
+        "S139"
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "subject_id": "person:maxim-likhachev",
+      "object_id": "person:itamar-mishani"
+    },
+    {
+      "key": "Avishai Sintov|硕士阶段研究合作|Itamar Mishani|TAU Robotics Lab；学位授予未核",
+      "subject": "Avishai Sintov",
+      "relation": "硕士阶段研究合作",
+      "object": "Itamar Mishani",
+      "period": "TAU Robotics Lab；学位授予未核",
+      "status": "verified",
+      "sources": [
+        "S139"
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "subject_id": "person:avishai-sintov",
+      "object_id": "person:itamar-mishani"
+    },
+    {
+      "key": "Chelsea Finn|共同作者|Sergey Levine|π₁；2026-12-16官方报告署名",
+      "subject": "Chelsea Finn",
+      "relation": "共同作者",
+      "object": "Sergey Levine",
+      "period": "π₁；2026-12-16官方报告署名",
+      "status": "verified",
+      "sources": [
+        "S140"
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "subject_id": "person:chelsea-finn",
+      "object_id": "person:sergey-levine"
+    },
+    {
+      "key": "Ziyu Shan|共同作者|Duomin Wang|Cosmos-Latent-Policy；arXiv:2612.23913；项目领导不等同导师",
+      "subject": "Ziyu Shan",
+      "relation": "共同作者",
+      "object": "Duomin Wang",
+      "period": "Cosmos-Latent-Policy；arXiv:2612.23913；项目领导不等同导师",
+      "status": "verified",
+      "sources": [
+        "S144"
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "subject_id": "person:ziyu-shan-ntu",
+      "object_id": "person:duomin-wang-nvidia"
+    },
+    {
+      "key": "Ziyu Shan|共同作者|Ziwei Wang|Cosmos-Latent-Policy；arXiv:2612.23913",
+      "subject": "Ziyu Shan",
+      "relation": "共同作者",
+      "object": "Ziwei Wang",
+      "period": "Cosmos-Latent-Policy；arXiv:2612.23913",
+      "status": "verified",
+      "sources": [
+        "S143"
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "subject_id": "person:ziyu-shan-ntu",
+      "object_id": "person:ziwei-wang-ntu"
     }
   ],
   "pending": [
@@ -7905,6 +8097,92 @@
       ],
       "first_seen": "2026-12-16",
       "last_verified": "2026-12-16"
+    },
+    {
+      "id": "report:pi.website/pi1",
+      "title": "π₁",
+      "first_published": "2026-12-16",
+      "version": "官方首发",
+      "kind": "recent",
+      "venue": "企业官方技术报告",
+      "authors_focus": [
+        "Chelsea Finn",
+        "Sergey Levine",
+        "Karol Hausman",
+        "Seohong Park",
+        "Karl Pertsch",
+        "Quan Vuong",
+        "Andrew Wagenmaker",
+        "Jingyun Yang"
+      ],
+      "affiliation_scope": "Physical Intelligence；报告署名为团队，未推断个人模块分工",
+      "summary": "将机器人动作与语言、图像及视频共同纳入动作原生预训练，联合理解、推理与生成。",
+      "baseline": null,
+      "baseline_value": null,
+      "result_value": null,
+      "delta_percentage_points": null,
+      "protocol": "官方称长时序任务能力提升；本次仅核验官方发布页，不录入未独立核验的量化消融或将时域误读为无干预连续运行时间。合作伙伴API。",
+      "sources": [
+        "S140"
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "project:github.com/amazon-far/ora",
+      "title": "Ora / ROMA",
+      "first_published": "不晚于2026-12-17；确切首发日待核",
+      "version": "公开仓库与模型卡",
+      "kind": "recent",
+      "venue": "开源推理项目及开放权重；非已发表论文",
+      "authors_focus": [],
+      "affiliation_scope": "Amazon FAR官方仓库；个人作者名单待技术报告",
+      "summary": "9B模型统一长上下文视觉文本推理和动作生成；Qwen3.5-9B基座，DFlash2推测解码。",
+      "baseline": null,
+      "baseline_value": null,
+      "result_value": null,
+      "delta_percentage_points": null,
+      "protocol": "官方称1M token上下文、30Hz双臂控制、167ms step budget；不能等同于30Hz独立视觉推理。六个权重为Apache-2.0；训练代码、RL基础设施、技术报告尚待公开。",
+      "sources": [
+        "S141",
+        "S142"
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "arxiv:2612.23913",
+      "title": "Cosmos-Latent-Policy",
+      "first_published": "2026-12-15",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Ziyu Shan",
+        "Xiao Ma",
+        "Gaoyuan Wu",
+        "Dikai Liu",
+        "Yatian Pang",
+        "Lu Shi",
+        "Daquan Zhou",
+        "Ruihua Zhang",
+        "Duomin Wang",
+        "Ming-Yu Liu",
+        "Ziwei Wang"
+      ],
+      "affiliation_scope": "NVIDIA、NTU、北大；Ziyu Shan在NVIDIA实习期间开展该工作，Duomin Wang为项目领导，不推断学位导师。",
+      "summary": "先用冻结视频生成器训练约1M参数的latent gateway，再移除生成器训练动作专家，无需在策略训练与部署生成视频。",
+      "baseline": "π₀.₅",
+      "baseline_value": 54.5,
+      "result_value": 81,
+      "delta_percentage_points": 26.5,
+      "protocol": "UR7e五项真机任务，每项40次。论文摘要与作者项目页一致；匹配SimplerEnv成功率时后训练FLOPs与GPU小时分别降低2.7倍、1.9倍；相对16B基座动作块延迟最高降低5倍。非完整训练成本比较。",
+      "sources": [
+        "S143",
+        "S144"
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
     }
   ],
   "sources": [
@@ -9140,6 +9418,69 @@
       "evidence": "旧页仍写DeepMind在职，与现主页有冲突；按后者明确结束月份",
       "checked_at": "2026-12-16",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S138",
+      "title": "张鹏伟个人主页",
+      "url": "https://awilekong.github.io/",
+      "published": "未署更新日；含2026-12 FINEST",
+      "evidence": "本人明确本科、CASIA博士指导、联合培养研究合作；FINEST共同作者身份",
+      "checked_at": "2026-12-17",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S139",
+      "title": "Itamar Mishani个人主页",
+      "url": "https://imishani.github.io/",
+      "published": "未署更新日；动态含2026-12-10",
+      "evidence": "本人明确CMU博士候选、Maxim Likhachev指导、TAU硕士阶段与Avishai Sintov合作",
+      "checked_at": "2026-12-17",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S140",
+      "title": "Physical Intelligence π₁官方报告发布页",
+      "url": "https://www.pi.website/blog/pi1",
+      "published": "2026-12-16",
+      "evidence": "动作原生预训练、官方署名与合作伙伴API",
+      "checked_at": "2026-12-17",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S141",
+      "title": "Amazon FAR Ora官方仓库",
+      "url": "https://github.com/amazon-far/Ora",
+      "published": "未署发布日期；截至2026-12-17已公开",
+      "evidence": "9B、1M上下文、30Hz双臂动作、167ms步预算；技术报告未公开",
+      "checked_at": "2026-12-17",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S142",
+      "title": "Amazon FAR Ora-BF16官方模型卡",
+      "url": "https://huggingface.co/Amazon-FAR/Ora-BF16",
+      "published": "未署发布日期；截至2026-12-17已公开",
+      "evidence": "Qwen3.5-9B基座、Apache-2.0权重；完整训练及RL代码待发布",
+      "checked_at": "2026-12-17",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S143",
+      "title": "Cosmos-Latent-Policy arXiv",
+      "url": "https://arxiv.org/abs/2612.23913",
+      "published": "2026-12-15 v1",
+      "evidence": "首次提交、完整作者名单、原始摘要与真机成功率",
+      "checked_at": "2026-12-17",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S144",
+      "title": "Cosmos-Latent-Policy作者项目页",
+      "url": "https://zyshan0929.github.io/Cosmos-Latent-Policy/",
+      "published": "未署更新日；对应2026-12-15 v1",
+      "evidence": "作者单位、Ziyu Shan NVIDIA实习期工作、Duomin Wang项目领导、五项真机各40次及π₀.₅基线",
+      "checked_at": "2026-12-17",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -9288,6 +9629,16 @@
       "new_works": 3,
       "new_sources": 8,
       "description": "历史补录Ying Yuan与Chenhao Li；新增MemoryDP、WindowWorld0、KeyTree三项近期成果。Ying Yuan硕士论文已公开但学位授予待核；Chenhao Li的DeepMind经历按明确结束月记历史实习。QYRO机构归属待核。 截至2026-12-16三项上游第67/64/70期各返回12000字符，均截断；仅选取经一手核验线索，未返回及未入库部分待回填。首次提交日期与公告日期分开。"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 7,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 7,
+      "description": "升级已有辅助节点张鹏伟（Pengwei Zhang）和Itamar Mishani为核心人物档案，补录具名指导关系；新增π₁、Ora与Cosmos-Latent-Policy三项近期成果。修正关系证据明细中滞后的累计数；FINEST与Fast-Mosaic不重复入库。 截至2026-12-17三项上游第68/65/71期各返回12000字符，均截断；仅选取经一手核验线索，未返回及未入库部分待回填。首次提交日期与发布日分开。"
     }
   ]
 }
