@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 43,
-    "verified_relations": 208,
+    "core_profiles": 45,
+    "verified_relations": 221,
     "pending_items": 5,
-    "works": 54,
-    "source_references": 144,
-    "history_scope": "2026-12-04独立基线；截至2026-12-17三项上游第68/65/71期各返回12000字符，均截断；仅选取经一手核验线索，未返回及未入库部分待回填。首次提交日期与发布日分开。"
+    "works": 56,
+    "source_references": 148,
+    "history_scope": "2026-12-04独立基线；截至2026-12-18，人物第69期与实验室第66期均返回12000字符且截断；行业当日无新结果，最新第71期仍为12月17日已处理批次。仅入库经一手核验的选取线索；历史、未返回及未入库内容仍待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -2781,6 +2781,188 @@
       "sources": [
         "S144"
       ]
+    },
+    {
+      "id": "person:jianxiong-li-basal",
+      "type": "person",
+      "name": "李健雄 Jianxiong Li",
+      "aliases": [
+        "李健雄",
+        "Jianxiong Li"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://facebear-ljx.github.io/",
+      "sources": [
+        "S145"
+      ]
+    },
+    {
+      "id": "person:zhihao-wang-basal",
+      "type": "person",
+      "name": "王志豪 Zhihao Wang",
+      "aliases": [
+        "王志豪",
+        "Zhihao Wang",
+        "Zh1hao Wang"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://zh1hao.wang/",
+      "sources": [
+        "S146"
+      ]
+    },
+    {
+      "id": "person:xianyuan-zhan",
+      "type": "person",
+      "name": "詹先元 Xianyuan Zhan",
+      "aliases": [
+        "詹先元",
+        "Xianyuan Zhan"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S145",
+        "S146"
+      ]
+    },
+    {
+      "id": "person:ya-qin-zhang",
+      "type": "person",
+      "name": "张亚勤 Ya-Qin Zhang",
+      "aliases": [
+        "张亚勤",
+        "Ya-Qin Zhang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S145"
+      ]
+    },
+    {
+      "id": "person:junzhi-yu",
+      "type": "person",
+      "name": "喻俊志 Junzhi Yu",
+      "aliases": [
+        "喻俊志",
+        "Junzhi Yu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S146"
+      ]
+    },
+    {
+      "id": "person:xiao-ma-seed",
+      "type": "person",
+      "name": "Xiao Ma",
+      "aliases": [
+        "Xiao Ma"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S145"
+      ]
+    },
+    {
+      "id": "organization:basal-intelligence",
+      "type": "organization",
+      "name": "BASAL Intelligence",
+      "aliases": [
+        "BASAL Intelligence",
+        "Basal Intelligence"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S145",
+        "S146"
+      ]
+    },
+    {
+      "id": "organization:bytedance-seed-robotics",
+      "type": "organization",
+      "name": "ByteDance Seed Robotics",
+      "aliases": [
+        "ByteDance Seed Robotics",
+        "字节Seed Robotics"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S145",
+        "S146"
+      ]
+    },
+    {
+      "id": "person:han-cai-nvidia",
+      "type": "person",
+      "name": "Han Cai",
+      "aliases": [
+        "Han Cai"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S147"
+      ]
+    },
+    {
+      "id": "person:song-han",
+      "type": "person",
+      "name": "Song Han",
+      "aliases": [
+        "Song Han",
+        "韩松"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S147"
+      ]
+    },
+    {
+      "id": "person:qin-zhao-ant-zju",
+      "type": "person",
+      "name": "Qin Zhao",
+      "aliases": [
+        "Qin Zhao"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S148"
+      ]
+    },
+    {
+      "id": "person:yujun-shen-ant",
+      "type": "person",
+      "name": "Yujun Shen",
+      "aliases": [
+        "Yujun Shen",
+        "沈渝军"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S148"
+      ]
+    },
+    {
+      "id": "person:bo-dai-hku",
+      "type": "person",
+      "name": "Bo Dai",
+      "aliases": [
+        "Bo Dai"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S148"
+      ]
     }
   ],
   "profiles": [
@@ -3642,6 +3824,45 @@
       ],
       "checked_at": "2026-12-17",
       "first_seen": "2026-12-17",
+      "profile_status": "core"
+    },
+    {
+      "id": "jianxiong-li-basal",
+      "name": "李健雄 Jianxiong Li",
+      "group": "国内团队",
+      "home": "https://facebear-ljx.github.io/",
+      "education": "西安交大机械工程学院本科2021；本人称2026-07完成清华AIR博士，导师詹先元、张亚勤。",
+      "academic": "具身智能、数据高效预训练及RL后训练（研究路线归纳）。",
+      "industry": "字节Seed Robotics Top Seed 2025-12至2026-07，和Xiao Ma合作；2026-07联合创办BASAL Intelligence并任CEO（本人履历）。",
+      "sources": [
+        "S145"
+      ],
+      "aliases": [
+        "李健雄",
+        "Jianxiong Li"
+      ],
+      "checked_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "profile_status": "core"
+    },
+    {
+      "id": "zhihao-wang-basal",
+      "name": "王志豪 Zhihao Wang",
+      "group": "国内团队",
+      "home": "https://zh1hao.wang/",
+      "education": "哈工大智能车辆工程本科；北大先进制造与机器人学院硕士在读，导师喻俊志；清华AIR科研实习期间由詹先元指导（非学位导师）。",
+      "academic": "可规模化机器人学习、世界模型及价值模型（研究路线归纳）。清华AIR-DREAM Lab科研实习自2024-06（本人主页）。",
+      "industry": "字节Seed Robotics科研实习2026-01至07；自2026-07列BASAL Intelligence联合创始人及Partner（本人履历）。",
+      "sources": [
+        "S146"
+      ],
+      "aliases": [
+        "王志豪",
+        "Zhihao Wang",
+        "Zh1hao Wang"
+      ],
+      "checked_at": "2026-12-18",
+      "first_seen": "2026-12-18",
       "profile_status": "core"
     }
   ],
@@ -6797,6 +7018,201 @@
       "last_verified": "2026-12-17",
       "subject_id": "person:ziyu-shan-ntu",
       "object_id": "person:ziwei-wang-ntu"
+    },
+    {
+      "key": "詹先元 Xianyuan Zhan|博士共同指导|李健雄 Jianxiong Li|2026-07完成博士；本人履历",
+      "subject": "詹先元 Xianyuan Zhan",
+      "relation": "博士共同指导",
+      "object": "李健雄 Jianxiong Li",
+      "period": "2026-07完成博士；本人履历",
+      "status": "verified",
+      "sources": [
+        "S145"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:xianyuan-zhan",
+      "object_id": "person:jianxiong-li-basal"
+    },
+    {
+      "key": "张亚勤 Ya-Qin Zhang|博士共同指导|李健雄 Jianxiong Li|2026-07完成博士；本人履历",
+      "subject": "张亚勤 Ya-Qin Zhang",
+      "relation": "博士共同指导",
+      "object": "李健雄 Jianxiong Li",
+      "period": "2026-07完成博士；本人履历",
+      "status": "verified",
+      "sources": [
+        "S145"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:ya-qin-zhang",
+      "object_id": "person:jianxiong-li-basal"
+    },
+    {
+      "key": "喻俊志 Junzhi Yu|硕士指导|王志豪 Zhihao Wang|北大硕士在读；本人主页",
+      "subject": "喻俊志 Junzhi Yu",
+      "relation": "硕士指导",
+      "object": "王志豪 Zhihao Wang",
+      "period": "北大硕士在读；本人主页",
+      "status": "verified",
+      "sources": [
+        "S146"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:junzhi-yu",
+      "object_id": "person:zhihao-wang-basal"
+    },
+    {
+      "key": "詹先元 Xianyuan Zhan|科研实习指导|王志豪 Zhihao Wang|清华AIR自2024-06；非学位导师",
+      "subject": "詹先元 Xianyuan Zhan",
+      "relation": "科研实习指导",
+      "object": "王志豪 Zhihao Wang",
+      "period": "清华AIR自2024-06；非学位导师",
+      "status": "verified",
+      "sources": [
+        "S146"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:xianyuan-zhan",
+      "object_id": "person:zhihao-wang-basal"
+    },
+    {
+      "key": "李健雄 Jianxiong Li|历史任职|ByteDance Seed Robotics|Top Seed；2025-12至2026-07",
+      "subject": "李健雄 Jianxiong Li",
+      "relation": "历史任职",
+      "object": "ByteDance Seed Robotics",
+      "period": "Top Seed；2025-12至2026-07",
+      "status": "verified",
+      "sources": [
+        "S145"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:jianxiong-li-basal",
+      "object_id": "organization:bytedance-seed-robotics"
+    },
+    {
+      "key": "王志豪 Zhihao Wang|历史研究实习|ByteDance Seed Robotics|2026-01至2026-07",
+      "subject": "王志豪 Zhihao Wang",
+      "relation": "历史研究实习",
+      "object": "ByteDance Seed Robotics",
+      "period": "2026-01至2026-07",
+      "status": "verified",
+      "sources": [
+        "S146"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:zhihao-wang-basal",
+      "object_id": "organization:bytedance-seed-robotics"
+    },
+    {
+      "key": "李健雄 Jianxiong Li|联合创办及CEO|BASAL Intelligence|2026-07起；本人主页",
+      "subject": "李健雄 Jianxiong Li",
+      "relation": "联合创办及CEO",
+      "object": "BASAL Intelligence",
+      "period": "2026-07起；本人主页",
+      "status": "verified",
+      "sources": [
+        "S145"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:jianxiong-li-basal",
+      "object_id": "organization:basal-intelligence"
+    },
+    {
+      "key": "王志豪 Zhihao Wang|联合创办及Partner|BASAL Intelligence|2026-07起；本人主页",
+      "subject": "王志豪 Zhihao Wang",
+      "relation": "联合创办及Partner",
+      "object": "BASAL Intelligence",
+      "period": "2026-07起；本人主页",
+      "status": "verified",
+      "sources": [
+        "S146"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:zhihao-wang-basal",
+      "object_id": "organization:basal-intelligence"
+    },
+    {
+      "key": "李健雄 Jianxiong Li|研究合作|Xiao Ma|字节Seed 2025-12至2026-07",
+      "subject": "李健雄 Jianxiong Li",
+      "relation": "研究合作",
+      "object": "Xiao Ma",
+      "period": "字节Seed 2025-12至2026-07",
+      "status": "verified",
+      "sources": [
+        "S145"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:jianxiong-li-basal",
+      "object_id": "person:xiao-ma-seed"
+    },
+    {
+      "key": "Song Han|共同作者|Han Cai|Narcissus；arXiv:2612.26114",
+      "subject": "Song Han",
+      "relation": "共同作者",
+      "object": "Han Cai",
+      "period": "Narcissus；arXiv:2612.26114",
+      "status": "verified",
+      "sources": [
+        "S147"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:song-han",
+      "object_id": "person:han-cai-nvidia"
+    },
+    {
+      "key": "Yuke Zhu|共同作者|Jim Fan|Narcissus；arXiv:2612.26114",
+      "subject": "Yuke Zhu",
+      "relation": "共同作者",
+      "object": "Jim Fan",
+      "period": "Narcissus；arXiv:2612.26114",
+      "status": "verified",
+      "sources": [
+        "S147"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:yuke-zhu",
+      "object_id": "person:jim-fan"
+    },
+    {
+      "key": "Qin Zhao|共同作者|Yujun Shen|Correlation Is Not Agreement；arXiv:2612.26425",
+      "subject": "Qin Zhao",
+      "relation": "共同作者",
+      "object": "Yujun Shen",
+      "period": "Correlation Is Not Agreement；arXiv:2612.26425",
+      "status": "verified",
+      "sources": [
+        "S148"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:qin-zhao-ant-zju",
+      "object_id": "person:yujun-shen-ant"
+    },
+    {
+      "key": "Qin Zhao|共同作者|Bo Dai|Correlation Is Not Agreement；arXiv:2612.26425",
+      "subject": "Qin Zhao",
+      "relation": "共同作者",
+      "object": "Bo Dai",
+      "period": "Correlation Is Not Agreement；arXiv:2612.26425",
+      "status": "verified",
+      "sources": [
+        "S148"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "subject_id": "person:qin-zhao-ant-zju",
+      "object_id": "person:bo-dai-hku"
     }
   ],
   "pending": [
@@ -8183,6 +8599,62 @@
       ],
       "first_seen": "2026-12-17",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "arxiv:2612.26114",
+      "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+      "first_published": "2026-12-16",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Jin Cao",
+        "Wenkun He",
+        "Shixun Huang",
+        "Haonan Ge",
+        "Yunze Liu",
+        "Jing Wang",
+        "Yunong Liu",
+        "Peter Yichen Chen",
+        "Zhen Dong",
+        "Yuke Zhu",
+        "Jim Fan",
+        "Song Han",
+        "Han Cai"
+      ],
+      "affiliation_scope": "NVIDIA；Yunze Liu、Jing Wang为项目领导，Han Cai通讯作者（论文署名）",
+      "summary": "利用视频与机器人几何构建数字孪生，分离快速物理与离线相机渲染；Agent从失败日志改进规则，并用真机日志校准。",
+      "protocol": "YAM真机Cat校准后冻结规则，Cat一次完成35/35；三种未校准部署对照各3次均未完成。五个未见布局共99/99目标格，无安全停机或人工重置；目标格数不是99次独立试验，协议非等试次数。",
+      "sources": [
+        "S147"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "id": "arxiv:2612.26425",
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "first_published": "2026-12-16",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Qin Zhao",
+        "Haobo Li",
+        "Yanhong Zeng",
+        "Xinyang Wang",
+        "Zeyu Lou",
+        "Yujun Shen",
+        "Bo Dai"
+      ],
+      "affiliation_scope": "浙江大学、蚂蚁集团、上海交大、南京大学、香港大学；按论文署名",
+      "summary": "TwinTrial配对真实与想象轨迹，区分策略排序相关性、单轨迹判定一致性与视觉质量。",
+      "protocol": "Franka DROID设置，3种策略共419次真实试验。开环Ego-100k策略排序Kendall τ=1，单轨迹判定不一致46.1%，成功率低估43个百分点；真实视频judge与人工一致97.1%。不外推至所有世界模型或训练奖励。",
+      "sources": [
+        "S148"
+      ],
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18"
     }
   ],
   "sources": [
@@ -9481,6 +9953,42 @@
       "evidence": "作者单位、Ziyu Shan NVIDIA实习期工作、Duomin Wang项目领导、五项真机各40次及π₀.₅基线",
       "checked_at": "2026-12-17",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S145",
+      "title": "李健雄本人科研与创业主页",
+      "url": "https://facebear-ljx.github.io/",
+      "published": "未署更新日；履历事件至2026-07",
+      "evidence": "西安交大本科、清华博士完成与具名导师、字节Seed时期及BASAL联合创办CEO",
+      "checked_at": "2026-12-18",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S146",
+      "title": "王志豪本人科研与职业主页",
+      "url": "https://zh1hao.wang/",
+      "published": "未署更新日；履历事件至2026-07",
+      "evidence": "北大硕士在读、喻俊志指导、清华AIR科研实习指导、字节Seed实习及BASAL联合创办Partner",
+      "checked_at": "2026-12-18",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S147",
+      "title": "Narcissus arXiv v1正文",
+      "url": "https://arxiv.org/html/2612.26114v1",
+      "published": "2026-12-16 v1",
+      "evidence": "作者及项目角色、真机YAM Cat校准锚点与五个未见布局，表4及图7",
+      "checked_at": "2026-12-18",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S148",
+      "title": "Correlation Is Not Agreement arXiv v1正文",
+      "url": "https://arxiv.org/html/2612.26425v1",
+      "published": "2026-12-16 v1",
+      "evidence": "作者署名单位、419真机配对试验、Ego-100k判定误差与排名指标",
+      "checked_at": "2026-12-18",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -9639,6 +10147,16 @@
       "new_works": 3,
       "new_sources": 7,
       "description": "升级已有辅助节点张鹏伟（Pengwei Zhang）和Itamar Mishani为核心人物档案，补录具名指导关系；新增π₁、Ora与Cosmos-Latent-Policy三项近期成果。修正关系证据明细中滞后的累计数；FINEST与Fast-Mosaic不重复入库。 截至2026-12-17三项上游第68/65/71期各返回12000字符，均截断；仅选取经一手核验线索，未返回及未入库部分待回填。首次提交日期与发布日分开。"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 13,
+      "new_pending_items": 0,
+      "new_works": 2,
+      "new_sources": 4,
+      "description": "历史补录李健雄、王志豪及BASAL创业链；新录入12月16日Narcissus、Correlation Is Not Agreement两篇预印本。区分清华AIR科研实习指导与北大学位指导，论文共著不推断导师；两项实验的指标和协议分别记录。 截至2026-12-18，人物第69期与实验室第66期均返回12000字符且截断；行业当日无新结果，最新第71期仍为12月17日已处理批次。仅入库经一手核验的选取线索；历史、未返回及未入库内容仍待回填。"
     }
   ]
 }
