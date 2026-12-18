@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **43份核心人物档案、208条已证实关系、5项待核实记录、54项研究成果索引**。其中18项为历史代表成果或补录，36项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入43份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **45份核心人物档案、221条已证实关系、5项待核实记录、56项研究成果索引**。其中18项为历史代表成果或补录，38项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入45份完整人物档案。
 
 # 最近更新
+
+**2026年12月18日 增量核验**
+
+- 历史补录李健雄、王志豪及BASAL创业链；新录入12月16日Narcissus、Correlation Is Not Agreement两篇预印本。区分清华AIR科研实习指导与北大学位指导，论文共著不推断导师；两项实验的指标和协议分别记录。
+- 新增2份核心档案、13条已证实关系、2项成果、4份来源；5项待核实不变。
+- 截至2026-12-18，人物第69期与实验室第66期均返回12000字符且截断；行业当日无新结果，最新第71期仍为12月17日已处理批次。仅入库经一手核验的选取线索；历史、未返回及未入库内容仍待回填。
 
 **2026年12月17日 增量核验**
 
@@ -103,15 +109,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-17 第68期，可访问部分 | 张鹏伟、Itamar Mishani |
-| 具身智能核心实验室每日介绍 | 2026-12-17 第65期，可访问部分 | π₁、Ora、Cosmos-Latent-Policy |
-| 国内外具身智能行业情报汇总 | 2026-12-17 第71期，可访问部分 | π₁、Ora（跨报告去重） |
+| 具身智能领域人物工作经历介绍 | 2026-12-18 第69期，可访问部分 | 李健雄、王志豪 |
+| 具身智能核心实验室每日介绍 | 2026-12-18 第66期，可访问部分 | Narcissus、Correlation Is Not Agreement |
+| 国内外具身智能行业情报汇总 | 2026-12-18无新结果；第71期已处理 | 不重复入库 |
 
-**历史覆盖范围：** 截至2026-12-17三项上游第68/65/71期各返回12000字符，均截断；仅选取经一手核验线索，未返回及未入库部分待回填。首次提交日期与发布日分开。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
+**历史覆盖范围：** 截至2026-12-18，人物第69期与实验室第66期均返回12000字符且截断；行业当日无新结果，最新第71期仍为12月17日已处理批次。仅入库经一手核验的选取线索；历史、未返回及未入库内容仍待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–17日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–18日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -170,6 +176,8 @@
 | Qiyuan Zhuang | 兰州大学数学与应用数学本科2024；东南大学与Monash人工智能联合硕士在读，东南大学导师魏秀参 Xiu-Shen Wei。 | 具身操作、VLA/WAM、视觉运动策略与可供性学习；LeaP共同第一作者（本人主页）。 | 2024-07至09 UniX AI算法实习；2026-07起北京人形机器人创新中心VLA研究实习（本人主页）。 | [S92](https://watereand.github.io/) [S93](https://arxiv.org/abs/2606.17408) |
 | 袁逸夫 Yifu Yuan | 大连理工大学电子信息与电气工程学部本科2017–2021；天津大学智能与计算学部硕士阶段2021-09至2023-06，转博；2023-09起博士在读，两个阶段均由郝建业指导。硕士学位是否单独授予未确认。 | 天津大学DRL Lab博士候选人；世界模型、强化学习、具身推理与机器人决策。 | 网易伏羲2022-11至2024-05、腾讯绝悟2024-06至2025-06、腾讯混元前沿与具身团队2025-07至2026-06研究实习；混元阶段由Han Hu和Shuyang Gu指导，非正式学位导师。 | [S97](https://yifu-yuan.github.io/) |
 | Pengwei Zhang 张鹏伟 | 北京交通大学自动化学士；中科院自动化所博士在读，导师程龙（Long Cheng）；中关村学院联合培养，与Ce Hao开展研究，不认定为正式联合导师。学位年份未公开。 | CASIA；接触丰富操作、视觉触觉学习、力觉模仿与精密装配（研究方向归纳）；FINEST第一作者。 | 未取得企业任职的一手证据。 | [S68](https://arxiv.org/html/2612.04960v1) [S138](https://awilekong.github.io/) |
+| 李健雄 Jianxiong Li | 西安交大机械工程学院本科2021；本人称2026-07完成清华AIR博士，导师詹先元、张亚勤。 | 具身智能、数据高效预训练及RL后训练（研究路线归纳）。 | 字节Seed Robotics Top Seed 2025-12至2026-07，和Xiao Ma合作；2026-07联合创办BASAL Intelligence并任CEO（本人履历）。 | [S145](https://facebear-ljx.github.io/) |
+| 王志豪 Zhihao Wang | 哈工大智能车辆工程本科；北大先进制造与机器人学院硕士在读，导师喻俊志；清华AIR科研实习期间由詹先元指导（非学位导师）。 | 可规模化机器人学习、世界模型及价值模型（研究路线归纳）。清华AIR-DREAM Lab科研实习自2024-06（本人主页）。 | 字节Seed Robotics科研实习2026-01至07；自2026-07列BASAL Intelligence联合创始人及Partner（本人履历）。 | [S146](https://zh1hao.wang/) |
 
 # 关系图谱
 
@@ -479,6 +487,22 @@ flowchart TD
 
 图中关系证据：[S138](https://awilekong.github.io/) [S139](https://imishani.github.io/)
 
+## 清华AIR—字节Seed—BASAL：学位、科研实习与创业
+
+```mermaid
+graph TD
+  A[詹先元] -->|博士共同指导| L[李健雄]
+  Z[张亚勤] -->|博士共同指导| L
+  Y[喻俊志] -->|北大硕士指导| W[王志豪]
+  A -->|清华科研实习指导| W
+  L -->|历史任职| S[字节Seed Robotics]
+  W -->|历史实习| S
+  L -->|联合创办 CEO| B[BASAL Intelligence]
+  W -->|联合创办 Partner| B
+```
+
+证据：[S145](https://facebear-ljx.github.io/) [S146](https://zh1hao.wang/)；任职及创业按本人履历记2026年7月等实际日期，非今日新发生。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -508,6 +532,7 @@ flowchart TD
 | 长时序符号技能、流策略与闭环执行（分析） | Shao、Choi、PLAMI、VTA、Fast-Mosaic | 从技能抽象与组合、生成式策略优化、执行监督、计划记忆到并行搜索的不同技术路线；不代表统一学术派系。 [S123](https://symskill.github.io/) [S126](https://arxiv.org/abs/2602.02481) [S127](https://arxiv.org/html/2612.19034v1) [S128](https://arxiv.org/html/2612.19032v1) [S129](https://arxiv.org/html/2612.17692v1) |
 | 灵巧操作、记忆与世界模型后训练（分析） | Ying Yuan、Chenhao Li；复旦/TARS、QYRO、UT Arlington等 | 独立技术切入点：抓取预训练与力反馈、状态歧义记忆、多相机接口与物理关键事件后训练；不据此推断学术师承。[S130](https://yingyuan0414.github.io/) [S132](https://breadli428.github.io/) [S134](https://arxiv.org/html/2612.20459v1) [S135](https://arxiv.org/html/2612.22650v1) [S136](https://arxiv.org/html/2612.19717v1) |
 | 动作原生预训练、统一自回归动作与视频先验蒸馏（分析） | Physical Intelligence、Amazon FAR、NVIDIA/NTU/北大 | π₁将动作纳入多模态训练；Ora统一推理和动作序列；Cosmos-Latent-Policy复用视频先验而移除生成器，体现三条可独立检验路线。[S140](https://www.pi.website/blog/pi1) [S141](https://github.com/amazon-far/Ora) [S144](https://zyshan0929.github.io/Cosmos-Latent-Policy/) |
+| 数据高效机器人预训练与RL后训练（分析） | 清华AIR—字节Seed—BASAL | 两名研究者从学术训练与企业研究走向创业；共享研究方向不等于共同导师或资本关系。 [S145](https://facebear-ljx.github.io/) [S146](https://zh1hao.wang/) |
 
 # 研究成果索引
 
@@ -551,6 +576,8 @@ flowchart TD
 | π₁；2026-12-16；企业官方技术报告 | Physical Intelligence；报告署名为团队，未推断个人模块分工；Chelsea Finn、Sergey Levine、Karol Hausman、Seohong Park、Karl Pertsch、Quan Vuong、Andrew Wagenmaker、Jingyun Yang | 将机器人动作与语言、图像及视频共同纳入动作原生预训练，联合理解、推理与生成。 官方称长时序任务能力提升；本次仅核验官方发布页，不录入未独立核验的量化消融或将时域误读为无干预连续运行时间。合作伙伴API。 | [S140](https://www.pi.website/blog/pi1) |
 | Ora / ROMA；不晚于2026-12-17；确切首发日待核；开源推理项目及开放权重；非已发表论文 | Amazon FAR官方仓库；个人作者名单待技术报告 | 9B模型统一长上下文视觉文本推理和动作生成；Qwen3.5-9B基座，DFlash2推测解码。 官方称1M token上下文、30Hz双臂控制、167ms step budget；不能等同于30Hz独立视觉推理。六个权重为Apache-2.0；训练代码、RL基础设施、技术报告尚待公开。 | [S141](https://github.com/amazon-far/Ora) [S142](https://huggingface.co/Amazon-FAR/Ora-BF16) |
 | Cosmos-Latent-Policy；2026-12-15；arXiv预印本 | NVIDIA、NTU、北大；Ziyu Shan在NVIDIA实习期间开展该工作，Duomin Wang为项目领导，不推断学位导师。；Ziyu Shan、Xiao Ma、Gaoyuan Wu、Dikai Liu、Yatian Pang、Lu Shi、Daquan Zhou、Ruihua Zhang、Duomin Wang、Ming-Yu Liu、Ziwei Wang | 先用冻结视频生成器训练约1M参数的latent gateway，再移除生成器训练动作专家，无需在策略训练与部署生成视频。 Baseline：π₀.₅ 54.5% → 81%，+26.5个百分点。UR7e五项真机任务，每项40次。论文摘要与作者项目页一致；匹配SimplerEnv成功率时后训练FLOPs与GPU小时分别降低2.7倍、1.9倍；相对16B基座动作块延迟最高降低5倍。非完整训练成本比较。 | [S143](https://arxiv.org/abs/2612.23913) [S144](https://zyshan0929.github.io/Cosmos-Latent-Policy/) |
+| Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution；2026-12-16；预印本 | NVIDIA；Yunze Liu、Jing Wang为项目领导，Han Cai通讯作者（论文署名）；Jin Cao、Wenkun He、Shixun Huang、Haonan Ge、Yunze Liu、Jing Wang、Yunong Liu、Peter Yichen Chen、Zhen Dong、Yuke Zhu、Jim Fan、Song Han、Han Cai | 利用视频与机器人几何构建数字孪生，分离快速物理与离线相机渲染；Agent从失败日志改进规则，并用真机日志校准。 YAM真机Cat校准后冻结规则，Cat一次完成35/35；三种未校准部署对照各3次均未完成。五个未见布局共99/99目标格，无安全停机或人工重置；目标格数不是99次独立试验，协议非等试次数。 | [S147](https://arxiv.org/html/2612.26114v1) |
+| Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators；2026-12-16；预印本 | 浙江大学、蚂蚁集团、上海交大、南京大学、香港大学；按论文署名；Qin Zhao、Haobo Li、Yanhong Zeng、Xinyang Wang、Zeyu Lou、Yujun Shen、Bo Dai | TwinTrial配对真实与想象轨迹，区分策略排序相关性、单轨迹判定一致性与视觉质量。 Franka DROID设置，3种策略共419次真实试验。开环Ego-100k策略排序Kendall τ=1，单轨迹判定不一致46.1%，成功率低估43个百分点；真实视频judge与人工一致97.1%。不外推至所有世界模型或训练奖励。 | [S148](https://arxiv.org/html/2612.26425v1) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -579,7 +606,7 @@ flowchart TD
 
 # 关系证据明细
 
-以下208条为截至2026年12月17日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下221条为截至2026年12月18日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -675,6 +702,10 @@ flowchart TD
 | Ce Hao | 联合培养研究合作 | Pengwei Zhang | 中关村学院联合培养；不等同正式联合导师 | [S138](https://awilekong.github.io/) |
 | Maxim Likhachev | 博士指导 | Itamar Mishani | CMU博士候选；起始日期未署 | [S139](https://imishani.github.io/) |
 | Avishai Sintov | 硕士阶段研究合作 | Itamar Mishani | TAU Robotics Lab；学位授予未核 | [S139](https://imishani.github.io/) |
+| 詹先元 Xianyuan Zhan | 博士共同指导 | 李健雄 Jianxiong Li | 2026-07完成博士；本人履历 | [S145](https://facebear-ljx.github.io/) |
+| 张亚勤 Ya-Qin Zhang | 博士共同指导 | 李健雄 Jianxiong Li | 2026-07完成博士；本人履历 | [S145](https://facebear-ljx.github.io/) |
+| 喻俊志 Junzhi Yu | 硕士指导 | 王志豪 Zhihao Wang | 北大硕士在读；本人主页 | [S146](https://zh1hao.wang/) |
+| 詹先元 Xianyuan Zhan | 科研实习指导 | 王志豪 Zhihao Wang | 清华AIR自2024-06；非学位导师 | [S146](https://zh1hao.wang/) |
 
 ## 学术机构、企业任职与创业
 
@@ -729,6 +760,11 @@ flowchart TD
 | Chenhao Li | 博士项目成员 | ETH AI Center | 2023-11起；博士在读 | [S132](https://breadli428.github.io/) [S133](https://mavt.ethz.ch/people/person-detail.MjgwMDcx.TGlzdC81NTksLTE3MDY5NzgwMTc%3D.html) |
 | Chenhao Li | 历史研究实习 | Google DeepMind | 2026-04至09；较旧经历页仍写Present | [S132](https://breadli428.github.io/) [S137](https://breadli428.github.io/experience/) |
 | Chenhao Li | 研究合作 | Nicolas Heess | Gemini Robotics 2026-04至09 | [S132](https://breadli428.github.io/) |
+| 李健雄 Jianxiong Li | 历史任职 | ByteDance Seed Robotics | Top Seed；2025-12至2026-07 | [S145](https://facebear-ljx.github.io/) |
+| 王志豪 Zhihao Wang | 历史研究实习 | ByteDance Seed Robotics | 2026-01至2026-07 | [S146](https://zh1hao.wang/) |
+| 李健雄 Jianxiong Li | 联合创办及CEO | BASAL Intelligence | 2026-07起；本人主页 | [S145](https://facebear-ljx.github.io/) |
+| 王志豪 Zhihao Wang | 联合创办及Partner | BASAL Intelligence | 2026-07起；本人主页 | [S146](https://zh1hao.wang/) |
+| 李健雄 Jianxiong Li | 研究合作 | Xiao Ma | 字节Seed 2025-12至2026-07 | [S145](https://facebear-ljx.github.io/) |
 
 ## 论文合作与项目角色
 
@@ -803,6 +839,10 @@ flowchart TD
 | Chelsea Finn | 共同作者 | Sergey Levine | π₁；2026-12-16官方报告署名 | [S140](https://www.pi.website/blog/pi1) |
 | Ziyu Shan | 共同作者 | Duomin Wang | Cosmos-Latent-Policy；arXiv:2612.23913；项目领导不等同导师 | [S144](https://zyshan0929.github.io/Cosmos-Latent-Policy/) |
 | Ziyu Shan | 共同作者 | Ziwei Wang | Cosmos-Latent-Policy；arXiv:2612.23913 | [S143](https://arxiv.org/abs/2612.23913) |
+| Song Han | 共同作者 | Han Cai | Narcissus；arXiv:2612.26114 | [S147](https://arxiv.org/html/2612.26114v1) |
+| Yuke Zhu | 共同作者 | Jim Fan | Narcissus；arXiv:2612.26114 | [S147](https://arxiv.org/html/2612.26114v1) |
+| Qin Zhao | 共同作者 | Yujun Shen | Correlation Is Not Agreement；arXiv:2612.26425 | [S148](https://arxiv.org/html/2612.26425v1) |
+| Qin Zhao | 共同作者 | Bo Dai | Correlation Is Not Agreement；arXiv:2612.26425 | [S148](https://arxiv.org/html/2612.26425v1) |
 
 # 待核实关系与字段
 
@@ -981,3 +1021,7 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S142 Amazon FAR Ora-BF16官方模型卡](https://huggingface.co/Amazon-FAR/Ora-BF16) | 未署发布日期；截至2026-12-17已公开 | Qwen3.5-9B基座、Apache-2.0权重；完整训练及RL代码待发布；核验2026-12-17 |
 | [S143 Cosmos-Latent-Policy arXiv](https://arxiv.org/abs/2612.23913) | 2026-12-15 v1 | 首次提交、完整作者名单、原始摘要与真机成功率；核验2026-12-17 |
 | [S144 Cosmos-Latent-Policy作者项目页](https://zyshan0929.github.io/Cosmos-Latent-Policy/) | 未署更新日；对应2026-12-15 v1 | 作者单位、Ziyu Shan NVIDIA实习期工作、Duomin Wang项目领导、五项真机各40次及π₀.₅基线；核验2026-12-17 |
+| [S145 李健雄本人科研与创业主页](https://facebear-ljx.github.io/) | 未署更新日；履历事件至2026-07 | 西安交大本科、清华博士完成与具名导师、字节Seed时期及BASAL联合创办CEO；核验2026-12-18 |
+| [S146 王志豪本人科研与职业主页](https://zh1hao.wang/) | 未署更新日；履历事件至2026-07 | 北大硕士在读、喻俊志指导、清华AIR科研实习指导、字节Seed实习及BASAL联合创办Partner；核验2026-12-18 |
+| [S147 Narcissus arXiv v1正文](https://arxiv.org/html/2612.26114v1) | 2026-12-16 v1 | 作者及项目角色、真机YAM Cat校准锚点与五个未见布局，表4及图7；核验2026-12-18 |
+| [S148 Correlation Is Not Agreement arXiv v1正文](https://arxiv.org/html/2612.26425v1) | 2026-12-16 v1 | 作者署名单位、419真机配对试验、Ego-100k判定误差与排名指标；核验2026-12-18 |
