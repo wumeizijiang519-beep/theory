@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 45,
-    "verified_relations": 221,
+    "core_profiles": 47,
+    "verified_relations": 230,
     "pending_items": 5,
-    "works": 56,
-    "source_references": 148,
-    "history_scope": "2026-12-04独立基线；截至2026-12-18，人物第69期与实验室第66期均返回12000字符且截断；行业当日无新结果，最新第71期仍为12月17日已处理批次。仅入库经一手核验的选取线索；历史、未返回及未入库内容仍待回填。"
+    "works": 59,
+    "source_references": 155,
+    "history_scope": "截至2026-12-19，人物第70期、实验室第67期、行业第72期均为新批次，返回内容各有截断；仅入库经一手核验的选取线索。未返回、未入库部分及基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -2963,6 +2963,90 @@
       "sources": [
         "S148"
       ]
+    },
+    {
+      "id": "person:max-sobol-mark",
+      "type": "person",
+      "name": "Max Sobol Mark",
+      "aliases": [
+        "Max Sobol Mark"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://maxsobolmark.com/",
+      "sources": [
+        "S149",
+        "S151"
+      ]
+    },
+    {
+      "id": "person:sreyas-venkataraman",
+      "type": "person",
+      "name": "Sreyas Venkataraman",
+      "aliases": [
+        "Sreyas Venkataraman"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://vsreyas.github.io/",
+      "sources": [
+        "S150",
+        "S151"
+      ]
+    },
+    {
+      "id": "person:aviral-kumar",
+      "type": "person",
+      "name": "Aviral Kumar",
+      "aliases": [
+        "Aviral Kumar"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S149",
+        "S150",
+        "S151"
+      ]
+    },
+    {
+      "id": "person:max-simchowitz",
+      "type": "person",
+      "name": "Max Simchowitz",
+      "aliases": [
+        "Max Simchowitz"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S150"
+      ]
+    },
+    {
+      "id": "person:nir-pechuk",
+      "type": "person",
+      "name": "Nir Pechuk",
+      "aliases": [
+        "Nir Pechuk"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S151"
+      ]
+    },
+    {
+      "id": "organization:carnegie-mellon-university",
+      "type": "organization",
+      "name": "Carnegie Mellon University",
+      "aliases": [
+        "Carnegie Mellon University"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引证据及具体关系，合并前消歧",
+      "sources": [
+        "S149",
+        "S150",
+        "S151"
+      ]
     }
   ],
   "profiles": [
@@ -3863,6 +3947,44 @@
       ],
       "checked_at": "2026-12-18",
       "first_seen": "2026-12-18",
+      "profile_status": "core"
+    },
+    {
+      "id": "max-sobol-mark",
+      "name": "Max Sobol Mark",
+      "group": "机器人学习",
+      "home": "https://maxsobolmark.com/",
+      "education": "Stanford计算机科学B.S.及M.S.，本人称在Stanford期间由Chelsea Finn指导，未分别明确本硕指导范围；CMU计算机博士在读，导师Aviral Kumar。具体起止年份未署。",
+      "academic": "机器人RL、离线到在线策略适应（研究路线归纳）；Optimist三位共同第一作者之一。",
+      "industry": "本次未独立核实企业任职起止。",
+      "sources": [
+        "S149",
+        "S151"
+      ],
+      "aliases": [
+        "Max Sobol Mark"
+      ],
+      "checked_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "profile_status": "core"
+    },
+    {
+      "id": "sreyas-venkataraman",
+      "name": "Sreyas Venkataraman",
+      "group": "机器人学习",
+      "home": "https://vsreyas.github.io/",
+      "education": "曾在IIT Kharagpur学习；CMU机器人硕士在读，导师Max Simchowitz和Aviral Kumar。具体此前学位授予年份未署。",
+      "academic": "RL、生成模型与表征学习（研究路线归纳）；此前与Aritra Hazra及Balaraman Ravindran开展研究；Optimist三位共同第一作者之一。",
+      "industry": "本次未独立核实企业任职。",
+      "sources": [
+        "S150",
+        "S151"
+      ],
+      "aliases": [
+        "Sreyas Venkataraman"
+      ],
+      "checked_at": "2026-12-19",
+      "first_seen": "2026-12-19",
       "profile_status": "core"
     }
   ],
@@ -7213,6 +7335,141 @@
       "last_verified": "2026-12-18",
       "subject_id": "person:qin-zhao-ant-zju",
       "object_id": "person:bo-dai-hku"
+    },
+    {
+      "key": "Chelsea Finn|Stanford阶段研究指导|Max Sobol Mark|Stanford本硕经历期间；本人未细分学位指导范围",
+      "subject": "Chelsea Finn",
+      "relation": "Stanford阶段研究指导",
+      "object": "Max Sobol Mark",
+      "period": "Stanford本硕经历期间；本人未细分学位指导范围",
+      "status": "verified",
+      "sources": [
+        "S149"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "subject_id": "person:chelsea-finn",
+      "object_id": "person:max-sobol-mark"
+    },
+    {
+      "key": "Aviral Kumar|博士指导|Max Sobol Mark|CMU博士在读阶段；起始年未署",
+      "subject": "Aviral Kumar",
+      "relation": "博士指导",
+      "object": "Max Sobol Mark",
+      "period": "CMU博士在读阶段；起始年未署",
+      "status": "verified",
+      "sources": [
+        "S149"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "subject_id": "person:aviral-kumar",
+      "object_id": "person:max-sobol-mark"
+    },
+    {
+      "key": "Max Simchowitz|硕士共同指导|Sreyas Venkataraman|CMU机器人硕士在读阶段",
+      "subject": "Max Simchowitz",
+      "relation": "硕士共同指导",
+      "object": "Sreyas Venkataraman",
+      "period": "CMU机器人硕士在读阶段",
+      "status": "verified",
+      "sources": [
+        "S150"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "subject_id": "person:max-simchowitz",
+      "object_id": "person:sreyas-venkataraman"
+    },
+    {
+      "key": "Aviral Kumar|硕士共同指导|Sreyas Venkataraman|CMU机器人硕士在读阶段",
+      "subject": "Aviral Kumar",
+      "relation": "硕士共同指导",
+      "object": "Sreyas Venkataraman",
+      "period": "CMU机器人硕士在读阶段",
+      "status": "verified",
+      "sources": [
+        "S150"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "subject_id": "person:aviral-kumar",
+      "object_id": "person:sreyas-venkataraman"
+    },
+    {
+      "key": "Max Sobol Mark|博士在读|Carnegie Mellon University|本人现列；起始年未署",
+      "subject": "Max Sobol Mark",
+      "relation": "博士在读",
+      "object": "Carnegie Mellon University",
+      "period": "本人现列；起始年未署",
+      "status": "verified",
+      "sources": [
+        "S149"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "subject_id": "person:max-sobol-mark",
+      "object_id": "organization:carnegie-mellon-university"
+    },
+    {
+      "key": "Sreyas Venkataraman|硕士在读|Carnegie Mellon University|本人现列；起始年未署",
+      "subject": "Sreyas Venkataraman",
+      "relation": "硕士在读",
+      "object": "Carnegie Mellon University",
+      "period": "本人现列；起始年未署",
+      "status": "verified",
+      "sources": [
+        "S150"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "subject_id": "person:sreyas-venkataraman",
+      "object_id": "organization:carnegie-mellon-university"
+    },
+    {
+      "key": "Max Sobol Mark|共同第一作者|Sreyas Venkataraman|Optimist；项目报告2026",
+      "subject": "Max Sobol Mark",
+      "relation": "共同第一作者",
+      "object": "Sreyas Venkataraman",
+      "period": "Optimist；项目报告2026",
+      "status": "verified",
+      "sources": [
+        "S151"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "subject_id": "person:max-sobol-mark",
+      "object_id": "person:sreyas-venkataraman"
+    },
+    {
+      "key": "Max Sobol Mark|共同第一作者|Nir Pechuk|Optimist；项目报告2026",
+      "subject": "Max Sobol Mark",
+      "relation": "共同第一作者",
+      "object": "Nir Pechuk",
+      "period": "Optimist；项目报告2026",
+      "status": "verified",
+      "sources": [
+        "S151"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "subject_id": "person:max-sobol-mark",
+      "object_id": "person:nir-pechuk"
+    },
+    {
+      "key": "Sreyas Venkataraman|共同第一作者|Nir Pechuk|Optimist；项目报告2026",
+      "subject": "Sreyas Venkataraman",
+      "relation": "共同第一作者",
+      "object": "Nir Pechuk",
+      "period": "Optimist；项目报告2026",
+      "status": "verified",
+      "sources": [
+        "S151"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "subject_id": "person:sreyas-venkataraman",
+      "object_id": "person:nir-pechuk"
     }
   ],
   "pending": [
@@ -8655,6 +8912,79 @@
       ],
       "first_seen": "2026-12-18",
       "last_verified": "2026-12-18"
+    },
+    {
+      "id": "project:optimist",
+      "title": "Optimist: An Open-Source Model for Controlling Any Robot, Zero-Shot",
+      "first_published": "2026-12（项目页仅署2026；确切发布日期待核）",
+      "kind": "recent",
+      "venue": "作者项目报告（Draft）及公开代码、受许可约束权重；非同行评审论文",
+      "authors_focus": [
+        "Max Sobol Mark",
+        "Sreyas Venkataraman",
+        "Nir Pechuk",
+        "Alan Wei",
+        "Anthony Liang",
+        "Aviral Kumar"
+      ],
+      "affiliation_scope": "CMU、Toyota Research Institute；前三位共同一作",
+      "summary": "14B LTX-2.5视频基座，显式预测未来再由动作专家及价值专家输出控制与任务进度估计；约3万小时训练数据。",
+      "protocol": "作者代码库报告五个留出配置；双臂xArm折T恤70%、打包45%，Dream-1两项均0%；未在本次独立核实每项试验次数，不外推至任意机器人。权重须接受LTX-2.x许可，非无限制商用。",
+      "sources": [
+        "S151",
+        "S152",
+        "S153"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "arxiv:2612.29375",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "first_published": "2026-12-17",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Elie Aljalbout",
+        "Moritz Reuss",
+        "Alperen Degirmenci",
+        "Jenai Xuning Yang",
+        "Yashraj Narang",
+        "Fabio Ramos"
+      ],
+      "affiliation_scope": "按原始论文作者列表",
+      "summary": "受控拆分视频预训练、联合视频损失、动作条件依赖未来预测三因素；比较结构、视觉压缩、历史条件等。",
+      "protocol": "超过200个策略、300万次闭环评测；DROID训练、RoboLab评测中去视频损失38%→3%，LIBERO变化小。1.3B模型RoboLab 49.9%、MolmoSpaces 53.6%。原始提交UTC 12-17 18:47，北京时间12-18；非当天发表。",
+      "sources": [
+        "S154"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "arxiv:2612.29342",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "first_published": "2026-12-17",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Hao Chen",
+        "Guodong Lv",
+        "Kewei Zhang",
+        "Wenbo Huang",
+        "Yintianrun Zhang",
+        "Daquan Zhou"
+      ],
+      "affiliation_scope": "北京大学；Daquan Zhou通讯作者，非据此推断导师",
+      "summary": "冻结视觉特征上的滚动多时域潜在世界模型，单次流匹配去噪与异步逆动力学。",
+      "protocol": "0.63B异步模型单RTX4090、TensorRT FP8及去重优化：30Hz单步执行、端到端请求延迟P50 7.5ms/P95 8.7ms；69次真机试验跨三任务。另一个完整历史配置在MIKASA隐藏线索任务66.4%对MME-VLA 21.0%，不是同一部署配置。首次提交UTC 12-17，北京时间12-18。",
+      "sources": [
+        "S155"
+      ],
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19"
     }
   ],
   "sources": [
@@ -9989,6 +10319,69 @@
       "evidence": "作者署名单位、419真机配对试验、Ego-100k判定误差与排名指标",
       "checked_at": "2026-12-18",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S149",
+      "title": "Max Sobol Mark 本人主页",
+      "url": "https://maxsobolmark.com/",
+      "published": "未署更新日",
+      "evidence": "Stanford本硕、Chelsea Finn指导（未细分两阶段）、CMU博士在读及Aviral Kumar指导",
+      "checked_at": "2026-12-19",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S150",
+      "title": "Sreyas Venkataraman 本人主页",
+      "url": "https://vsreyas.github.io/",
+      "published": "未署更新日",
+      "evidence": "IIT Kharagpur学习经历、CMU机器人硕士在读及两位导师；历史合作",
+      "checked_at": "2026-12-19",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S151",
+      "title": "Optimist 作者项目报告",
+      "url": "https://maxsobolmark.com/optimist/",
+      "published": "2026；页面标Draft，无精确日期",
+      "evidence": "三位共同第一作者、CMU/TRI署名、视频—动作—价值模型和训练数据",
+      "checked_at": "2026-12-19",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S152",
+      "title": "Optimist 官方代码库",
+      "url": "https://github.com/MaxSobolMark/Optimist",
+      "published": "未署README发布日期",
+      "evidence": "五个留出配置、xArm折衣/打包结果及公开代码",
+      "checked_at": "2026-12-19",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S153",
+      "title": "Optimist 官方权重模型卡",
+      "url": "https://huggingface.co/CMU-AIRe/Optimist",
+      "published": "未署模型卡更新日",
+      "evidence": "权重可见但须接受LTX-2.x许可条款；商用限制及测试硬件",
+      "checked_at": "2026-12-19",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S154",
+      "title": "WAMology arXiv v1",
+      "url": "https://arxiv.org/abs/2612.29375",
+      "published": "2026-12-17 UTC；北京时间12-18",
+      "evidence": "作者、200余策略、300余万次闭环评测及视频损失消融",
+      "checked_at": "2026-12-19",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S155",
+      "title": "SwiftWAM arXiv v1正文",
+      "url": "https://arxiv.org/html/2612.29342v1",
+      "published": "2026-12-17 UTC；北京时间12-18",
+      "evidence": "作者、通信作者、单卡部署及独立记忆实验协议",
+      "checked_at": "2026-12-19",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -10157,6 +10550,16 @@
       "new_works": 2,
       "new_sources": 4,
       "description": "历史补录李健雄、王志豪及BASAL创业链；新录入12月16日Narcissus、Correlation Is Not Agreement两篇预印本。区分清华AIR科研实习指导与北大学位指导，论文共著不推断导师；两项实验的指标和协议分别记录。 截至2026-12-18，人物第69期与实验室第66期均返回12000字符且截断；行业当日无新结果，最新第71期仍为12月17日已处理批次。仅入库经一手核验的选取线索；历史、未返回及未入库内容仍待回填。"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 9,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 7,
+      "description": "历史补录Max Sobol Mark与Sreyas Venkataraman；新增Optimist、WAMology、SwiftWAM。Optimist原始署名为三位共同第一作者而非两位；Stanford阶段指导不拆成未经证实的本硕两条；权重须接受LTX-2.x许可。 截至2026-12-19，人物第70期、实验室第67期、行业第72期均为新批次，返回内容各有截断；仅入库经一手核验的选取线索。未返回、未入库部分及基线前历史待回填。"
     }
   ]
 }
