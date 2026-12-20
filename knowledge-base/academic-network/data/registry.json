@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 47,
-    "verified_relations": 230,
+    "core_profiles": 48,
+    "verified_relations": 239,
     "pending_items": 5,
-    "works": 59,
-    "source_references": 155,
-    "history_scope": "截至2026-12-19，人物第70期、实验室第67期、行业第72期均为新批次，返回内容各有截断；仅入库经一手核验的选取线索。未返回、未入库部分及基线前历史待回填。"
+    "works": 62,
+    "source_references": 160,
+    "history_scope": "截至2026-12-20，人物第71期、实验室第68期、行业第73期均为新批次，返回内容均截断；仅核验选取线索。WAMology、SwiftWAM已入库，不重复计数；未返回及未入库部分和基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -2975,7 +2975,8 @@
       "identity_url": "https://maxsobolmark.com/",
       "sources": [
         "S149",
-        "S151"
+        "S151",
+        "S160"
       ]
     },
     {
@@ -3046,6 +3047,114 @@
         "S149",
         "S150",
         "S151"
+      ]
+    },
+    {
+      "id": "person:jiaqi-liang-pku",
+      "type": "person",
+      "name": "梁嘉琦 Jiaqi Liang",
+      "aliases": [
+        "Jiaqi Liang",
+        "梁嘉琦"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://screatorx.github.io/SCreatorX/",
+      "sources": [
+        "S156",
+        "S157"
+      ]
+    },
+    {
+      "id": "person:hao-dong-pku",
+      "type": "person",
+      "name": "董豪 Hao Dong",
+      "aliases": [
+        "Hao Dong",
+        "董豪"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系，合并前消歧",
+      "sources": [
+        "S156"
+      ]
+    },
+    {
+      "id": "person:ruihai-wu",
+      "type": "person",
+      "name": "Ruihai Wu",
+      "aliases": [
+        "Ruihai Wu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系，合并前消歧",
+      "sources": [
+        "S156",
+        "S157"
+      ]
+    },
+    {
+      "id": "person:guanqi-he",
+      "type": "person",
+      "name": "Guanqi He",
+      "aliases": [
+        "Guanqi He"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系，合并前消歧",
+      "sources": [
+        "S156"
+      ]
+    },
+    {
+      "id": "organization:pku-agibot-lab",
+      "type": "organization",
+      "name": "PKU-Agibot Lab",
+      "aliases": [
+        "PKU-Agibot Lab"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系，合并前消歧",
+      "sources": [
+        "S156"
+      ]
+    },
+    {
+      "id": "organization:lightwheel",
+      "type": "organization",
+      "name": "Lightwheel",
+      "aliases": [
+        "Lightwheel"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系，合并前消歧",
+      "sources": [
+        "S156"
+      ]
+    },
+    {
+      "id": "organization:wuji-tech",
+      "type": "organization",
+      "name": "WUJI TECH",
+      "aliases": [
+        "WUJI TECH"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系，合并前消歧",
+      "sources": [
+        "S156"
+      ]
+    },
+    {
+      "id": "person:feng-jiang-web-vla",
+      "type": "person",
+      "name": "Feng Jiang",
+      "aliases": [
+        "Feng Jiang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系，合并前消歧",
+      "sources": [
+        "S157"
       ]
     }
   ],
@@ -3959,12 +4068,13 @@
       "industry": "本次未独立核实企业任职起止。",
       "sources": [
         "S149",
-        "S151"
+        "S151",
+        "S160"
       ],
       "aliases": [
         "Max Sobol Mark"
       ],
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "first_seen": "2026-12-19",
       "profile_status": "core"
     },
@@ -3985,6 +4095,26 @@
       ],
       "checked_at": "2026-12-19",
       "first_seen": "2026-12-19",
+      "profile_status": "core"
+    },
+    {
+      "id": "jiaqi-liang-pku",
+      "name": "梁嘉琦 Jiaqi Liang",
+      "group": "国内团队",
+      "home": "https://screatorx.github.io/SCreatorX/",
+      "education": "吉林大学计算机科学与技术本科（2020-09至2024-07）；北大人工智能硕士在读（2024-09起，预计2027-06）；PKU-Agibot Lab期间由董豪与Ruihai Wu科研指导，不据此确认正式学位导师。",
+      "academic": "PKU-Agibot Lab学生研究员（2024-09至2025-12）；WAM、人类视频预训练与可泛化操作（研究路线归纳）；Web-VLA共同作者。",
+      "industry": "Lightwheel研究实习2026-01至05，Ruihai Wu指导；WUJI TECH研究实习2026-05至11，Guanqi He指导，均按个人主页明确结束月记历史实习。",
+      "sources": [
+        "S156",
+        "S157"
+      ],
+      "aliases": [
+        "Jiaqi Liang",
+        "梁嘉琦"
+      ],
+      "checked_at": "2026-12-20",
+      "first_seen": "2026-12-20",
       "profile_status": "core"
     }
   ],
@@ -7359,10 +7489,11 @@
       "period": "CMU博士在读阶段；起始年未署",
       "status": "verified",
       "sources": [
-        "S149"
+        "S149",
+        "S160"
       ],
       "first_seen": "2026-12-19",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "subject_id": "person:aviral-kumar",
       "object_id": "person:max-sobol-mark"
     },
@@ -7404,10 +7535,11 @@
       "period": "本人现列；起始年未署",
       "status": "verified",
       "sources": [
-        "S149"
+        "S149",
+        "S160"
       ],
       "first_seen": "2026-12-19",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "subject_id": "person:max-sobol-mark",
       "object_id": "organization:carnegie-mellon-university"
     },
@@ -7470,6 +7602,141 @@
       "last_verified": "2026-12-19",
       "subject_id": "person:sreyas-venkataraman",
       "object_id": "person:nir-pechuk"
+    },
+    {
+      "key": "董豪 Hao Dong|硕士阶段科研指导|梁嘉琦 Jiaqi Liang|PKU-Agibot Lab；2024-09至2025-12；非已确认学位导师",
+      "subject": "董豪 Hao Dong",
+      "relation": "硕士阶段科研指导",
+      "object": "梁嘉琦 Jiaqi Liang",
+      "period": "PKU-Agibot Lab；2024-09至2025-12；非已确认学位导师",
+      "status": "verified",
+      "sources": [
+        "S156"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "subject_id": "person:hao-dong-pku",
+      "object_id": "person:jiaqi-liang-pku"
+    },
+    {
+      "key": "Ruihai Wu|硕士阶段科研指导|梁嘉琦 Jiaqi Liang|PKU-Agibot Lab；2024-09至2025-12",
+      "subject": "Ruihai Wu",
+      "relation": "硕士阶段科研指导",
+      "object": "梁嘉琦 Jiaqi Liang",
+      "period": "PKU-Agibot Lab；2024-09至2025-12",
+      "status": "verified",
+      "sources": [
+        "S156"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "subject_id": "person:ruihai-wu",
+      "object_id": "person:jiaqi-liang-pku"
+    },
+    {
+      "key": "Ruihai Wu|企业实习指导|梁嘉琦 Jiaqi Liang|Lightwheel；2026-01至05",
+      "subject": "Ruihai Wu",
+      "relation": "企业实习指导",
+      "object": "梁嘉琦 Jiaqi Liang",
+      "period": "Lightwheel；2026-01至05",
+      "status": "verified",
+      "sources": [
+        "S156"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "subject_id": "person:ruihai-wu",
+      "object_id": "person:jiaqi-liang-pku"
+    },
+    {
+      "key": "Guanqi He|企业实习指导|梁嘉琦 Jiaqi Liang|WUJI TECH；2026-05至11",
+      "subject": "Guanqi He",
+      "relation": "企业实习指导",
+      "object": "梁嘉琦 Jiaqi Liang",
+      "period": "WUJI TECH；2026-05至11",
+      "status": "verified",
+      "sources": [
+        "S156"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "subject_id": "person:guanqi-he",
+      "object_id": "person:jiaqi-liang-pku"
+    },
+    {
+      "key": "梁嘉琦 Jiaqi Liang|学生研究员|PKU-Agibot Lab|2024-09至2025-12",
+      "subject": "梁嘉琦 Jiaqi Liang",
+      "relation": "学生研究员",
+      "object": "PKU-Agibot Lab",
+      "period": "2024-09至2025-12",
+      "status": "verified",
+      "sources": [
+        "S156"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "subject_id": "person:jiaqi-liang-pku",
+      "object_id": "organization:pku-agibot-lab"
+    },
+    {
+      "key": "梁嘉琦 Jiaqi Liang|历史研究实习|Lightwheel|2026-01至05",
+      "subject": "梁嘉琦 Jiaqi Liang",
+      "relation": "历史研究实习",
+      "object": "Lightwheel",
+      "period": "2026-01至05",
+      "status": "verified",
+      "sources": [
+        "S156"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "subject_id": "person:jiaqi-liang-pku",
+      "object_id": "organization:lightwheel"
+    },
+    {
+      "key": "梁嘉琦 Jiaqi Liang|历史研究实习|WUJI TECH|2026-05至11",
+      "subject": "梁嘉琦 Jiaqi Liang",
+      "relation": "历史研究实习",
+      "object": "WUJI TECH",
+      "period": "2026-05至11",
+      "status": "verified",
+      "sources": [
+        "S156"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "subject_id": "person:jiaqi-liang-pku",
+      "object_id": "organization:wuji-tech"
+    },
+    {
+      "key": "梁嘉琦 Jiaqi Liang|共同作者|Feng Jiang|Web-VLA；2026-12-16预印本",
+      "subject": "梁嘉琦 Jiaqi Liang",
+      "relation": "共同作者",
+      "object": "Feng Jiang",
+      "period": "Web-VLA；2026-12-16预印本",
+      "status": "verified",
+      "sources": [
+        "S157"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "subject_id": "person:jiaqi-liang-pku",
+      "object_id": "person:feng-jiang-web-vla"
+    },
+    {
+      "key": "梁嘉琦 Jiaqi Liang|共同作者|Ruihai Wu|Web-VLA；2026-12-16预印本",
+      "subject": "梁嘉琦 Jiaqi Liang",
+      "relation": "共同作者",
+      "object": "Ruihai Wu",
+      "period": "Web-VLA；2026-12-16预印本",
+      "status": "verified",
+      "sources": [
+        "S157"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "subject_id": "person:jiaqi-liang-pku",
+      "object_id": "person:ruihai-wu"
     }
   ],
   "pending": [
@@ -8985,6 +9252,69 @@
       ],
       "first_seen": "2026-12-19",
       "last_verified": "2026-12-19"
+    },
+    {
+      "id": "arxiv:2612.25745",
+      "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+      "first_published": "2026-12-16",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Feng Jiang",
+        "Jiaqi Liang",
+        "Ruihai Wu"
+      ],
+      "affiliation_scope": "按原始作者列表确认共著，不推断学位指导",
+      "summary": "自动筛选互联网视频并估计三维手部运动，统一动作空间预训练、异构数据中训练及下游递归适应。",
+      "protocol": "摘要报告从150万小时原始视频筛出8.5万小时带动作监督数据；RoboTwin 2.0 C2R平均76.22%；未独立核验详细对照预算。",
+      "sources": [
+        "S157"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "arxiv:2612.25287",
+      "title": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents",
+      "first_published": "2026-12-15",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "RUABench Team",
+        "Chao Yu",
+        "Jianfei Yang"
+      ],
+      "affiliation_scope": "正文集体署名；arXiv元数据列个人作者；不据此推断指导或领导关系",
+      "summary": "让物理仿真时间与模型推理墙时联动，比较离线到实时四种时钟模式，揭示延迟对动作执行的影响。",
+      "protocol": "73种动态任务配置、四类机器人本体；更高推理预算在宽松时钟下有效，但实时收益显著收窄。主评测为仿真，不将结果归为Skydive性能。",
+      "sources": [
+        "S158"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "arxiv:2612.28275",
+      "title": "SuperServo: How Can Precise System 0 Empower System 2 for Robotics?",
+      "first_published": "2026-12-17",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Jindou Jia",
+        "Tuo An",
+        "Jianfei Yang"
+      ],
+      "affiliation_scope": "原始摘要作者；机构与导师关系本次不推断",
+      "summary": "模型生成可修订的三维路径点，高频低层控制器跟踪并补偿扰动。",
+      "protocol": "摘要报告仿真插座放置较方向控制耗时降低75%；10N侧向扰动下同轨迹RMS误差较计算力矩控制下降94%。500Hz是底层反馈频率，不是模型推理频率；非真机实验。",
+      "sources": [
+        "S159"
+      ],
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20"
     }
   ],
   "sources": [
@@ -10382,6 +10712,51 @@
       "evidence": "作者、通信作者、单卡部署及独立记忆实验协议",
       "checked_at": "2026-12-19",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S156",
+      "title": "梁嘉琦本人主页",
+      "url": "https://screatorx.github.io/SCreatorX/",
+      "published": "未署页面更新日；动态栏至2026-12",
+      "evidence": "本科学位、硕士在读、具名研究指导及Lightwheel/WUJI TECH实习起止",
+      "checked_at": "2026-12-20",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S157",
+      "title": "Web-VLA arXiv v1摘要与作者",
+      "url": "https://arxiv.org/abs/2612.25745",
+      "published": "2026-12-16 UTC",
+      "evidence": "作者、数据筛选、三阶段训练及RoboTwin C2R结果",
+      "checked_at": "2026-12-20",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S158",
+      "title": "RUABench arXiv v1正文",
+      "url": "https://arxiv.org/html/2612.25287v1",
+      "published": "2026-12-15 UTC；北京时间12-16",
+      "evidence": "集体署名、73种配置、实时评测与推理预算消融",
+      "checked_at": "2026-12-20",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S159",
+      "title": "SuperServo arXiv v1摘要与作者",
+      "url": "https://arxiv.org/abs/2612.28275",
+      "published": "2026-12-17 UTC",
+      "evidence": "作者、500Hz底层跟踪、仿真比较与扰动实验",
+      "checked_at": "2026-12-20",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S160",
+      "title": "CMU CSD Max Sobol Mark 官方档案",
+      "url": "https://csd.cs.cmu.edu/people/doctoral-student/max-sobol-mark",
+      "published": "未署更新日",
+      "evidence": "博士研究助理、论文导师Aviral Kumar；补证既有关系",
+      "checked_at": "2026-12-20",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -10560,6 +10935,16 @@
       "new_works": 3,
       "new_sources": 7,
       "description": "历史补录Max Sobol Mark与Sreyas Venkataraman；新增Optimist、WAMology、SwiftWAM。Optimist原始署名为三位共同第一作者而非两位；Stanford阶段指导不拆成未经证实的本硕两条；权重须接受LTX-2.x许可。 截至2026-12-19，人物第70期、实验室第67期、行业第72期均为新批次，返回内容各有截断；仅入库经一手核验的选取线索。未返回、未入库部分及基线前历史待回填。"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "daily_increment",
+      "new_core_profiles": 1,
+      "new_verified_relations": 9,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 5,
+      "description": "历史补录梁嘉琦科研指导及两段已结束实习；新增Web-VLA、RUABench、SuperServo三项预印本；CMU官方补证Max博士指导，不重复计算关系。 截至2026-12-20，人物第71期、实验室第68期、行业第73期均为新批次，返回内容均截断；仅核验选取线索。WAMology、SwiftWAM已入库，不重复计数；未返回及未入库部分和基线前历史待回填。"
     }
   ]
 }
