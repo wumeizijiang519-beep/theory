@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **47份核心人物档案、230条已证实关系、5项待核实记录、59项研究成果索引**。其中18项为历史代表成果或补录，41项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入47份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **48份核心人物档案、239条已证实关系、5项待核实记录、62项研究成果索引**。其中18项为历史代表成果或补录，44项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入48份完整人物档案。
 
 # 最近更新
+
+**2026年12月20日 增量核验**
+
+- 历史补录梁嘉琦科研指导及两段已结束实习；新增Web-VLA、RUABench、SuperServo三项预印本；CMU官方补证Max博士指导，不重复计算关系。
+- 新增1份核心档案、9条已证实关系、3项成果、5份来源；原5项待核实不变。
+- 截至2026-12-20，人物第71期、实验室第68期、行业第73期均为新批次，返回内容均截断；仅核验选取线索。WAMology、SwiftWAM已入库，不重复计数；未返回及未入库部分和基线前历史待回填。
 
 **2026年12月19日 增量核验**
 
@@ -115,15 +121,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-19 第70期，截断部分 | Max Sobol Mark、Sreyas Venkataraman、Optimist |
-| 具身智能核心实验室每日介绍 | 2026-12-19 第67期，截断部分 | WAMology、SwiftWAM |
-| 国内外具身智能行业情报汇总 | 2026-12-19 第72期，截断部分 | 本次未选取额外独立新增；其余线索留待核验 |
+| 具身智能领域人物工作经历介绍 | 2026-12-20 第71期，截断部分 | 梁嘉琦、Web-VLA |
+| 具身智能核心实验室每日介绍 | 2026-12-20 第68期，截断部分 | RUABench、SuperServo |
+| 国内外具身智能行业情报汇总 | 2026-12-20 第73期，截断部分 | WAMology与SwiftWAM已入库；其余待核验 |
 
-**历史覆盖范围：** 截至2026-12-19，人物第70期、实验室第67期、行业第72期均为新批次，返回内容各有截断；仅入库经一手核验的选取线索。未返回、未入库部分及基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
+**历史覆盖范围：** 截至2026-12-20，人物第71期、实验室第68期、行业第73期均为新批次，返回内容均截断；仅核验选取线索。WAMology、SwiftWAM已入库，不重复计数；未返回及未入库部分和基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–18日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–20日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -152,7 +158,7 @@
 | Ying Yuan | 清华姚班计算机工学本科2024-06毕业；CMU机器人博士在读，导师David Held；本科三年级于UCSD研究实习，由Xiaolong Wang指导，曾与Yi Wu开展研究合作。CMU 2026-12列硕士论文，独立硕士学位授予未核实。 | CMU Robotics Institute；灵巧操作、强化学习与模仿学习；研究抓取预训练与力反馈示教。 | 2026-06开始Amazon FAR实习；结束时间未公开，不认定仍在职。 | [S130](https://yingyuan0414.github.io/) [S131](https://publications.ri.cmu.edu/learning-dexterous-manipulation-from-grasp-priors-and-force-aware-demonstrations) |
 | Chenhao Li | 同济机械工程本科2015–2020；ETH Robotics, Systems and Control硕士2020–2023；2023-11起ETH AI Center博士在读，Marco Hutter与Andreas Krause共同指导；ETH官方列博士项目学生。 | 机器人学习、全身控制、世界模型与在线RL；2023-01至08访问MIT，与Sangbae Kim开展研究；2022-04至12在MPI智能系统研究所与Georg Martius开展研究。 | Google DeepMind Student Researcher 2026-04至09；新版主页列Gemini Robotics与Nicolas Heess研究合作，旧经历页仍写Present，按明确结束月记历史实习。 | [S132](https://breadli428.github.io/) [S133](https://mavt.ethz.ch/people/person-detail.MjgwMDcx.TGlzdC81NTksLTE3MDY5NzgwMTc%3D.html) [S137](https://breadli428.github.io/experience/) |
 | Itamar Mishani | Tel Aviv University硕士阶段在TAU Robotics Lab与Avishai Sintov开展研究，未独立核实学位授予；CMU Robotics Institute博士候选人，导师Maxim Likhachev。 | 多机械臂操作、搜索与学习型规划、技能组合（研究方向归纳）；Fast-MOSAIC与Lazy-MOSAIC在本人主页列审稿中。 | 未取得企业任职的一手证据。 | [S129](https://arxiv.org/html/2612.17692v1) [S139](https://imishani.github.io/) |
-| Max Sobol Mark | Stanford计算机科学B.S.及M.S.，本人称在Stanford期间由Chelsea Finn指导，未分别明确本硕指导范围；CMU计算机博士在读，导师Aviral Kumar。具体起止年份未署。 | 机器人RL、离线到在线策略适应（研究路线归纳）；Optimist三位共同第一作者之一。 | 本次未独立核实企业任职起止。 | [S149](https://maxsobolmark.com/) [S151](https://maxsobolmark.com/optimist/) |
+| Max Sobol Mark | Stanford计算机科学B.S.及M.S.，本人称在Stanford期间由Chelsea Finn指导，未分别明确本硕指导范围；CMU计算机博士在读，导师Aviral Kumar。具体起止年份未署。 | 机器人RL、离线到在线策略适应（研究路线归纳）；Optimist三位共同第一作者之一。 | 本次未独立核实企业任职起止。 | [S149](https://maxsobolmark.com/) [S151](https://maxsobolmark.com/optimist/) [S160](https://csd.cs.cmu.edu/people/doctoral-student/max-sobol-mark) |
 | Sreyas Venkataraman | 曾在IIT Kharagpur学习；CMU机器人硕士在读，导师Max Simchowitz和Aviral Kumar。具体此前学位授予年份未署。 | RL、生成模型与表征学习（研究路线归纳）；此前与Aritra Hazra及Balaraman Ravindran开展研究；Optimist三位共同第一作者之一。 | 本次未独立核实企业任职。 | [S150](https://vsreyas.github.io/) [S151](https://maxsobolmark.com/optimist/) |
 
 ## 视觉与操作
@@ -186,6 +192,7 @@
 | Pengwei Zhang 张鹏伟 | 北京交通大学自动化学士；中科院自动化所博士在读，导师程龙（Long Cheng）；中关村学院联合培养，与Ce Hao开展研究，不认定为正式联合导师。学位年份未公开。 | CASIA；接触丰富操作、视觉触觉学习、力觉模仿与精密装配（研究方向归纳）；FINEST第一作者。 | 未取得企业任职的一手证据。 | [S68](https://arxiv.org/html/2612.04960v1) [S138](https://awilekong.github.io/) |
 | 李健雄 Jianxiong Li | 西安交大机械工程学院本科2021；本人称2026-07完成清华AIR博士，导师詹先元、张亚勤。 | 具身智能、数据高效预训练及RL后训练（研究路线归纳）。 | 字节Seed Robotics Top Seed 2025-12至2026-07，和Xiao Ma合作；2026-07联合创办BASAL Intelligence并任CEO（本人履历）。 | [S145](https://facebear-ljx.github.io/) |
 | 王志豪 Zhihao Wang | 哈工大智能车辆工程本科；北大先进制造与机器人学院硕士在读，导师喻俊志；清华AIR科研实习期间由詹先元指导（非学位导师）。 | 可规模化机器人学习、世界模型及价值模型（研究路线归纳）。清华AIR-DREAM Lab科研实习自2024-06（本人主页）。 | 字节Seed Robotics科研实习2026-01至07；自2026-07列BASAL Intelligence联合创始人及Partner（本人履历）。 | [S146](https://zh1hao.wang/) |
+| 梁嘉琦 Jiaqi Liang | 吉林大学计算机科学与技术本科（2020-09至2024-07）；北大人工智能硕士在读（2024-09起，预计2027-06）；PKU-Agibot Lab期间由董豪与Ruihai Wu科研指导，不据此确认正式学位导师。 | PKU-Agibot Lab学生研究员（2024-09至2025-12）；WAM、人类视频预训练与可泛化操作（研究路线归纳）；Web-VLA共同作者。 | Lightwheel研究实习2026-01至05，Ruihai Wu指导；WUJI TECH研究实习2026-05至11，Guanqi He指导，均按个人主页明确结束月记历史实习。 | [S156](https://screatorx.github.io/SCreatorX/) [S157](https://arxiv.org/abs/2612.25745) |
 
 # 关系图谱
 
@@ -526,6 +533,21 @@ graph TD
 
 证据：[S149](https://maxsobolmark.com/) [S150](https://vsreyas.github.io/) [S151](https://maxsobolmark.com/optimist/)；只记录本人明确的指导范围与具体作品共著。
 
+## 北大—Lightwheel—WUJI TECH：科研指导与WAM
+
+```mermaid
+graph TD
+  D[董豪] -->|硕士阶段科研指导| J[梁嘉琦]
+  R[Ruihai Wu] -->|硕士阶段科研指导| J
+  R -->|Lightwheel实习指导| J
+  H[Guanqi He] -->|WUJI TECH实习指导| J
+  J -->|历史实习| L[Lightwheel]
+  J -->|历史实习| W[WUJI TECH]
+  J ---|Web-VLA共著| F[Feng Jiang]
+```
+
+科研指导不等于正式学位导师；两段企业实习均有明确结束月。 [S156](https://screatorx.github.io/SCreatorX/) [S157](https://arxiv.org/abs/2612.25745)
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -557,6 +579,7 @@ graph TD
 | 动作原生预训练、统一自回归动作与视频先验蒸馏（分析） | Physical Intelligence、Amazon FAR、NVIDIA/NTU/北大 | π₁将动作纳入多模态训练；Ora统一推理和动作序列；Cosmos-Latent-Policy复用视频先验而移除生成器，体现三条可独立检验路线。[S140](https://www.pi.website/blog/pi1) [S141](https://github.com/amazon-far/Ora) [S144](https://zyshan0929.github.io/Cosmos-Latent-Policy/) |
 | 数据高效机器人预训练与RL后训练（分析） | 清华AIR—字节Seed—BASAL | 两名研究者从学术训练与企业研究走向创业；共享研究方向不等于共同导师或资本关系。 [S145](https://facebear-ljx.github.io/) [S146](https://zh1hao.wang/) |
 | 世界模型显式推理、机制消融及轻量部署（分析） | CMU/TRI、WAMology作者团队、北京大学 | Optimist将预测用于推理时控制；WAMology隔离关键设计因素；SwiftWAM测试潜在预测的实时部署。不同实验协议不能直接排序。 [S151](https://maxsobolmark.com/optimist/) [S154](https://arxiv.org/abs/2612.29375) [S155](https://arxiv.org/html/2612.29342v1) |
+| 互联网视频预训练与实时RUA（分析） | Web-VLA、RUABench、SuperServo | 互联网数据扩展监督；实时基准与高频控制分别揭示延迟和执行精度问题。 [S157](https://arxiv.org/abs/2612.25745) [S158](https://arxiv.org/html/2612.25287v1) [S159](https://arxiv.org/abs/2612.28275) |
 
 # 研究成果索引
 
@@ -605,6 +628,9 @@ graph TD
 | Optimist: An Open-Source Model for Controlling Any Robot, Zero-Shot；2026-12（项目页仅署2026；确切发布日期待核）；作者项目报告（Draft）及公开代码、受许可约束权重；非同行评审论文 | CMU、Toyota Research Institute；前三位共同一作；Max Sobol Mark、Sreyas Venkataraman、Nir Pechuk、Alan Wei、Anthony Liang、Aviral Kumar | 14B LTX-2.5视频基座，显式预测未来再由动作专家及价值专家输出控制与任务进度估计；约3万小时训练数据。 作者代码库报告五个留出配置；双臂xArm折T恤70%、打包45%，Dream-1两项均0%；未在本次独立核实每项试验次数，不外推至任意机器人。权重须接受LTX-2.x许可，非无限制商用。 | [S151](https://maxsobolmark.com/optimist/) [S152](https://github.com/MaxSobolMark/Optimist) [S153](https://huggingface.co/CMU-AIRe/Optimist) |
 | WAMology: What Matters in World Action Modeling；2026-12-17；arXiv预印本 | 按原始论文作者列表；Elie Aljalbout、Moritz Reuss、Alperen Degirmenci、Jenai Xuning Yang、Yashraj Narang、Fabio Ramos | 受控拆分视频预训练、联合视频损失、动作条件依赖未来预测三因素；比较结构、视觉压缩、历史条件等。 超过200个策略、300万次闭环评测；DROID训练、RoboLab评测中去视频损失38%→3%，LIBERO变化小。1.3B模型RoboLab 49.9%、MolmoSpaces 53.6%。原始提交UTC 12-17 18:47，北京时间12-18；非当天发表。 | [S154](https://arxiv.org/abs/2612.29375) |
 | SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation；2026-12-17；arXiv预印本 | 北京大学；Daquan Zhou通讯作者，非据此推断导师；Hao Chen、Guodong Lv、Kewei Zhang、Wenbo Huang、Yintianrun Zhang、Daquan Zhou | 冻结视觉特征上的滚动多时域潜在世界模型，单次流匹配去噪与异步逆动力学。 0.63B异步模型单RTX4090、TensorRT FP8及去重优化：30Hz单步执行、端到端请求延迟P50 7.5ms/P95 8.7ms；69次真机试验跨三任务。另一个完整历史配置在MIKASA隐藏线索任务66.4%对MME-VLA 21.0%，不是同一部署配置。首次提交UTC 12-17，北京时间12-18。 | [S155](https://arxiv.org/html/2612.29342v1) |
+| Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos；2026-12-16；arXiv预印本 | 按原始作者列表确认共著，不推断学位指导；Feng Jiang、Jiaqi Liang、Ruihai Wu | 自动筛选互联网视频并估计三维手部运动，统一动作空间预训练、异构数据中训练及下游递归适应。 摘要报告从150万小时原始视频筛出8.5万小时带动作监督数据；RoboTwin 2.0 C2R平均76.22%；未独立核验详细对照预算。 | [S157](https://arxiv.org/abs/2612.25745) |
+| RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents；2026-12-15；arXiv预印本 | 正文集体署名；arXiv元数据列个人作者；不据此推断指导或领导关系；RUABench Team、Chao Yu、Jianfei Yang | 让物理仿真时间与模型推理墙时联动，比较离线到实时四种时钟模式，揭示延迟对动作执行的影响。 73种动态任务配置、四类机器人本体；更高推理预算在宽松时钟下有效，但实时收益显著收窄。主评测为仿真，不将结果归为Skydive性能。 | [S158](https://arxiv.org/html/2612.25287v1) |
+| SuperServo: How Can Precise System 0 Empower System 2 for Robotics?；2026-12-17；arXiv预印本 | 原始摘要作者；机构与导师关系本次不推断；Jindou Jia、Tuo An、Jianfei Yang | 模型生成可修订的三维路径点，高频低层控制器跟踪并补偿扰动。 摘要报告仿真插座放置较方向控制耗时降低75%；10N侧向扰动下同轨迹RMS误差较计算力矩控制下降94%。500Hz是底层反馈频率，不是模型推理频率；非真机实验。 | [S159](https://arxiv.org/abs/2612.28275) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -734,9 +760,13 @@ graph TD
 | 喻俊志 Junzhi Yu | 硕士指导 | 王志豪 Zhihao Wang | 北大硕士在读；本人主页 | [S146](https://zh1hao.wang/) |
 | 詹先元 Xianyuan Zhan | 科研实习指导 | 王志豪 Zhihao Wang | 清华AIR自2024-06；非学位导师 | [S146](https://zh1hao.wang/) |
 | Chelsea Finn | Stanford阶段研究指导 | Max Sobol Mark | Stanford本硕经历期间；本人未细分学位指导范围 | [S149](https://maxsobolmark.com/) |
-| Aviral Kumar | 博士指导 | Max Sobol Mark | CMU博士在读阶段；起始年未署 | [S149](https://maxsobolmark.com/) |
+| Aviral Kumar | 博士指导 | Max Sobol Mark | CMU博士在读阶段；起始年未署 | [S149](https://maxsobolmark.com/) [S160](https://csd.cs.cmu.edu/people/doctoral-student/max-sobol-mark) |
 | Max Simchowitz | 硕士共同指导 | Sreyas Venkataraman | CMU机器人硕士在读阶段 | [S150](https://vsreyas.github.io/) |
 | Aviral Kumar | 硕士共同指导 | Sreyas Venkataraman | CMU机器人硕士在读阶段 | [S150](https://vsreyas.github.io/) |
+| 董豪 Hao Dong | 硕士阶段科研指导 | 梁嘉琦 Jiaqi Liang | PKU-Agibot Lab；2024-09至2025-12；非已确认学位导师 | [S156](https://screatorx.github.io/SCreatorX/) |
+| Ruihai Wu | 硕士阶段科研指导 | 梁嘉琦 Jiaqi Liang | PKU-Agibot Lab；2024-09至2025-12 | [S156](https://screatorx.github.io/SCreatorX/) |
+| Ruihai Wu | 企业实习指导 | 梁嘉琦 Jiaqi Liang | Lightwheel；2026-01至05 | [S156](https://screatorx.github.io/SCreatorX/) |
+| Guanqi He | 企业实习指导 | 梁嘉琦 Jiaqi Liang | WUJI TECH；2026-05至11 | [S156](https://screatorx.github.io/SCreatorX/) |
 
 ## 学术机构、企业任职与创业
 
@@ -796,8 +826,11 @@ graph TD
 | 李健雄 Jianxiong Li | 联合创办及CEO | BASAL Intelligence | 2026-07起；本人主页 | [S145](https://facebear-ljx.github.io/) |
 | 王志豪 Zhihao Wang | 联合创办及Partner | BASAL Intelligence | 2026-07起；本人主页 | [S146](https://zh1hao.wang/) |
 | 李健雄 Jianxiong Li | 研究合作 | Xiao Ma | 字节Seed 2025-12至2026-07 | [S145](https://facebear-ljx.github.io/) |
-| Max Sobol Mark | 博士在读 | Carnegie Mellon University | 本人现列；起始年未署 | [S149](https://maxsobolmark.com/) |
+| Max Sobol Mark | 博士在读 | Carnegie Mellon University | 本人现列；起始年未署 | [S149](https://maxsobolmark.com/) [S160](https://csd.cs.cmu.edu/people/doctoral-student/max-sobol-mark) |
 | Sreyas Venkataraman | 硕士在读 | Carnegie Mellon University | 本人现列；起始年未署 | [S150](https://vsreyas.github.io/) |
+| 梁嘉琦 Jiaqi Liang | 学生研究员 | PKU-Agibot Lab | 2024-09至2025-12 | [S156](https://screatorx.github.io/SCreatorX/) |
+| 梁嘉琦 Jiaqi Liang | 历史研究实习 | Lightwheel | 2026-01至05 | [S156](https://screatorx.github.io/SCreatorX/) |
+| 梁嘉琦 Jiaqi Liang | 历史研究实习 | WUJI TECH | 2026-05至11 | [S156](https://screatorx.github.io/SCreatorX/) |
 
 ## 论文合作与项目角色
 
@@ -879,6 +912,8 @@ graph TD
 | Max Sobol Mark | 共同第一作者 | Sreyas Venkataraman | Optimist；项目报告2026 | [S151](https://maxsobolmark.com/optimist/) |
 | Max Sobol Mark | 共同第一作者 | Nir Pechuk | Optimist；项目报告2026 | [S151](https://maxsobolmark.com/optimist/) |
 | Sreyas Venkataraman | 共同第一作者 | Nir Pechuk | Optimist；项目报告2026 | [S151](https://maxsobolmark.com/optimist/) |
+| 梁嘉琦 Jiaqi Liang | 共同作者 | Feng Jiang | Web-VLA；2026-12-16预印本 | [S157](https://arxiv.org/abs/2612.25745) |
+| 梁嘉琦 Jiaqi Liang | 共同作者 | Ruihai Wu | Web-VLA；2026-12-16预印本 | [S157](https://arxiv.org/abs/2612.25745) |
 
 # 待核实关系与字段
 
@@ -1068,3 +1103,8 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S153 Optimist 官方权重模型卡](https://huggingface.co/CMU-AIRe/Optimist) | 未署模型卡更新日 | 权重可见但须接受LTX-2.x许可条款；商用限制及测试硬件；核验2026-12-19 |
 | [S154 WAMology arXiv v1](https://arxiv.org/abs/2612.29375) | 2026-12-17 UTC；北京时间12-18 | 作者、200余策略、300余万次闭环评测及视频损失消融；核验2026-12-19 |
 | [S155 SwiftWAM arXiv v1正文](https://arxiv.org/html/2612.29342v1) | 2026-12-17 UTC；北京时间12-18 | 作者、通信作者、单卡部署及独立记忆实验协议；核验2026-12-19 |
+| [S156 梁嘉琦本人主页](https://screatorx.github.io/SCreatorX/) | 未署页面更新日；动态栏至2026-12 | 本科学位、硕士在读、具名研究指导及Lightwheel/WUJI TECH实习起止；核验2026-12-20 |
+| [S157 Web-VLA arXiv v1摘要与作者](https://arxiv.org/abs/2612.25745) | 2026-12-16 UTC | 作者、数据筛选、三阶段训练及RoboTwin C2R结果；核验2026-12-20 |
+| [S158 RUABench arXiv v1正文](https://arxiv.org/html/2612.25287v1) | 2026-12-15 UTC；北京时间12-16 | 集体署名、73种配置、实时评测与推理预算消融；核验2026-12-20 |
+| [S159 SuperServo arXiv v1摘要与作者](https://arxiv.org/abs/2612.28275) | 2026-12-17 UTC | 作者、500Hz底层跟踪、仿真比较与扰动实验；核验2026-12-20 |
+| [S160 CMU CSD Max Sobol Mark 官方档案](https://csd.cs.cmu.edu/people/doctoral-student/max-sobol-mark) | 未署更新日 | 博士研究助理、论文导师Aviral Kumar；补证既有关系；核验2026-12-20 |
