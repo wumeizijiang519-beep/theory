@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 48,
-    "verified_relations": 239,
+    "core_profiles": 50,
+    "verified_relations": 248,
     "pending_items": 5,
-    "works": 62,
-    "source_references": 160,
-    "history_scope": "截至2026-12-20，人物第71期、实验室第68期、行业第73期均为新批次，返回内容均截断；仅核验选取线索。WAMology、SwiftWAM已入库，不重复计数；未返回及未入库部分和基线前历史待回填。"
+    "works": 66,
+    "source_references": 168,
+    "history_scope": "截至2026-12-21，人物第72期、实验室第69期、行业第74期均为新批次，各返回12000字符且截断；仅核验选取线索，未返回及未入库部分和基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -3156,6 +3156,112 @@
       "sources": [
         "S157"
       ]
+    },
+    {
+      "id": "person:ye-yuan-nvidia",
+      "type": "person",
+      "name": "Ye Yuan",
+      "aliases": [
+        "Ye Yuan"
+      ],
+      "profile_level": "core",
+      "identity_scope": "限于本人及机构来源",
+      "sources": [
+        "S161",
+        "S162",
+        "S165"
+      ],
+      "identity_url": "https://ye-yuan.com/"
+    },
+    {
+      "id": "person:jinhyung-david-park",
+      "type": "person",
+      "name": "Jinhyung (David) Park",
+      "aliases": [
+        "Jinhyung Park",
+        "Jinhyung (David) Park",
+        "David Park"
+      ],
+      "profile_level": "core",
+      "identity_scope": "限于本人及机构来源",
+      "sources": [
+        "S163",
+        "S164",
+        "S165"
+      ],
+      "identity_url": "https://jindapark.github.io/"
+    },
+    {
+      "id": "person:kris-kitani",
+      "type": "person",
+      "name": "Kris Kitani",
+      "aliases": [
+        "Kris Kitani"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料；同名须消歧",
+      "sources": [
+        "S161",
+        "S162",
+        "S163",
+        "S164"
+      ]
+    },
+    {
+      "id": "person:stelian-coros",
+      "type": "person",
+      "name": "Stelian Coros",
+      "aliases": [
+        "Stelian Coros"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料；同名须消歧",
+      "sources": [
+        "S161",
+        "S162"
+      ]
+    },
+    {
+      "id": "person:masayoshi-tomizuka",
+      "type": "person",
+      "name": "Masayoshi Tomizuka",
+      "aliases": [
+        "Masayoshi Tomizuka"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料；同名须消歧",
+      "sources": [
+        "S163"
+      ]
+    },
+    {
+      "id": "person:wei-zhan-berkeley",
+      "type": "person",
+      "name": "Wei Zhan",
+      "aliases": [
+        "Wei Zhan"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料；同名须消歧",
+      "sources": [
+        "S163"
+      ]
+    },
+    {
+      "id": "organization:nvidia-research-dair",
+      "type": "organization",
+      "name": "NVIDIA Research DAIR",
+      "aliases": [
+        "NVIDIA Research DAIR"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手资料；同名须消歧",
+      "sources": [
+        "S161",
+        "S162",
+        "S163",
+        "S164"
+      ]
     }
   ],
   "profiles": [
@@ -4115,6 +4221,48 @@
       ],
       "checked_at": "2026-12-20",
       "first_seen": "2026-12-20",
+      "profile_status": "core"
+    },
+    {
+      "id": "ye-yuan-nvidia",
+      "name": "Ye Yuan",
+      "group": "视觉与操作",
+      "home": "https://ye-yuan.com/",
+      "education": "浙江大学计算机本科2015；CMU计算机硕士2016，与Stelian Coros研究合作；CMU机器人博士2022，导师Kris Kitani。",
+      "academic": "NVIDIA DAIR/LPR；人体运动、视觉感知、强化学习与人形机器人技能（研究路线归纳）；SuperSONIC等贡献作者。",
+      "industry": "2022-05加入NVIDIA Research；本人现列Staff Research Scientist及Tech Lead，DAIR官方档案仍列Senior Research Scientist，职级变化日期未公开。",
+      "sources": [
+        "S161",
+        "S162",
+        "S165"
+      ],
+      "aliases": [
+        "Ye Yuan"
+      ],
+      "checked_at": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "profile_status": "core"
+    },
+    {
+      "id": "jinhyung-david-park",
+      "name": "Jinhyung (David) Park",
+      "group": "视觉与操作",
+      "home": "https://jindapark.github.io/",
+      "education": "CMU计算机本科2022、机器人博士已获（毕业年份未署）；Kris Kitani博士导师，本科阶段亦共同研究；Berkeley MSC Lab两次暑研，由Masayoshi Tomizuka及Wei Zhan指导。",
+      "academic": "视觉感知、三维场景理解与人形机器人控制（研究路线归纳）；SuperSONIC等贡献作者。",
+      "industry": "NVIDIA DAIR Research Scientist；曾在Meta和Applied Intuition实习，起止未署。",
+      "sources": [
+        "S163",
+        "S164",
+        "S165"
+      ],
+      "aliases": [
+        "Jinhyung Park",
+        "Jinhyung (David) Park",
+        "David Park"
+      ],
+      "checked_at": "2026-12-21",
+      "first_seen": "2026-12-21",
       "profile_status": "core"
     }
   ],
@@ -7737,6 +7885,146 @@
       "last_verified": "2026-12-20",
       "subject_id": "person:jiaqi-liang-pku",
       "object_id": "person:ruihai-wu"
+    },
+    {
+      "key": "Kris Kitani|博士指导|Ye Yuan|CMU机器人博士；2022毕业",
+      "subject": "Kris Kitani",
+      "relation": "博士指导",
+      "object": "Ye Yuan",
+      "period": "CMU机器人博士；2022毕业",
+      "status": "verified",
+      "sources": [
+        "S161",
+        "S162"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "subject_id": "person:kris-kitani",
+      "object_id": "person:ye-yuan-nvidia"
+    },
+    {
+      "key": "Stelian Coros|硕士阶段研究合作|Ye Yuan|CMU计算机硕士；2016毕业",
+      "subject": "Stelian Coros",
+      "relation": "硕士阶段研究合作",
+      "object": "Ye Yuan",
+      "period": "CMU计算机硕士；2016毕业",
+      "status": "verified",
+      "sources": [
+        "S161",
+        "S162"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "subject_id": "person:stelian-coros",
+      "object_id": "person:ye-yuan-nvidia"
+    },
+    {
+      "key": "Kris Kitani|博士指导|Jinhyung (David) Park|CMU机器人博士；毕业年份未署",
+      "subject": "Kris Kitani",
+      "relation": "博士指导",
+      "object": "Jinhyung (David) Park",
+      "period": "CMU机器人博士；毕业年份未署",
+      "status": "verified",
+      "sources": [
+        "S163",
+        "S164"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "subject_id": "person:kris-kitani",
+      "object_id": "person:jinhyung-david-park"
+    },
+    {
+      "key": "Kris Kitani|本科研究合作|Jinhyung (David) Park|CMU本科阶段；2022毕业",
+      "subject": "Kris Kitani",
+      "relation": "本科研究合作",
+      "object": "Jinhyung (David) Park",
+      "period": "CMU本科阶段；2022毕业",
+      "status": "verified",
+      "sources": [
+        "S163"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "subject_id": "person:kris-kitani",
+      "object_id": "person:jinhyung-david-park"
+    },
+    {
+      "key": "Masayoshi Tomizuka|访问研究指导|Jinhyung (David) Park|Berkeley MSC Lab两次暑研；年份未署",
+      "subject": "Masayoshi Tomizuka",
+      "relation": "访问研究指导",
+      "object": "Jinhyung (David) Park",
+      "period": "Berkeley MSC Lab两次暑研；年份未署",
+      "status": "verified",
+      "sources": [
+        "S163"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "subject_id": "person:masayoshi-tomizuka",
+      "object_id": "person:jinhyung-david-park"
+    },
+    {
+      "key": "Wei Zhan|访问研究指导|Jinhyung (David) Park|Berkeley MSC Lab两次暑研；年份未署",
+      "subject": "Wei Zhan",
+      "relation": "访问研究指导",
+      "object": "Jinhyung (David) Park",
+      "period": "Berkeley MSC Lab两次暑研；年份未署",
+      "status": "verified",
+      "sources": [
+        "S163"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "subject_id": "person:wei-zhan-berkeley",
+      "object_id": "person:jinhyung-david-park"
+    },
+    {
+      "key": "Ye Yuan|研究任职|NVIDIA Research DAIR|2022-05加入NVIDIA Research；DAIR现列，入组时间未署",
+      "subject": "Ye Yuan",
+      "relation": "研究任职",
+      "object": "NVIDIA Research DAIR",
+      "period": "2022-05加入NVIDIA Research；DAIR现列，入组时间未署",
+      "status": "verified",
+      "sources": [
+        "S161",
+        "S162"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "subject_id": "person:ye-yuan-nvidia",
+      "object_id": "organization:nvidia-research-dair"
+    },
+    {
+      "key": "Jinhyung (David) Park|研究任职|NVIDIA Research DAIR|现任研究科学家；起始年月未署",
+      "subject": "Jinhyung (David) Park",
+      "relation": "研究任职",
+      "object": "NVIDIA Research DAIR",
+      "period": "现任研究科学家；起始年月未署",
+      "status": "verified",
+      "sources": [
+        "S163",
+        "S164"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "subject_id": "person:jinhyung-david-park",
+      "object_id": "organization:nvidia-research-dair"
+    },
+    {
+      "key": "Ye Yuan|等贡献共同作者|Jinhyung (David) Park|SuperSONIC；2026-12项目",
+      "subject": "Ye Yuan",
+      "relation": "等贡献共同作者",
+      "object": "Jinhyung (David) Park",
+      "period": "SuperSONIC；2026-12项目",
+      "status": "verified",
+      "sources": [
+        "S165"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "subject_id": "person:ye-yuan-nvidia",
+      "object_id": "person:jinhyung-david-park"
     }
   ],
   "pending": [
@@ -9315,6 +9603,109 @@
       ],
       "first_seen": "2026-12-20",
       "last_verified": "2026-12-20"
+    },
+    {
+      "id": "project:nvidia-supersonic",
+      "title": "SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation",
+      "first_published": "2026-12（具体日未独立确认）",
+      "kind": "recent",
+      "venue": "NVIDIA项目及技术报告",
+      "authors_focus": [
+        "Zhengyi Luo",
+        "Jinhyung Park",
+        "Ye Yuan",
+        "Jim Fan",
+        "Yuke Zhu"
+      ],
+      "affiliation_scope": "NVIDIA GEAR项目；Luo为项目负责人，Park、Yuan等贡献；Fan、Zhu为项目指导，非学位导师",
+      "summary": "统一感知策略配合全身控制，覆盖导航、楼梯与移动操作；G1搭载Jetson Thor。",
+      "protocol": "System 0约3328小时运动，System 1含8827.9小时仿真及1467.5小时真机数据（含增广）；项目页代码仍标待发布。演示不等于独立复现。",
+      "sources": [
+        "S165",
+        "S161"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21"
+    },
+    {
+      "id": "arxiv:2612.29037",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "first_published": "2026-12-17",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Yuanhao Guo",
+        "Junhao Tan",
+        "Hejun Zhang",
+        "Boxuan Dong",
+        "Bin Xiao",
+        "Junyi Hu",
+        "Zhenxiong Tan",
+        "Weihao Yu"
+      ],
+      "affiliation_scope": "北京大学、南方科技大学、新加坡国立大学；原始署名，不推断导师",
+      "summary": "保持主干与动作专家结构，直接预测动作块，取消多步去噪。",
+      "protocol": "同预算Fast-WAM/RoboTwin十步Flow 91.26%→DirectAct 91.03%；同场景双路线三训练种子均值90.56%→75.25%。动作专家7.74–9.47倍加速，完整策略1.19–1.98倍。",
+      "sources": [
+        "S166"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21"
+    },
+    {
+      "id": "arxiv:2612.18668",
+      "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+      "first_published": "2026-12-11",
+      "version": "v3",
+      "kind": "recent",
+      "venue": "arXiv技术报告；v3 2026-12-15",
+      "authors_focus": [
+        "Thinker Team",
+        "Peng Gao",
+        "Jichao Jiao",
+        "Wenhao Li",
+        "Chen Liao",
+        "Daqin Luo",
+        "Zihao Mao",
+        "Baiyu Pan",
+        "Xiao Ren",
+        "Jiyuan Wang",
+        "Yiming Wang",
+        "Xiongwei Zhao",
+        "Yu Zheng"
+      ],
+      "affiliation_scope": "UBTECH Thinker Team；技术报告团队及作者，非导师关系",
+      "summary": "S2推理、S1技能和S0控制联动，动作条件预测审查与Harness/Policy双循环改进。",
+      "protocol": "v3 RoboColiseum五任务各10次，S1+S0 VLA成功9/50，S2+S1+S0+WAM(RGB)16/50；表4选取重试中更高过程分，44.13%→48.53%，不是独立新试次成功率。",
+      "sources": [
+        "S167"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21"
+    },
+    {
+      "id": "arxiv:2612.28879",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "first_published": "2026-12-17",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Zidong Wang",
+        "Bolun Wang",
+        "Wanli Ouyang",
+        "Yang Liu",
+        "Yangguang Li"
+      ],
+      "affiliation_scope": "原始摘要选取作者；机构及导师本次不推断",
+      "summary": "训练VLM输出可执行Python子目标，标定3D锚点，执行回执与状态版本记忆应对场景变化；SFT与迭代在线RL。",
+      "protocol": "摘要报告9B模型RoboDojo 51.3%、RoboTwin 2.0随机场景55.6%（仅clean训练）、LIBERO系列均值84.4%；真机双臂为演示，未核验定量真机成功率。",
+      "sources": [
+        "S168"
+      ],
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21"
     }
   ],
   "sources": [
@@ -10757,6 +11148,78 @@
       "evidence": "博士研究助理、论文导师Aviral Kumar；补证既有关系",
       "checked_at": "2026-12-20",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S161",
+      "title": "Ye Yuan 本人主页",
+      "url": "https://ye-yuan.com/",
+      "published": "未署更新日；动态栏至2026-12",
+      "evidence": "教育、博士指导、硕士阶段合作、2022-05入职及本人现列职级",
+      "checked_at": "2026-12-21",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S162",
+      "title": "NVIDIA DAIR Ye Yuan 官方档案",
+      "url": "https://research.nvidia.com/labs/dair/author/ye-yuan/",
+      "published": "未署更新日",
+      "evidence": "教育、博士指导及硕士研究合作；企业页Senior，本人现列Staff",
+      "checked_at": "2026-12-21",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S163",
+      "title": "Jinhyung Park 本人主页",
+      "url": "https://jindapark.github.io/",
+      "published": "未署更新日",
+      "evidence": "CMU学位、博士及本科研究合作、Berkeley暑研指导、企业实习",
+      "checked_at": "2026-12-21",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S164",
+      "title": "NVIDIA DAIR Jinhyung Park 官方档案",
+      "url": "https://research.nvidia.com/labs/dair/author/jinhyung-david-park/",
+      "published": "未署更新日",
+      "evidence": "CMU本科2022、博士指导及现任研究科学家",
+      "checked_at": "2026-12-21",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S165",
+      "title": "SuperSONIC NVIDIA 官方项目",
+      "url": "https://nvlabs.github.io/SuperSONIC/",
+      "published": "2026-12发布（S161）；具体日未署",
+      "evidence": "等贡献署名、项目角色、分层控制、数据规模、G1机载Thor、代码待发布",
+      "checked_at": "2026-12-21",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S166",
+      "title": "DirectAct arXiv v1 正文",
+      "url": "https://arxiv.org/html/2612.29037v1",
+      "published": "2026-12-17 UTC；北京时间12-18",
+      "evidence": "作者及机构、同预算对照、表1/4、模块及完整策略加速",
+      "checked_at": "2026-12-21",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S167",
+      "title": "Thinker-RSI arXiv v3 正文",
+      "url": "https://arxiv.org/html/2612.18668v3",
+      "published": "2026-12-11 v1；2026-12-15 v3",
+      "evidence": "优必选技术报告、三系统及双循环、RoboColiseum表3/4",
+      "checked_at": "2026-12-21",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S168",
+      "title": "Native-RUA arXiv v1 摘要",
+      "url": "https://arxiv.org/abs/2612.28879",
+      "published": "2026-12-17 UTC",
+      "evidence": "原始署名、3D锚点、执行回执、状态版本记忆及训练流程；摘要结果",
+      "checked_at": "2026-12-21",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -10945,6 +11408,16 @@
       "new_works": 3,
       "new_sources": 5,
       "description": "历史补录梁嘉琦科研指导及两段已结束实习；新增Web-VLA、RUABench、SuperServo三项预印本；CMU官方补证Max博士指导，不重复计算关系。 截至2026-12-20，人物第71期、实验室第68期、行业第73期均为新批次，返回内容均截断；仅核验选取线索。WAMology、SwiftWAM已入库，不重复计数；未返回及未入库部分和基线前历史待回填。"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 9,
+      "new_pending_items": 0,
+      "new_works": 4,
+      "new_sources": 8,
+      "description": "历史补录Ye Yuan与Jinhyung (David) Park，确认Kris Kitani博士指导与SuperSONIC等贡献关系；新增SuperSONIC、DirectAct、Thinker-RSI、Native-RUA四项成果，区分职级来源及实验口径。 截至2026-12-21，人物第72期、实验室第69期、行业第74期均为新批次，各返回12000字符且截断；仅核验选取线索，未返回及未入库部分和基线前历史待回填。"
     }
   ]
 }
