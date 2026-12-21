@@ -2,9 +2,17 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **48份核心人物档案、239条已证实关系、5项待核实记录、62项研究成果索引**。其中18项为历史代表成果或补录，44项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入48份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **50份核心人物档案、248条已证实关系、5项待核实记录、66项研究成果索引**。其中18项为历史代表成果或补录，48项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入50份完整人物档案。
 
 # 最近更新
+
+**2026年12月21日 增量核验**
+
+- 历史补录Ye Yuan与Jinhyung (David) Park，确认Kris Kitani博士指导与SuperSONIC等贡献关系；新增SuperSONIC、DirectAct、Thinker-RSI、Native-RUA四项成果，区分职级来源及实验口径。
+
+- 新增2份核心档案、9条已证实关系、4项成果、8份来源；原5项待核实不变。
+
+- 截至2026-12-21，人物第72期、实验室第69期、行业第74期均为新批次，各返回12000字符且截断；仅核验选取线索，未返回及未入库部分和基线前历史待回填。
 
 **2026年12月20日 增量核验**
 
@@ -121,15 +129,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-20 第71期，截断部分 | 梁嘉琦、Web-VLA |
-| 具身智能核心实验室每日介绍 | 2026-12-20 第68期，截断部分 | RUABench、SuperServo |
-| 国内外具身智能行业情报汇总 | 2026-12-20 第73期，截断部分 | WAMology与SwiftWAM已入库；其余待核验 |
+| 具身智能领域人物工作经历介绍 | 2026-12-21 第72期，截断部分 | Ye Yuan、Jinhyung Park、SuperSONIC |
+| 具身智能核心实验室每日介绍 | 2026-12-21 第69期，截断部分 | Native-RUA |
+| 国内外具身智能行业情报汇总 | 2026-12-21 第74期，截断部分 | DirectAct、Thinker-RSI |
 
-**历史覆盖范围：** 截至2026-12-20，人物第71期、实验室第68期、行业第73期均为新批次，返回内容均截断；仅核验选取线索。WAMology、SwiftWAM已入库，不重复计数；未返回及未入库部分和基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
+**历史覆盖范围：** 截至2026-12-21，人物第72期、实验室第69期、行业第74期均为新批次，各返回12000字符且截断；仅核验选取线索，未返回及未入库部分和基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–20日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–21日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -172,6 +180,8 @@
 | Tony Z. Zhao | Berkeley EECS 本科 2021；本科研究指导 Levine、Dan Klein；Stanford 博士阶段由 Finn 指导，2024 退出项目，非博士毕业。 | ALOHA、ACT、Mobile ALOHA 的历史学术作者；不沿用旧主页的在读标签。 | Sunday 联合创始人兼 CEO；与迟宬共同创业。 | [S19](https://tonyzhaozh.github.io/) [S20](https://www.sunday.ai/company) |
 | 迟宬 Cheng Chi | Michigan 计算机学士；Columbia 计算机博士，导师 Shuran Song；曾为 Stanford SNF。 | Diffusion Policy、UMI；视觉运动策略与机器人数据采集。 | Sunday 联合创始人兼 CTO；与 Tony Zhao 共同创业。 | [S20](https://www.sunday.ai/company) [S21](https://cheng-chi.github.io/) [S32](https://diffusion-policy.cs.columbia.edu/) [S33](https://umi-gripper.github.io/) |
 | Cem Gokmen | Georgia Tech 计算机本科；Stanford 计算机博士2026，导师李飞飞。 | Stanford SVL 为博士训练背景；OmniGibson、BEHAVIOR-1K、长时序家庭任务与 Sim-to-Real。 | 2026年加入 Google DeepMind 任高级研究科学家。 | [S48](https://www.cemgokmen.com/) |
+| Ye Yuan | 浙江大学计算机本科2015；CMU计算机硕士2016，与Stelian Coros研究合作；CMU机器人博士2022，导师Kris Kitani。 | NVIDIA DAIR/LPR；人体运动、视觉感知、强化学习与人形机器人技能（研究路线归纳）；SuperSONIC等贡献作者。 | 2022-05加入NVIDIA Research；本人现列Staff Research Scientist及Tech Lead，DAIR官方档案仍列Senior Research Scientist，职级变化日期未公开。 | [S161](https://ye-yuan.com/) [S162](https://research.nvidia.com/labs/dair/author/ye-yuan/) [S165](https://nvlabs.github.io/SuperSONIC/) |
+| Jinhyung (David) Park | CMU计算机本科2022、机器人博士已获（毕业年份未署）；Kris Kitani博士导师，本科阶段亦共同研究；Berkeley MSC Lab两次暑研，由Masayoshi Tomizuka及Wei Zhan指导。 | 视觉感知、三维场景理解与人形机器人控制（研究路线归纳）；SuperSONIC等贡献作者。 | NVIDIA DAIR Research Scientist；曾在Meta和Applied Intuition实习，起止未署。 | [S163](https://jindapark.github.io/) [S164](https://research.nvidia.com/labs/dair/author/jinhyung-david-park/) [S165](https://nvlabs.github.io/SuperSONIC/) |
 
 ## 国内团队
 
@@ -548,6 +558,21 @@ graph TD
 
 科研指导不等于正式学位导师；两段企业实习均有明确结束月。 [S156](https://screatorx.github.io/SCreatorX/) [S157](https://arxiv.org/abs/2612.25745)
 
+## CMU—NVIDIA DAIR：视觉与人形全身控制
+
+```mermaid
+graph TD
+  K[Kris Kitani] -->|博士指导| Y[Ye Yuan]
+  K -->|博士指导| P[Jinhyung Park]
+  C[Stelian Coros] ---|硕士阶段研究合作| Y
+  K ---|本科研究合作| P
+  Y -->|研究任职| N[NVIDIA DAIR]
+  P -->|研究任职| N
+  Y ---|SuperSONIC等贡献共同作者| P
+```
+
+证据：[S161](https://ye-yuan.com/) [S162](https://research.nvidia.com/labs/dair/author/ye-yuan/) [S163](https://jindapark.github.io/) [S164](https://research.nvidia.com/labs/dair/author/jinhyung-david-park/) [S165](https://nvlabs.github.io/SuperSONIC/)。研究合作与学位指导分开。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -580,6 +605,7 @@ graph TD
 | 数据高效机器人预训练与RL后训练（分析） | 清华AIR—字节Seed—BASAL | 两名研究者从学术训练与企业研究走向创业；共享研究方向不等于共同导师或资本关系。 [S145](https://facebear-ljx.github.io/) [S146](https://zh1hao.wang/) |
 | 世界模型显式推理、机制消融及轻量部署（分析） | CMU/TRI、WAMology作者团队、北京大学 | Optimist将预测用于推理时控制；WAMology隔离关键设计因素；SwiftWAM测试潜在预测的实时部署。不同实验协议不能直接排序。 [S151](https://maxsobolmark.com/optimist/) [S154](https://arxiv.org/abs/2612.29375) [S155](https://arxiv.org/html/2612.29342v1) |
 | 互联网视频预训练与实时RUA（分析） | Web-VLA、RUABench、SuperServo | 互联网数据扩展监督；实时基准与高频控制分别揭示延迟和执行精度问题。 [S157](https://arxiv.org/abs/2612.25745) [S158](https://arxiv.org/html/2612.25287v1) [S159](https://arxiv.org/abs/2612.28275) |
+| 人形机器人感知—全身控制与Agent化（分析） | CMU Kitani—NVIDIA DAIR/GEAR、UBTECH Thinker、Native-RUA及DirectAct作者 | SuperSONIC连接视觉、运动及统一技能；DirectAct研究确定性动作生成边界；Thinker和Native-RUA研究执行反馈、记忆及Agent训练。不同任务及硬件不直接排序。 [S165](https://nvlabs.github.io/SuperSONIC/) [S166](https://arxiv.org/html/2612.29037v1) [S167](https://arxiv.org/html/2612.18668v3) [S168](https://arxiv.org/abs/2612.28879) |
 
 # 研究成果索引
 
@@ -631,6 +657,10 @@ graph TD
 | Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos；2026-12-16；arXiv预印本 | 按原始作者列表确认共著，不推断学位指导；Feng Jiang、Jiaqi Liang、Ruihai Wu | 自动筛选互联网视频并估计三维手部运动，统一动作空间预训练、异构数据中训练及下游递归适应。 摘要报告从150万小时原始视频筛出8.5万小时带动作监督数据；RoboTwin 2.0 C2R平均76.22%；未独立核验详细对照预算。 | [S157](https://arxiv.org/abs/2612.25745) |
 | RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents；2026-12-15；arXiv预印本 | 正文集体署名；arXiv元数据列个人作者；不据此推断指导或领导关系；RUABench Team、Chao Yu、Jianfei Yang | 让物理仿真时间与模型推理墙时联动，比较离线到实时四种时钟模式，揭示延迟对动作执行的影响。 73种动态任务配置、四类机器人本体；更高推理预算在宽松时钟下有效，但实时收益显著收窄。主评测为仿真，不将结果归为Skydive性能。 | [S158](https://arxiv.org/html/2612.25287v1) |
 | SuperServo: How Can Precise System 0 Empower System 2 for Robotics?；2026-12-17；arXiv预印本 | 原始摘要作者；机构与导师关系本次不推断；Jindou Jia、Tuo An、Jianfei Yang | 模型生成可修订的三维路径点，高频低层控制器跟踪并补偿扰动。 摘要报告仿真插座放置较方向控制耗时降低75%；10N侧向扰动下同轨迹RMS误差较计算力矩控制下降94%。500Hz是底层反馈频率，不是模型推理频率；非真机实验。 | [S159](https://arxiv.org/abs/2612.28275) |
+| SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation；2026-12（具体日未独立确认）；NVIDIA项目及技术报告 | NVIDIA GEAR项目；Luo为项目负责人，Park、Yuan等贡献；Fan、Zhu为项目指导，非学位导师；Zhengyi Luo、Jinhyung Park、Ye Yuan、Jim Fan、Yuke Zhu | 统一感知策略配合全身控制，覆盖导航、楼梯与移动操作；G1搭载Jetson Thor。 System 0约3328小时运动，System 1含8827.9小时仿真及1467.5小时真机数据（含增广）；项目页代码仍标待发布。演示不等于独立复现。 | [S165](https://nvlabs.github.io/SuperSONIC/) [S161](https://ye-yuan.com/) |
+| DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising；2026-12-17；arXiv预印本 | 北京大学、南方科技大学、新加坡国立大学；原始署名，不推断导师；Yuanhao Guo、Junhao Tan、Hejun Zhang、Boxuan Dong、Bin Xiao、Junyi Hu、Zhenxiong Tan、Weihao Yu | 保持主干与动作专家结构，直接预测动作块，取消多步去噪。 同预算Fast-WAM/RoboTwin十步Flow 91.26%→DirectAct 91.03%；同场景双路线三训练种子均值90.56%→75.25%。动作专家7.74–9.47倍加速，完整策略1.19–1.98倍。 | [S166](https://arxiv.org/html/2612.29037v1) |
+| Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot；2026-12-11；arXiv技术报告；v3 2026-12-15 | UBTECH Thinker Team；技术报告团队及作者，非导师关系；Thinker Team、Peng Gao、Jichao Jiao、Wenhao Li、Chen Liao、Daqin Luo、Zihao Mao、Baiyu Pan、Xiao Ren、Jiyuan Wang、Yiming Wang、Xiongwei Zhao、Yu Zheng | S2推理、S1技能和S0控制联动，动作条件预测审查与Harness/Policy双循环改进。 v3 RoboColiseum五任务各10次，S1+S0 VLA成功9/50，S2+S1+S0+WAM(RGB)16/50；表4选取重试中更高过程分，44.13%→48.53%，不是独立新试次成功率。 | [S167](https://arxiv.org/html/2612.18668v3) |
+| Native-RUA: Learning to Use Robots Beyond Action Policies；2026-12-17；arXiv预印本 | 原始摘要选取作者；机构及导师本次不推断；Zidong Wang、Bolun Wang、Wanli Ouyang、Yang Liu、Yangguang Li | 训练VLM输出可执行Python子目标，标定3D锚点，执行回执与状态版本记忆应对场景变化；SFT与迭代在线RL。 摘要报告9B模型RoboDojo 51.3%、RoboTwin 2.0随机场景55.6%（仅clean训练）、LIBERO系列均值84.4%；真机双臂为演示，未核验定量真机成功率。 | [S168](https://arxiv.org/abs/2612.28879) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -659,7 +689,7 @@ graph TD
 
 # 关系证据明细
 
-以下239条为截至2026年12月20日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下248条为截至2026年12月21日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -767,6 +797,12 @@ graph TD
 | Ruihai Wu | 硕士阶段科研指导 | 梁嘉琦 Jiaqi Liang | PKU-Agibot Lab；2024-09至2025-12 | [S156](https://screatorx.github.io/SCreatorX/) |
 | Ruihai Wu | 企业实习指导 | 梁嘉琦 Jiaqi Liang | Lightwheel；2026-01至05 | [S156](https://screatorx.github.io/SCreatorX/) |
 | Guanqi He | 企业实习指导 | 梁嘉琦 Jiaqi Liang | WUJI TECH；2026-05至11 | [S156](https://screatorx.github.io/SCreatorX/) |
+| Kris Kitani | 博士指导 | Ye Yuan | CMU机器人博士；2022毕业 | [S161](https://ye-yuan.com/) [S162](https://research.nvidia.com/labs/dair/author/ye-yuan/) |
+| Stelian Coros | 硕士阶段研究合作 | Ye Yuan | CMU计算机硕士；2016毕业 | [S161](https://ye-yuan.com/) [S162](https://research.nvidia.com/labs/dair/author/ye-yuan/) |
+| Kris Kitani | 博士指导 | Jinhyung (David) Park | CMU机器人博士；毕业年份未署 | [S163](https://jindapark.github.io/) [S164](https://research.nvidia.com/labs/dair/author/jinhyung-david-park/) |
+| Kris Kitani | 本科研究合作 | Jinhyung (David) Park | CMU本科阶段；2022毕业 | [S163](https://jindapark.github.io/) |
+| Masayoshi Tomizuka | 访问研究指导 | Jinhyung (David) Park | Berkeley MSC Lab两次暑研；年份未署 | [S163](https://jindapark.github.io/) |
+| Wei Zhan | 访问研究指导 | Jinhyung (David) Park | Berkeley MSC Lab两次暑研；年份未署 | [S163](https://jindapark.github.io/) |
 
 ## 学术机构、企业任职与创业
 
@@ -831,6 +867,8 @@ graph TD
 | 梁嘉琦 Jiaqi Liang | 学生研究员 | PKU-Agibot Lab | 2024-09至2025-12 | [S156](https://screatorx.github.io/SCreatorX/) |
 | 梁嘉琦 Jiaqi Liang | 历史研究实习 | Lightwheel | 2026-01至05 | [S156](https://screatorx.github.io/SCreatorX/) |
 | 梁嘉琦 Jiaqi Liang | 历史研究实习 | WUJI TECH | 2026-05至11 | [S156](https://screatorx.github.io/SCreatorX/) |
+| Ye Yuan | 研究任职 | NVIDIA Research DAIR | 2022-05加入NVIDIA Research；DAIR现列，入组时间未署 | [S161](https://ye-yuan.com/) [S162](https://research.nvidia.com/labs/dair/author/ye-yuan/) |
+| Jinhyung (David) Park | 研究任职 | NVIDIA Research DAIR | 现任研究科学家；起始年月未署 | [S163](https://jindapark.github.io/) [S164](https://research.nvidia.com/labs/dair/author/jinhyung-david-park/) |
 
 ## 论文合作与项目角色
 
@@ -914,6 +952,7 @@ graph TD
 | Sreyas Venkataraman | 共同第一作者 | Nir Pechuk | Optimist；项目报告2026 | [S151](https://maxsobolmark.com/optimist/) |
 | 梁嘉琦 Jiaqi Liang | 共同作者 | Feng Jiang | Web-VLA；2026-12-16预印本 | [S157](https://arxiv.org/abs/2612.25745) |
 | 梁嘉琦 Jiaqi Liang | 共同作者 | Ruihai Wu | Web-VLA；2026-12-16预印本 | [S157](https://arxiv.org/abs/2612.25745) |
+| Ye Yuan | 等贡献共同作者 | Jinhyung (David) Park | SuperSONIC；2026-12项目 | [S165](https://nvlabs.github.io/SuperSONIC/) |
 
 # 待核实关系与字段
 
@@ -944,7 +983,7 @@ graph TD
 
 # 来源索引
 
-S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。 S120–S129核验日期为2026年12月15日。 S149–S155核验日期为2026年12月19日。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。 S120–S129核验日期为2026年12月15日。 S149–S155核验日期为2026年12月19日。 S156–S160核验于2026-12-20；S160补证既有Max博士指导。 S161–S168核验于2026-12-21。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -1108,3 +1147,11 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S158 RUABench arXiv v1正文](https://arxiv.org/html/2612.25287v1) | 2026-12-15 UTC；北京时间12-16 | 集体署名、73种配置、实时评测与推理预算消融；核验2026-12-20 |
 | [S159 SuperServo arXiv v1摘要与作者](https://arxiv.org/abs/2612.28275) | 2026-12-17 UTC | 作者、500Hz底层跟踪、仿真比较与扰动实验；核验2026-12-20 |
 | [S160 CMU CSD Max Sobol Mark 官方档案](https://csd.cs.cmu.edu/people/doctoral-student/max-sobol-mark) | 未署更新日 | 博士研究助理、论文导师Aviral Kumar；补证既有关系；核验2026-12-20 |
+| [S161 Ye Yuan 本人主页](https://ye-yuan.com/) | 未署更新日；动态栏至2026-12 | 教育、博士指导、硕士阶段合作、2022-05入职及本人现列职级；核验2026-12-21 |
+| [S162 NVIDIA DAIR Ye Yuan 官方档案](https://research.nvidia.com/labs/dair/author/ye-yuan/) | 未署更新日 | 教育、博士指导及硕士研究合作；企业页Senior，本人现列Staff；核验2026-12-21 |
+| [S163 Jinhyung Park 本人主页](https://jindapark.github.io/) | 未署更新日 | CMU学位、博士及本科研究合作、Berkeley暑研指导、企业实习；核验2026-12-21 |
+| [S164 NVIDIA DAIR Jinhyung Park 官方档案](https://research.nvidia.com/labs/dair/author/jinhyung-david-park/) | 未署更新日 | CMU本科2022、博士指导及现任研究科学家；核验2026-12-21 |
+| [S165 SuperSONIC NVIDIA 官方项目](https://nvlabs.github.io/SuperSONIC/) | 2026-12发布（S161）；具体日未署 | 等贡献署名、项目角色、分层控制、数据规模、G1机载Thor、代码待发布；核验2026-12-21 |
+| [S166 DirectAct arXiv v1 正文](https://arxiv.org/html/2612.29037v1) | 2026-12-17 UTC；北京时间12-18 | 作者及机构、同预算对照、表1/4、模块及完整策略加速；核验2026-12-21 |
+| [S167 Thinker-RSI arXiv v3 正文](https://arxiv.org/html/2612.18668v3) | 2026-12-11 v1；2026-12-15 v3 | 优必选技术报告、三系统及双循环、RoboColiseum表3/4；核验2026-12-21 |
+| [S168 Native-RUA arXiv v1 摘要](https://arxiv.org/abs/2612.28879) | 2026-12-17 UTC | 原始署名、3D锚点、执行回执、状态版本记忆及训练流程；摘要结果；核验2026-12-21 |
