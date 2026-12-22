@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 50,
-    "verified_relations": 248,
+    "core_profiles": 52,
+    "verified_relations": 254,
     "pending_items": 5,
-    "works": 66,
-    "source_references": 168,
-    "history_scope": "截至2026-12-21，人物第72期、实验室第69期、行业第74期均为新批次，各返回12000字符且截断；仅核验选取线索，未返回及未入库部分和基线前历史待回填。"
+    "works": 68,
+    "source_references": 173,
+    "history_scope": "截至2026-12-22，人物第73期、实验室第70期、行业第75期均为新批次，各返回12000字符且截断；仅核验选取线索，未返回及未入库部分与基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -3262,6 +3262,90 @@
         "S163",
         "S164"
       ]
+    },
+    {
+      "id": "person:chaohui-zhang-youibot",
+      "type": "person",
+      "name": "张朝辉",
+      "aliases": [
+        "张朝辉",
+        "張朝輝",
+        "Chaohui Zhang"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf",
+      "sources": [
+        "S169",
+        "S170",
+        "S171"
+      ]
+    },
+    {
+      "id": "person:xu-bian-youibot",
+      "type": "person",
+      "name": "边旭",
+      "aliases": [
+        "边旭",
+        "邊旭",
+        "Xu Bian"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf",
+      "sources": [
+        "S169",
+        "S170",
+        "S171"
+      ]
+    },
+    {
+      "id": "person:xuesong-mei-xjtu",
+      "type": "person",
+      "name": "梅雪松",
+      "aliases": [
+        "梅雪松",
+        "Xuesong Mei"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "西安交大机械学院；所引公开证据",
+      "sources": [
+        "S169",
+        "S170",
+        "S171"
+      ]
+    },
+    {
+      "id": "organization:youibot",
+      "type": "organization",
+      "name": "优艾智合",
+      "aliases": [
+        "优艾智合",
+        "YouiBOT",
+        "Hefei Youibot Robotics Co., Ltd.",
+        "合肥优艾智合机器人股份有限公司"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "集团及招股主体；不把历史子公司等同独立主体",
+      "sources": [
+        "S169",
+        "S170",
+        "S171"
+      ]
+    },
+    {
+      "id": "organization:xian-jiaotong-university",
+      "type": "organization",
+      "name": "西安交通大学",
+      "aliases": [
+        "西安交通大学",
+        "Xi’an Jiaotong University",
+        "Xi'an Jiaotong University"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "所引官方学校资料",
+      "sources": [
+        "S169",
+        "S171"
+      ]
     }
   ],
   "profiles": [
@@ -4263,6 +4347,50 @@
       ],
       "checked_at": "2026-12-21",
       "first_seen": "2026-12-21",
+      "profile_status": "core"
+    },
+    {
+      "id": "chaohui-zhang-youibot",
+      "name": "张朝辉",
+      "group": "国内团队",
+      "home": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf",
+      "education": "西安交通大学机械工程及自动化学士（2014-07）；机械工程机器人专业博士在读（2026-12-21招股章程明确）；梅雪松博士指导。",
+      "academic": "移动机器人定位导航与工业应用（研究路线归纳）；未核实独立硕士学位。",
+      "industry": "2017-05创立优艾智合；任董事长、执行董事、CEO至2026-12-21披露日；公司同日发布全球发售招股章程（03671），不等于已上市。",
+      "sources": [
+        "S169",
+        "S170",
+        "S171"
+      ],
+      "aliases": [
+        "张朝辉",
+        "張朝輝",
+        "Chaohui Zhang"
+      ],
+      "checked_at": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "profile_status": "core"
+    },
+    {
+      "id": "xu-bian-youibot",
+      "name": "边旭",
+      "group": "国内团队",
+      "home": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf",
+      "education": "西安交通大学机械工程及自动化学士（2015-06）、机械工程博士（2025-09）；梅雪松博士指导。独立硕士学位授予未在招股章程列明。",
+      "academic": "移动机器人定位导航、工业机器人技术研发（研究路线归纳）。",
+      "industry": "2017-05共同创业，任优艾智合执行董事、CTO至2026-12-21披露日。",
+      "sources": [
+        "S169",
+        "S170",
+        "S171"
+      ],
+      "aliases": [
+        "边旭",
+        "邊旭",
+        "Xu Bian"
+      ],
+      "checked_at": "2026-12-22",
+      "first_seen": "2026-12-22",
       "profile_status": "core"
     }
   ],
@@ -8025,6 +8153,102 @@
       "last_verified": "2026-12-21",
       "subject_id": "person:ye-yuan-nvidia",
       "object_id": "person:jinhyung-david-park"
+    },
+    {
+      "key": "梅雪松|博士指导|张朝辉|博士阶段；2024-09-10校方具名确认；2026-12-21仍攻读博士",
+      "subject": "梅雪松",
+      "relation": "博士指导",
+      "object": "张朝辉",
+      "period": "博士阶段；2024-09-10校方具名确认；2026-12-21仍攻读博士",
+      "status": "verified",
+      "sources": [
+        "S169",
+        "S170"
+      ],
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "subject_id": "person:xuesong-mei-xjtu",
+      "object_id": "person:chaohui-zhang-youibot"
+    },
+    {
+      "key": "梅雪松|博士指导|边旭|博士阶段；2025-09博士学位授予",
+      "subject": "梅雪松",
+      "relation": "博士指导",
+      "object": "边旭",
+      "period": "博士阶段；2025-09博士学位授予",
+      "status": "verified",
+      "sources": [
+        "S169",
+        "S170"
+      ],
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "subject_id": "person:xuesong-mei-xjtu",
+      "object_id": "person:xu-bian-youibot"
+    },
+    {
+      "key": "张朝辉|创始人及董事长、CEO|优艾智合|2017-05至2026-12-21披露日",
+      "subject": "张朝辉",
+      "relation": "创始人及董事长、CEO",
+      "object": "优艾智合",
+      "period": "2017-05至2026-12-21披露日",
+      "status": "verified",
+      "sources": [
+        "S169",
+        "S170",
+        "S171"
+      ],
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "subject_id": "person:chaohui-zhang-youibot",
+      "object_id": "organization:youibot"
+    },
+    {
+      "key": "边旭|共同创始人及CTO|优艾智合|2017-05至2026-12-21披露日",
+      "subject": "边旭",
+      "relation": "共同创始人及CTO",
+      "object": "优艾智合",
+      "period": "2017-05至2026-12-21披露日",
+      "status": "verified",
+      "sources": [
+        "S169",
+        "S170",
+        "S171"
+      ],
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "subject_id": "person:xu-bian-youibot",
+      "object_id": "organization:youibot"
+    },
+    {
+      "key": "梅雪松|单一最大股东集团成员|优艾智合|2026-12-21招股章程披露；不推断个人控制权",
+      "subject": "梅雪松",
+      "relation": "单一最大股东集团成员",
+      "object": "优艾智合",
+      "period": "2026-12-21招股章程披露；不推断个人控制权",
+      "status": "verified",
+      "sources": [
+        "S170"
+      ],
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "subject_id": "person:xuesong-mei-xjtu",
+      "object_id": "organization:youibot"
+    },
+    {
+      "key": "西安交通大学|共建具身智能机器人研究院|优艾智合|2024-11；揭牌报道2024-11-28",
+      "subject": "西安交通大学",
+      "relation": "共建具身智能机器人研究院",
+      "object": "优艾智合",
+      "period": "2024-11；揭牌报道2024-11-28",
+      "status": "verified",
+      "sources": [
+        "S171"
+      ],
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "subject_id": "organization:xian-jiaotong-university",
+      "object_id": "organization:youibot"
     }
   ],
   "pending": [
@@ -9706,6 +9930,50 @@
       ],
       "first_seen": "2026-12-21",
       "last_verified": "2026-12-21"
+    },
+    {
+      "id": "arxiv:2612.31345",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "first_published": "2026-12-18",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "authors_focus": [
+        "Rui Li",
+        "Zexin He",
+        "Chengkai Jin",
+        "Zhi Hou",
+        "Xingang Pan"
+      ],
+      "affiliation_scope": "NTU S-Lab；ACE Robotics；仅论文署名，不推断师承",
+      "summary": "定位失败决策，从失败处恢复仿真并用审核反思指导重新探索；将成功轨迹用于微调机器人Agent。",
+      "protocol": "LIBERO-PRO同SFT起点，互补工具SFT 77.1%、GRPO 78.1%、ReF²T 80.9%；第二轮81.8%。单臂仿真训练后真机单/双臂演示，未将仿真成功率写成真机。",
+      "sources": [
+        "S172"
+      ],
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "arxiv:2612.30343",
+      "title": "Factored Q-Chunking",
+      "first_published": "2026-12-18",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本；作者标注ICLR 2027接收（尚未独立查会议记录）",
+      "authors_focus": [
+        "Zecheng Zhu",
+        "Hongze Yu",
+        "Stephen James"
+      ],
+      "affiliation_scope": "仅原始论文署名；机构及导师本次不推断",
+      "summary": "快慢动作子空间使用不同执行窗口，Critic各自评价实际执行的动作；同候选排序的单Critic为关键对照。",
+      "protocol": "摘要：DexJoCo在线微调23.1%→32.7%；BiGym 44.0%与48.0%（作者认为相近）；真机人形臂手28/60→40/60。",
+      "sources": [
+        "S173"
+      ],
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22"
     }
   ],
   "sources": [
@@ -11220,6 +11488,51 @@
       "evidence": "原始署名、3D锚点、执行回执、状态版本记忆及训练流程；摘要结果",
       "checked_at": "2026-12-21",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S169",
+      "title": "西安交大梅雪松官方人物报道",
+      "url": "https://news.xjtu.edu.cn/info/1033/213857.htm",
+      "published": "2024-09-10",
+      "evidence": "具名确认张朝辉、边旭均为梅雪松指导的博士生及优艾智合创始人",
+      "checked_at": "2026-12-22",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S170",
+      "title": "优艾智合港交所招股章程",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf",
+      "published": "2026-12-21",
+      "evidence": "封面、定义及董事履历（印刷页204–206）：发售、学位状态、创业及职务、梅雪松最大股东集团成员；未推断已上市",
+      "checked_at": "2026-12-22",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S171",
+      "title": "西安交大联合研究院揭牌官方公告",
+      "url": "https://news.xjtu.edu.cn/info/1219/216472.htm",
+      "published": "2024-11-28",
+      "evidence": "2024年11月联合研究院揭牌；张朝辉CEO与边旭CTO",
+      "checked_at": "2026-12-22",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S172",
+      "title": "AuroRUA arXiv v1 正文",
+      "url": "https://arxiv.org/html/2612.31345",
+      "published": "2026-12-18 UTC；北京时间12-19",
+      "evidence": "作者机构、失败节点反思再训练、LIBERO-PRO表III/IV和真机演示",
+      "checked_at": "2026-12-22",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S173",
+      "title": "Factored Q-Chunking arXiv v1 摘要",
+      "url": "https://arxiv.org/abs/2612.30343",
+      "published": "2026-12-18 UTC",
+      "evidence": "作者、匹配候选排序对照、DexJoCo/BiGym及真机试验；作者自报ICLR 2027接收",
+      "checked_at": "2026-12-22",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -11418,6 +11731,16 @@
       "new_works": 4,
       "new_sources": 8,
       "description": "历史补录Ye Yuan与Jinhyung (David) Park，确认Kris Kitani博士指导与SuperSONIC等贡献关系；新增SuperSONIC、DirectAct、Thinker-RSI、Native-RUA四项成果，区分职级来源及实验口径。 截至2026-12-21，人物第72期、实验室第69期、行业第74期均为新批次，各返回12000字符且截断；仅核验选取线索，未返回及未入库部分和基线前历史待回填。"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 6,
+      "new_pending_items": 0,
+      "new_works": 2,
+      "new_sources": 5,
+      "description": "历史补录张朝辉、边旭及梅雪松博士指导、优艾智合创业与校企研究院；12月21日招股章程确认张朝辉博士仍在读、边旭2025年9月已获博士，区分招股与上市。新增AuroRUA及Factored Q-Chunking两篇12月18日预印本。 截至2026-12-22，人物第73期、实验室第70期、行业第75期均为新批次，各返回12000字符且截断；仅核验选取线索，未返回及未入库部分与基线前历史待回填。"
     }
   ]
 }
