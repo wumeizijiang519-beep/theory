@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **50份核心人物档案、248条已证实关系、5项待核实记录、66项研究成果索引**。其中18项为历史代表成果或补录，48项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入50份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **52份核心人物档案、254条已证实关系、5项待核实记录、68项研究成果索引**。其中18项为历史代表成果或补录，50项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入52份完整人物档案。
 
 # 最近更新
+
+**2026年12月22日 增量核验**
+
+- 历史补录张朝辉、边旭及梅雪松博士指导、优艾智合创业与校企研究院；12月21日招股章程确认张朝辉博士仍在读、边旭2025年9月已获博士，区分招股与上市。新增AuroRUA及Factored Q-Chunking两篇12月18日预印本。
+- 新增2份核心档案、6条已证实关系、2项成果、5份来源；原5项待核实不变。
+- 截至2026-12-22，人物第73期、实验室第70期、行业第75期均为新批次，各返回12000字符且截断；仅核验选取线索，未返回及未入库部分与基线前历史待回填。
 
 **2026年12月21日 增量核验**
 
@@ -203,6 +209,8 @@
 | 李健雄 Jianxiong Li | 西安交大机械工程学院本科2021；本人称2026-07完成清华AIR博士，导师詹先元、张亚勤。 | 具身智能、数据高效预训练及RL后训练（研究路线归纳）。 | 字节Seed Robotics Top Seed 2025-12至2026-07，和Xiao Ma合作；2026-07联合创办BASAL Intelligence并任CEO（本人履历）。 | [S145](https://facebear-ljx.github.io/) |
 | 王志豪 Zhihao Wang | 哈工大智能车辆工程本科；北大先进制造与机器人学院硕士在读，导师喻俊志；清华AIR科研实习期间由詹先元指导（非学位导师）。 | 可规模化机器人学习、世界模型及价值模型（研究路线归纳）。清华AIR-DREAM Lab科研实习自2024-06（本人主页）。 | 字节Seed Robotics科研实习2026-01至07；自2026-07列BASAL Intelligence联合创始人及Partner（本人履历）。 | [S146](https://zh1hao.wang/) |
 | 梁嘉琦 Jiaqi Liang | 吉林大学计算机科学与技术本科（2020-09至2024-07）；北大人工智能硕士在读（2024-09起，预计2027-06）；PKU-Agibot Lab期间由董豪与Ruihai Wu科研指导，不据此确认正式学位导师。 | PKU-Agibot Lab学生研究员（2024-09至2025-12）；WAM、人类视频预训练与可泛化操作（研究路线归纳）；Web-VLA共同作者。 | Lightwheel研究实习2026-01至05，Ruihai Wu指导；WUJI TECH研究实习2026-05至11，Guanqi He指导，均按个人主页明确结束月记历史实习。 | [S156](https://screatorx.github.io/SCreatorX/) [S157](https://arxiv.org/abs/2612.25745) |
+| 张朝辉 | 西安交通大学机械工程及自动化学士（2014-07）；机械工程机器人专业博士在读（2026-12-21招股章程明确）；梅雪松博士指导。 | 移动机器人定位导航与工业应用（研究路线归纳）；未核实独立硕士学位。 | 2017-05创立优艾智合；任董事长、执行董事、CEO至2026-12-21披露日；公司同日发布全球发售招股章程（03671），不等于已上市。 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
+| 边旭 | 西安交通大学机械工程及自动化学士（2015-06）、机械工程博士（2025-09）；梅雪松博士指导。独立硕士学位授予未在招股章程列明。 | 移动机器人定位导航、工业机器人技术研发（研究路线归纳）。 | 2017-05共同创业，任优艾智合执行董事、CTO至2026-12-21披露日。 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
 
 # 关系图谱
 
@@ -573,6 +581,20 @@ graph TD
 
 证据：[S161](https://ye-yuan.com/) [S162](https://research.nvidia.com/labs/dair/author/ye-yuan/) [S163](https://jindapark.github.io/) [S164](https://research.nvidia.com/labs/dair/author/jinhyung-david-park/) [S165](https://nvlabs.github.io/SuperSONIC/)。研究合作与学位指导分开。
 
+## 西安交大—优艾智合：博士师承与产业转化
+
+```mermaid
+graph TD
+  M[梅雪松] -->|博士指导| Z[张朝辉]
+  M -->|博士指导| B[边旭]
+  Z -->|创始人及CEO| Y[优艾智合]
+  B -->|共同创始人及CTO| Y
+  M -->|最大股东集团成员| Y
+  X[西安交通大学] ---|2024-11共建研究院| Y
+```
+
+证据：[S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm)。张朝辉仍在读，边旭已获博士；股东集团成员不等于个人控制。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -606,6 +628,7 @@ graph TD
 | 世界模型显式推理、机制消融及轻量部署（分析） | CMU/TRI、WAMology作者团队、北京大学 | Optimist将预测用于推理时控制；WAMology隔离关键设计因素；SwiftWAM测试潜在预测的实时部署。不同实验协议不能直接排序。 [S151](https://maxsobolmark.com/optimist/) [S154](https://arxiv.org/abs/2612.29375) [S155](https://arxiv.org/html/2612.29342v1) |
 | 互联网视频预训练与实时RUA（分析） | Web-VLA、RUABench、SuperServo | 互联网数据扩展监督；实时基准与高频控制分别揭示延迟和执行精度问题。 [S157](https://arxiv.org/abs/2612.25745) [S158](https://arxiv.org/html/2612.25287v1) [S159](https://arxiv.org/abs/2612.28275) |
 | 人形机器人感知—全身控制与Agent化（分析） | CMU Kitani—NVIDIA DAIR/GEAR、UBTECH Thinker、Native-RUA及DirectAct作者 | SuperSONIC连接视觉、运动及统一技能；DirectAct研究确定性动作生成边界；Thinker和Native-RUA研究执行反馈、记忆及Agent训练。不同任务及硬件不直接排序。 [S165](https://nvlabs.github.io/SuperSONIC/) [S166](https://arxiv.org/html/2612.29037v1) [S167](https://arxiv.org/html/2612.18668v3) [S168](https://arxiv.org/abs/2612.28879) |
+| 工业移动机器人产学研；机器人Agent与多时间尺度RL（分析） | 梅雪松、张朝辉、边旭；NTU S-Lab、FQC作者 | 传统导航控制经校企合作转向具身产业；反思式训练与执行匹配Critic是两条独立研究路线，不据此推断合作或学术师承。 [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) [S172](https://arxiv.org/html/2612.31345) [S173](https://arxiv.org/abs/2612.30343) |
 
 # 研究成果索引
 
@@ -661,6 +684,8 @@ graph TD
 | DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising；2026-12-17；arXiv预印本 | 北京大学、南方科技大学、新加坡国立大学；原始署名，不推断导师；Yuanhao Guo、Junhao Tan、Hejun Zhang、Boxuan Dong、Bin Xiao、Junyi Hu、Zhenxiong Tan、Weihao Yu | 保持主干与动作专家结构，直接预测动作块，取消多步去噪。 同预算Fast-WAM/RoboTwin十步Flow 91.26%→DirectAct 91.03%；同场景双路线三训练种子均值90.56%→75.25%。动作专家7.74–9.47倍加速，完整策略1.19–1.98倍。 | [S166](https://arxiv.org/html/2612.29037v1) |
 | Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot；2026-12-11；arXiv技术报告；v3 2026-12-15 | UBTECH Thinker Team；技术报告团队及作者，非导师关系；Thinker Team、Peng Gao、Jichao Jiao、Wenhao Li、Chen Liao、Daqin Luo、Zihao Mao、Baiyu Pan、Xiao Ren、Jiyuan Wang、Yiming Wang、Xiongwei Zhao、Yu Zheng | S2推理、S1技能和S0控制联动，动作条件预测审查与Harness/Policy双循环改进。 v3 RoboColiseum五任务各10次，S1+S0 VLA成功9/50，S2+S1+S0+WAM(RGB)16/50；表4选取重试中更高过程分，44.13%→48.53%，不是独立新试次成功率。 | [S167](https://arxiv.org/html/2612.18668v3) |
 | Native-RUA: Learning to Use Robots Beyond Action Policies；2026-12-17；arXiv预印本 | 原始摘要选取作者；机构及导师本次不推断；Zidong Wang、Bolun Wang、Wanli Ouyang、Yang Liu、Yangguang Li | 训练VLM输出可执行Python子目标，标定3D锚点，执行回执与状态版本记忆应对场景变化；SFT与迭代在线RL。 摘要报告9B模型RoboDojo 51.3%、RoboTwin 2.0随机场景55.6%（仅clean训练）、LIBERO系列均值84.4%；真机双臂为演示，未核验定量真机成功率。 | [S168](https://arxiv.org/abs/2612.28879) |
+| AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning；2026-12-18；arXiv预印本 | Rui Li、Zexin He、Chengkai Jin、Zhi Hou、Xingang Pan。NTU S-Lab；ACE Robotics；仅论文署名，不推断师承 | 定位失败决策，从失败处恢复仿真并用审核反思指导重新探索；将成功轨迹用于微调机器人Agent。 LIBERO-PRO同SFT起点，互补工具SFT 77.1%、GRPO 78.1%、ReF²T 80.9%；第二轮81.8%。单臂仿真训练后真机单/双臂演示，未将仿真成功率写成真机。 | [S172](https://arxiv.org/html/2612.31345) |
+| Factored Q-Chunking；2026-12-18；arXiv预印本；作者标注ICLR 2027接收（尚未独立查会议记录） | Zecheng Zhu、Hongze Yu、Stephen James。仅原始论文署名；机构及导师本次不推断 | 快慢动作子空间使用不同执行窗口，Critic各自评价实际执行的动作；同候选排序的单Critic为关键对照。 摘要：DexJoCo在线微调23.1%→32.7%；BiGym 44.0%与48.0%（作者认为相近）；真机人形臂手28/60→40/60。 | [S173](https://arxiv.org/abs/2612.30343) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -689,7 +714,7 @@ graph TD
 
 # 关系证据明细
 
-以下248条为截至2026年12月21日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下254条为截至2026年12月22日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -803,6 +828,8 @@ graph TD
 | Kris Kitani | 本科研究合作 | Jinhyung (David) Park | CMU本科阶段；2022毕业 | [S163](https://jindapark.github.io/) |
 | Masayoshi Tomizuka | 访问研究指导 | Jinhyung (David) Park | Berkeley MSC Lab两次暑研；年份未署 | [S163](https://jindapark.github.io/) |
 | Wei Zhan | 访问研究指导 | Jinhyung (David) Park | Berkeley MSC Lab两次暑研；年份未署 | [S163](https://jindapark.github.io/) |
+| 梅雪松 | 博士指导 | 张朝辉 | 博士阶段；2024-09-10校方具名确认；2026-12-21仍攻读博士 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) |
+| 梅雪松 | 博士指导 | 边旭 | 博士阶段；2025-09博士学位授予 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) |
 
 ## 学术机构、企业任职与创业
 
@@ -869,6 +896,10 @@ graph TD
 | 梁嘉琦 Jiaqi Liang | 历史研究实习 | WUJI TECH | 2026-05至11 | [S156](https://screatorx.github.io/SCreatorX/) |
 | Ye Yuan | 研究任职 | NVIDIA Research DAIR | 2022-05加入NVIDIA Research；DAIR现列，入组时间未署 | [S161](https://ye-yuan.com/) [S162](https://research.nvidia.com/labs/dair/author/ye-yuan/) |
 | Jinhyung (David) Park | 研究任职 | NVIDIA Research DAIR | 现任研究科学家；起始年月未署 | [S163](https://jindapark.github.io/) [S164](https://research.nvidia.com/labs/dair/author/jinhyung-david-park/) |
+| 张朝辉 | 创始人及董事长、CEO | 优艾智合 | 2017-05至2026-12-21披露日 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
+| 边旭 | 共同创始人及CTO | 优艾智合 | 2017-05至2026-12-21披露日 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
+| 梅雪松 | 单一最大股东集团成员 | 优艾智合 | 2026-12-21招股章程披露；不推断个人控制权 | [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) |
+| 西安交通大学 | 共建具身智能机器人研究院 | 优艾智合 | 2024-11；揭牌报道2024-11-28 | [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
 
 ## 论文合作与项目角色
 
@@ -1155,3 +1186,8 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S166 DirectAct arXiv v1 正文](https://arxiv.org/html/2612.29037v1) | 2026-12-17 UTC；北京时间12-18 | 作者及机构、同预算对照、表1/4、模块及完整策略加速；核验2026-12-21 |
 | [S167 Thinker-RSI arXiv v3 正文](https://arxiv.org/html/2612.18668v3) | 2026-12-11 v1；2026-12-15 v3 | 优必选技术报告、三系统及双循环、RoboColiseum表3/4；核验2026-12-21 |
 | [S168 Native-RUA arXiv v1 摘要](https://arxiv.org/abs/2612.28879) | 2026-12-17 UTC | 原始署名、3D锚点、执行回执、状态版本记忆及训练流程；摘要结果；核验2026-12-21 |
+| [S169 西安交大梅雪松官方人物报道](https://news.xjtu.edu.cn/info/1033/213857.htm) | 2024-09-10 | 具名确认张朝辉、边旭均为梅雪松指导的博士生及优艾智合创始人；核验2026-12-22 |
+| [S170 优艾智合港交所招股章程](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) | 2026-12-21 | 封面、定义及董事履历（印刷页204–206）：发售、学位状态、创业及职务、梅雪松最大股东集团成员；未推断已上市；核验2026-12-22 |
+| [S171 西安交大联合研究院揭牌官方公告](https://news.xjtu.edu.cn/info/1219/216472.htm) | 2024-11-28 | 2024年11月联合研究院揭牌；张朝辉CEO与边旭CTO；核验2026-12-22 |
+| [S172 AuroRUA arXiv v1 正文](https://arxiv.org/html/2612.31345) | 2026-12-18 UTC；北京时间12-19 | 作者机构、失败节点反思再训练、LIBERO-PRO表III/IV和真机演示；核验2026-12-22 |
+| [S173 Factored Q-Chunking arXiv v1 摘要](https://arxiv.org/abs/2612.30343) | 2026-12-18 UTC | 作者、匹配候选排序对照、DexJoCo/BiGym及真机试验；作者自报ICLR 2027接收；核验2026-12-22 |
