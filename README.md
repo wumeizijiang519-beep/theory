@@ -45,3 +45,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 - 2026-12-20 · [第067讲：物体关系图与图拉普拉斯目标融合](lectures/067-graph-goal-fusion.md)
 - 2026-12-21 · [第068讲：示教轨迹的最优分段与无监督技能发现](lectures/068-segmental-skill-discovery.md)
 - 2026-12-22 · [第069讲：Drifting Models：一步生成与多模态动作分布](lectures/069-drifting-action-generation.md)
+- 2026-12-23 · [第070讲：稀疏奖励与 GRPO 冷启动](lectures/070-grpo-cold-start.md)
