@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **52份核心人物档案、254条已证实关系、5项待核实记录、68项研究成果索引**。其中18项为历史代表成果或补录，50项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入52份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **54份核心人物档案、262条已证实关系、5项待核实记录、72项研究成果索引**。其中18项为历史代表成果或补录，54项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入54份完整人物档案。
 
 # 最近更新
+
+**2026年12月23日 增量核验**
+
+- 历史补录Shihua Zhang与陈永炜；明确AsyncRUA两位共同第一作者及CoSiT跨机构署名；新增AsyncRUA、CoSiT、DR-JEPA、LiveRUA四篇12月21日预印本。
+- 新增2份核心档案、8条已证实关系、4项成果、6份来源；原5项待核实不变。
+- 截至2026-12-23，人物第74期、实验室第71期、行业第76期为新批次；可见结果各12000字符且截断。仅核验选取线索，未返回及未入库部分和基线前历史待回填。
 
 **2026年12月22日 增量核验**
 
@@ -139,7 +145,7 @@
 | 具身智能核心实验室每日介绍 | 2026-12-21 第69期，截断部分 | Native-RUA |
 | 国内外具身智能行业情报汇总 | 2026-12-21 第74期，截断部分 | DirectAct、Thinker-RSI |
 
-**历史覆盖范围：** 截至2026-12-21，人物第72期、实验室第69期、行业第74期均为新批次，各返回12000字符且截断；仅核验选取线索，未返回及未入库部分和基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
+**历史覆盖范围：** 截至2026-12-23，人物第74期、实验室第71期、行业第76期为新批次；可见结果各12000字符且截断。仅核验选取线索，未返回及未入库部分和基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
@@ -188,6 +194,8 @@
 | Cem Gokmen | Georgia Tech 计算机本科；Stanford 计算机博士2026，导师李飞飞。 | Stanford SVL 为博士训练背景；OmniGibson、BEHAVIOR-1K、长时序家庭任务与 Sim-to-Real。 | 2026年加入 Google DeepMind 任高级研究科学家。 | [S48](https://www.cemgokmen.com/) |
 | Ye Yuan | 浙江大学计算机本科2015；CMU计算机硕士2016，与Stelian Coros研究合作；CMU机器人博士2022，导师Kris Kitani。 | NVIDIA DAIR/LPR；人体运动、视觉感知、强化学习与人形机器人技能（研究路线归纳）；SuperSONIC等贡献作者。 | 2022-05加入NVIDIA Research；本人现列Staff Research Scientist及Tech Lead，DAIR官方档案仍列Senior Research Scientist，职级变化日期未公开。 | [S161](https://ye-yuan.com/) [S162](https://research.nvidia.com/labs/dair/author/ye-yuan/) [S165](https://nvlabs.github.io/SuperSONIC/) |
 | Jinhyung (David) Park | CMU计算机本科2022、机器人博士已获（毕业年份未署）；Kris Kitani博士导师，本科阶段亦共同研究；Berkeley MSC Lab两次暑研，由Masayoshi Tomizuka及Wei Zhan指导。 | 视觉感知、三维场景理解与人形机器人控制（研究路线归纳）；SuperSONIC等贡献作者。 | NVIDIA DAIR Research Scientist；曾在Meta和Applied Intuition实习，起止未署。 | [S163](https://jindapark.github.io/) [S164](https://research.nvidia.com/labs/dair/author/jinhyung-david-park/) [S165](https://nvlabs.github.io/SuperSONIC/) |
+| Shihua Zhang | 武汉大学电子信息工程本科（2018–2022）、信息与通信工程硕士（2022–2025），硕士导师Jiayi Ma；2025年起NUS电子与计算机工程博士在读，导师Xinchao Wang。 | NUS xML Lab；视觉语言模型、视觉生成及Robot-Use Agent（研究路线归纳）；AsyncRUA共同第一作者。 | 本次不独立核实企业任职。 | [S174](https://suhzhang.github.io/) [S176](https://arxiv.org/html/2612.35234v1) |
+| 陈永炜 | 华南理工大学本硕（2023-12获硕士）；本人称受Kui Jia指导，未明确拆分本硕指导关系。2024-03起NTU MMLab博士在读，导师Xingang Pan。 | 三维生成、场景重建及仿真经验迁移（研究路线归纳）；CoSiT第一作者，论文署名NTU S-Lab。 | 本次不独立核实企业任职。 | [S175](https://cyw-3d.github.io/) [S177](https://arxiv.org/html/2612.34071v1) |
 
 ## 国内团队
 
@@ -595,6 +603,22 @@ graph TD
 
 证据：[S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm)。张朝辉仍在读，边旭已获博士；股东集团成员不等于个人控制。
 
+## NUS—NTU：视觉研究向机器人Agent与仿真迁移
+
+```mermaid
+graph TD
+  A[Jiayi Ma] -->|硕士指导| B[Shihua Zhang]
+  C[Xinchao Wang] -->|博士指导| B
+  B -->|博士实验室| D[NUS xML Lab]
+  B ---|AsyncRUA共同一作| E[Zhenxiong Tan]
+  F[Kui Jia] -->|本硕阶段科研指导| G[陈永炜]
+  H[Xingang Pan] -->|博士指导| G
+  G -->|博士实验室| I[NTU MMLab]
+  G ---|CoSiT共著| J[Zhi Hou]
+```
+
+证据：[S174](https://suhzhang.github.io/) [S175](https://cyw-3d.github.io/) [S176](https://arxiv.org/html/2612.35234v1) [S177](https://arxiv.org/html/2612.34071v1)。两组指导与论文合作分别记录；Kui Jia指导不拆成两条未经明确证实的学位关系。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -629,6 +653,7 @@ graph TD
 | 互联网视频预训练与实时RUA（分析） | Web-VLA、RUABench、SuperServo | 互联网数据扩展监督；实时基准与高频控制分别揭示延迟和执行精度问题。 [S157](https://arxiv.org/abs/2612.25745) [S158](https://arxiv.org/html/2612.25287v1) [S159](https://arxiv.org/abs/2612.28275) |
 | 人形机器人感知—全身控制与Agent化（分析） | CMU Kitani—NVIDIA DAIR/GEAR、UBTECH Thinker、Native-RUA及DirectAct作者 | SuperSONIC连接视觉、运动及统一技能；DirectAct研究确定性动作生成边界；Thinker和Native-RUA研究执行反馈、记忆及Agent训练。不同任务及硬件不直接排序。 [S165](https://nvlabs.github.io/SuperSONIC/) [S166](https://arxiv.org/html/2612.29037v1) [S167](https://arxiv.org/html/2612.18668v3) [S168](https://arxiv.org/abs/2612.28879) |
 | 工业移动机器人产学研；机器人Agent与多时间尺度RL（分析） | 梅雪松、张朝辉、边旭；NTU S-Lab、FQC作者 | 传统导航控制经校企合作转向具身产业；反思式训练与执行匹配Critic是两条独立研究路线，不据此推断合作或学术师承。 [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) [S172](https://arxiv.org/html/2612.31345) [S173](https://arxiv.org/abs/2612.30343) |
+| 异步执行、仿真经验迁移及信念状态（分析） | NUS xML Lab、NTU S-Lab与ACE Robotics；DR-JEPA与LiveRUA作者 | AsyncRUA减少等待，LiveRUA处理执行中断，CoSiT将仿真试错转为上下文，DR-JEPA维护潜在状态；不同研究问题及实验，不由此推断共同团队。 [S176](https://arxiv.org/html/2612.35234v1) [S177](https://arxiv.org/html/2612.34071v1) [S178](https://arxiv.org/abs/2612.35193) [S179](https://arxiv.org/abs/2612.34811) |
 
 # 研究成果索引
 
@@ -686,6 +711,10 @@ graph TD
 | Native-RUA: Learning to Use Robots Beyond Action Policies；2026-12-17；arXiv预印本 | 原始摘要选取作者；机构及导师本次不推断；Zidong Wang、Bolun Wang、Wanli Ouyang、Yang Liu、Yangguang Li | 训练VLM输出可执行Python子目标，标定3D锚点，执行回执与状态版本记忆应对场景变化；SFT与迭代在线RL。 摘要报告9B模型RoboDojo 51.3%、RoboTwin 2.0随机场景55.6%（仅clean训练）、LIBERO系列均值84.4%；真机双臂为演示，未核验定量真机成功率。 | [S168](https://arxiv.org/abs/2612.28879) |
 | AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning；2026-12-18；arXiv预印本 | Rui Li、Zexin He、Chengkai Jin、Zhi Hou、Xingang Pan。NTU S-Lab；ACE Robotics；仅论文署名，不推断师承 | 定位失败决策，从失败处恢复仿真并用审核反思指导重新探索；将成功轨迹用于微调机器人Agent。 LIBERO-PRO同SFT起点，互补工具SFT 77.1%、GRPO 78.1%、ReF²T 80.9%；第二轮81.8%。单臂仿真训练后真机单/双臂演示，未将仿真成功率写成真机。 | [S172](https://arxiv.org/html/2612.31345) |
 | Factored Q-Chunking；2026-12-18；arXiv预印本；作者标注ICLR 2027接收（尚未独立查会议记录） | Zecheng Zhu、Hongze Yu、Stephen James。仅原始论文署名；机构及导师本次不推断 | 快慢动作子空间使用不同执行窗口，Critic各自评价实际执行的动作；同候选排序的单Critic为关键对照。 摘要：DexJoCo在线微调23.1%→32.7%；BiGym 44.0%与48.0%（作者认为相近）；真机人形臂手28/60→40/60。 | [S173](https://arxiv.org/abs/2612.30343) |
+| AsyncRUA（Keep Moving, Robot）；2026-12-21；arXiv预印本 | Shihua Zhang、Zhenxiong Tan、Shizun Wang、Qiuhong Shen、Xinchao Wang。NUS；前两位共同一作 | 冻结VLM在执行期间预先生成下一指令，以新观测校正并提前切换目标，减少停顿。 表1：冻结SPAR-9B，LIBERO同步/异步全试验平均11.47→7.92秒，成功率99.45%→99.30%；仿真20Hz控制，计时排除渲染和通信。 | [S176](https://arxiv.org/html/2612.35234v1) |
+| CoSiT；2026-12-21；arXiv预印本 | Yongwei Chen、Zexin He、Zhi Hou、Xingang Pan。NTU S-Lab（Chen、He、Pan）与ACE Robotics（Hou）论文署名 | 由VLM构建物理场景、物理引擎产生交互代理视频、扩散渲染器改善真实感，试错记录迁移为固定策略上下文。 四项真机任务同策略有/无仿真试错记录：总动作分段−62.0%，主动执行时间−39.7%；不是成功率提升。 | [S177](https://arxiv.org/html/2612.34071v1) |
+| DR-JEPA；2026-12-21；arXiv预印本 | Yonghao Wang、Yunpeng Zhang、Dalong Du、Shuai Shen、Yang Li。仅摘要署名；不推断机构或导师 | 正向预测器结合已执行动作估计当前潜状态，逆动力学控制；新观测纠偏并分解子目标。 摘要：30M模型覆盖LIBERO四套40任务；每50步一图时75.7%，LIBERO-VPro过期观测58.9%；仿真，未核实代码完整性。 | [S178](https://arxiv.org/abs/2612.35193) |
+| LiveRUA；2026-12-21；arXiv预印本 | Yixiang Zhu、Chenxi Xu、Jiangtao Xu、Yusong Hu、Xinyu Chen。仅摘要署名；不推断机构或导师 | 冻结规划器、异步遥测监控及软制动执行循环；根据扰动中断与重规划。 摘要：LIBERO-Live 40任务3种子；3D目标切换相对二值停止转发+17.5个百分点。真机3任务90次，中断成功率100%、误停止0%，触发156.8–229ms另需约200ms制动；20–30Hz为执行Harness。 | [S179](https://arxiv.org/abs/2612.34811) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -714,7 +743,7 @@ graph TD
 
 # 关系证据明细
 
-以下254条为截至2026年12月22日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下262条为截至2026年12月23日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -830,6 +859,10 @@ graph TD
 | Wei Zhan | 访问研究指导 | Jinhyung (David) Park | Berkeley MSC Lab两次暑研；年份未署 | [S163](https://jindapark.github.io/) |
 | 梅雪松 | 博士指导 | 张朝辉 | 博士阶段；2024-09-10校方具名确认；2026-12-21仍攻读博士 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) |
 | 梅雪松 | 博士指导 | 边旭 | 博士阶段；2025-09博士学位授予 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) |
+| Jiayi Ma | 硕士指导 | Shihua Zhang | 2022–2025；武汉大学硕士阶段 | [S174](https://suhzhang.github.io/) |
+| Xinchao Wang | 博士指导 | Shihua Zhang | 2025起；博士在读 | [S174](https://suhzhang.github.io/) |
+| Kui Jia | 本硕阶段科研指导（未拆分） | 陈永炜 | 华南理工本硕阶段；2023-12获硕士；正式学位指导范围未细分 | [S175](https://cyw-3d.github.io/) |
+| Xingang Pan | 博士指导 | 陈永炜 | 2024-03起；博士在读 | [S175](https://cyw-3d.github.io/) |
 
 ## 学术机构、企业任职与创业
 
@@ -900,6 +933,8 @@ graph TD
 | 边旭 | 共同创始人及CTO | 优艾智合 | 2017-05至2026-12-21披露日 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
 | 梅雪松 | 单一最大股东集团成员 | 优艾智合 | 2026-12-21招股章程披露；不推断个人控制权 | [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) |
 | 西安交通大学 | 共建具身智能机器人研究院 | 优艾智合 | 2024-11；揭牌报道2024-11-28 | [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
+| Shihua Zhang | 博士阶段实验室归属 | NUS xML Lab | 2025起；本人主页 | [S174](https://suhzhang.github.io/) |
+| 陈永炜 | 博士阶段实验室归属 | NTU MMLab | 2024-03起；本人主页 | [S175](https://cyw-3d.github.io/) |
 
 ## 论文合作与项目角色
 
@@ -984,6 +1019,8 @@ graph TD
 | 梁嘉琦 Jiaqi Liang | 共同作者 | Feng Jiang | Web-VLA；2026-12-16预印本 | [S157](https://arxiv.org/abs/2612.25745) |
 | 梁嘉琦 Jiaqi Liang | 共同作者 | Ruihai Wu | Web-VLA；2026-12-16预印本 | [S157](https://arxiv.org/abs/2612.25745) |
 | Ye Yuan | 等贡献共同作者 | Jinhyung (David) Park | SuperSONIC；2026-12项目 | [S165](https://nvlabs.github.io/SuperSONIC/) |
+| Shihua Zhang | 共同第一作者 | Zhenxiong Tan | AsyncRUA（arXiv:2612.35234）；2026-12-21 UTC | [S176](https://arxiv.org/html/2612.35234v1) |
+| 陈永炜 | 论文共同作者 | Zhi Hou | CoSiT（arXiv:2612.34071）；2026-12-21 UTC；NTU S-Lab与ACE Robotics论文署名 | [S177](https://arxiv.org/html/2612.34071v1) |
 
 # 待核实关系与字段
 
@@ -1191,3 +1228,9 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S171 西安交大联合研究院揭牌官方公告](https://news.xjtu.edu.cn/info/1219/216472.htm) | 2024-11-28 | 2024年11月联合研究院揭牌；张朝辉CEO与边旭CTO；核验2026-12-22 |
 | [S172 AuroRUA arXiv v1 正文](https://arxiv.org/html/2612.31345) | 2026-12-18 UTC；北京时间12-19 | 作者机构、失败节点反思再训练、LIBERO-PRO表III/IV和真机演示；核验2026-12-22 |
 | [S173 Factored Q-Chunking arXiv v1 摘要](https://arxiv.org/abs/2612.30343) | 2026-12-18 UTC | 作者、匹配候选排序对照、DexJoCo/BiGym及真机试验；作者自报ICLR 2027接收；核验2026-12-22 |
+| [S174 Shihua Zhang 本人主页](https://suhzhang.github.io/) | 未署更新日 | 教育、2025起NUS xML Lab博士在读及Xinchao Wang指导、武汉大学硕士及Jiayi Ma指导；核验2026-12-23 |
+| [S175 Yongwei Chen 本人主页](https://cyw-3d.github.io/) | 未署更新日；新闻列2023-12、2024-03 | 华南理工本硕、Kui Jia指导范围、2024-03起NTU MMLab及Xingang Pan博士指导；核验2026-12-23 |
+| [S176 AsyncRUA arXiv v1 正文](https://arxiv.org/html/2612.35234v1) | 2026-12-21 UTC；北京时间12-22 | 共同一作、NUS署名、表1 SPAR同步/异步同协议比较；仿真计时不含渲染和通信；核验2026-12-23 |
+| [S177 CoSiT arXiv v1 正文](https://arxiv.org/html/2612.34071v1) | 2026-12-21 UTC | 作者及NTU S-Lab、ACE Robotics署名；四真机任务固定策略试错记录对照；核验2026-12-23 |
+| [S178 DR-JEPA arXiv v1 摘要](https://arxiv.org/abs/2612.35193) | 2026-12-21 UTC；北京时间12-22 | 作者、正逆动力学与信念状态、30M参数及仿真指标；仅摘要；核验2026-12-23 |
+| [S179 LiveRUA arXiv v1 摘要](https://arxiv.org/abs/2612.34811) | 2026-12-21 UTC | 作者、冻结规划器三循环框架、仿真和真机中断指标；仅摘要；核验2026-12-23 |
