@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **54份核心人物档案、262条已证实关系、5项待核实记录、72项研究成果索引**。其中18项为历史代表成果或补录，54项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入54份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **57份核心人物档案、273条已证实关系、5项待核实记录、75项研究成果索引**。其中18项为历史代表成果或补录，57项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入57份完整人物档案。
 
 # 最近更新
+
+**2026年12月26日 增量核验**
+
+- 历史补录苏佳奕、Qianqian Yang、Shamel Fahmi；区分实习指导、MIT研究合作与学位指导；Fahmi于12月20日自报加入Amazon。新增WAM Beats VLA、RUA-R1、Constrained Chunking三篇12月24日预印本（仅摘要核验）。
+- 新增3份核心档案、11条已证实关系、3项成果、6份来源；原5项待核实不变。
+- 截至2026-12-26，三项上游均提供当日结果，各12000字符且截断；12月24–25未取得独立完整结果。仅选取一手核验线索，未返回、未入库部分及基线前历史待回填。
 
 **2026年12月23日 增量核验**
 
@@ -141,15 +147,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-21 第72期，截断部分 | Ye Yuan、Jinhyung Park、SuperSONIC |
-| 具身智能核心实验室每日介绍 | 2026-12-21 第69期，截断部分 | Native-RUA |
-| 国内外具身智能行业情报汇总 | 2026-12-21 第74期，截断部分 | DirectAct、Thinker-RSI |
+| 具身智能领域人物工作经历介绍 | 2026-12-26 第75期，截断部分 | 苏佳奕、Qianqian Yang、Shamel Fahmi |
+| 具身智能核心实验室每日介绍 | 2026-12-26，截断部分 | WAM Beats VLA、RUA-R1、Constrained Chunking |
+| 国内外具身智能行业情报汇总 | 2026-12-26，截断部分 | WAM Beats VLA、RUA-R1（跨任务去重） |
 
-**历史覆盖范围：** 截至2026-12-23，人物第74期、实验室第71期、行业第76期为新批次；可见结果各12000字符且截断。仅核验选取线索，未返回及未入库部分和基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
+**历史覆盖范围：** 截至2026-12-26，三项上游均提供当日结果，各12000字符且截断；12月24–25未取得独立完整结果。仅选取一手核验线索，未返回、未入库部分及基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–21日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–26日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -180,6 +186,7 @@
 | Itamar Mishani | Tel Aviv University硕士阶段在TAU Robotics Lab与Avishai Sintov开展研究，未独立核实学位授予；CMU Robotics Institute博士候选人，导师Maxim Likhachev。 | 多机械臂操作、搜索与学习型规划、技能组合（研究方向归纳）；Fast-MOSAIC与Lazy-MOSAIC在本人主页列审稿中。 | 未取得企业任职的一手证据。 | [S129](https://arxiv.org/html/2612.17692v1) [S139](https://imishani.github.io/) |
 | Max Sobol Mark | Stanford计算机科学B.S.及M.S.，本人称在Stanford期间由Chelsea Finn指导，未分别明确本硕指导范围；CMU计算机博士在读，导师Aviral Kumar。具体起止年份未署。 | 机器人RL、离线到在线策略适应（研究路线归纳）；Optimist三位共同第一作者之一。 | 本次未独立核实企业任职起止。 | [S149](https://maxsobolmark.com/) [S151](https://maxsobolmark.com/optimist/) [S160](https://csd.cs.cmu.edu/people/doctoral-student/max-sobol-mark) |
 | Sreyas Venkataraman | 曾在IIT Kharagpur学习；CMU机器人硕士在读，导师Max Simchowitz和Aviral Kumar。具体此前学位授予年份未署。 | RL、生成模型与表征学习（研究路线归纳）；此前与Aritra Hazra及Balaraman Ravindran开展研究；Optimist三位共同第一作者之一。 | 本次未独立核实企业任职。 | [S150](https://vsreyas.github.io/) [S151](https://maxsobolmark.com/optimist/) |
+| Shamel Fahmi | 本人主页未明示学位授予及导师；MIT阶段与Sangbae Kim研究合作，不是学位导师证据。 | 机器人运动、全身控制与学习型控制（研究路线归纳）；曾在MIT及意大利理工研究院研究。 | 曾任RAI Institute强化学习研究科学家；2026-12-20本人宣布加入Amazon任高级应用科学家兼技术负责人，具体团队未公开。 | [S182](https://shamelfahmi.com/) |
 
 ## 视觉与操作
 
@@ -196,6 +203,7 @@
 | Jinhyung (David) Park | CMU计算机本科2022、机器人博士已获（毕业年份未署）；Kris Kitani博士导师，本科阶段亦共同研究；Berkeley MSC Lab两次暑研，由Masayoshi Tomizuka及Wei Zhan指导。 | 视觉感知、三维场景理解与人形机器人控制（研究路线归纳）；SuperSONIC等贡献作者。 | NVIDIA DAIR Research Scientist；曾在Meta和Applied Intuition实习，起止未署。 | [S163](https://jindapark.github.io/) [S164](https://research.nvidia.com/labs/dair/author/jinhyung-david-park/) [S165](https://nvlabs.github.io/SuperSONIC/) |
 | Shihua Zhang | 武汉大学电子信息工程本科（2018–2022）、信息与通信工程硕士（2022–2025），硕士导师Jiayi Ma；2025年起NUS电子与计算机工程博士在读，导师Xinchao Wang。 | NUS xML Lab；视觉语言模型、视觉生成及Robot-Use Agent（研究路线归纳）；AsyncRUA共同第一作者。 | 本次不独立核实企业任职。 | [S174](https://suhzhang.github.io/) [S176](https://arxiv.org/html/2612.35234v1) |
 | 陈永炜 | 华南理工大学本硕（2023-12获硕士）；本人称受Kui Jia指导，未明确拆分本硕指导关系。2024-03起NTU MMLab博士在读，导师Xingang Pan。 | 三维生成、场景重建及仿真经验迁移（研究路线归纳）；CoSiT第一作者，论文署名NTU S-Lab。 | 本次不独立核实企业任职。 | [S175](https://cyw-3d.github.io/) [S177](https://arxiv.org/html/2612.34071v1) |
+| Qianqian Yang | UCL机械工程学士；CMU机械工程研究型硕士已获；2026-08起CMU机械工程博士在读，导师Kenji Shimada。 | CERLAB；第一视角视觉触觉学习和接触丰富型灵巧操作（研究路线归纳）。 | 企业实习未核实。 | [S181](https://qq-yang.com/) |
 
 ## 国内团队
 
@@ -219,6 +227,7 @@
 | 梁嘉琦 Jiaqi Liang | 吉林大学计算机科学与技术本科（2020-09至2024-07）；北大人工智能硕士在读（2024-09起，预计2027-06）；PKU-Agibot Lab期间由董豪与Ruihai Wu科研指导，不据此确认正式学位导师。 | PKU-Agibot Lab学生研究员（2024-09至2025-12）；WAM、人类视频预训练与可泛化操作（研究路线归纳）；Web-VLA共同作者。 | Lightwheel研究实习2026-01至05，Ruihai Wu指导；WUJI TECH研究实习2026-05至11，Guanqi He指导，均按个人主页明确结束月记历史实习。 | [S156](https://screatorx.github.io/SCreatorX/) [S157](https://arxiv.org/abs/2612.25745) |
 | 张朝辉 | 西安交通大学机械工程及自动化学士（2014-07）；机械工程机器人专业博士在读（2026-12-21招股章程明确）；梅雪松博士指导。 | 移动机器人定位导航与工业应用（研究路线归纳）；未核实独立硕士学位。 | 2017-05创立优艾智合；任董事长、执行董事、CEO至2026-12-21披露日；公司同日发布全球发售招股章程（03671），不等于已上市。 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
 | 边旭 | 西安交通大学机械工程及自动化学士（2015-06）、机械工程博士（2025-09）；梅雪松博士指导。独立硕士学位授予未在招股章程列明。 | 移动机器人定位导航、工业机器人技术研发（研究路线归纳）。 | 2017-05共同创业，任优艾智合执行董事、CTO至2026-12-21披露日。 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
+| 苏佳奕 Jiayi Su | 厦门大学计算机科学与技术本科（2022-09至2026）；2026-09起CASIA博士在读，正式学位导师未证实。 | CASIA、EPIC Lab；VLA操作、世界模型及视频模型（研究路线归纳）。 | 2025-08起银河通用研究实习，接受王鹤和Zhizheng Zhang指导；2025-02至05上海交通大学科研助理。 | [S180](https://www.sujiayi.me/) |
 
 # 关系图谱
 
@@ -619,6 +628,22 @@ graph TD
 
 证据：[S174](https://suhzhang.github.io/) [S175](https://cyw-3d.github.io/) [S176](https://arxiv.org/html/2612.35234v1) [S177](https://arxiv.org/html/2612.34071v1)。两组指导与论文合作分别记录；Kui Jia指导不拆成两条未经明确证实的学位关系。
 
+## CASIA—银河通用、CMU触觉学习及Amazon运控
+
+```mermaid
+graph TD
+  HW[王鹤] -->|企业实习指导| JS[苏佳奕]
+  ZZ[Zhizheng Zhang] -->|企业实习指导| JS
+  JS -->|研究实习| G[银河通用]
+  KS[Kenji Shimada] -->|博士指导| QY[Qianqian Yang]
+  QY -->|实验室归属| C[CERLAB]
+  SK[Sangbae Kim] ---|MIT研究合作| SF[Shamel Fahmi]
+  SF -->|历史任职| R[RAI Institute]
+  SF -->|12月20日公告任职| A[Amazon]
+```
+
+证据：[S180](https://www.sujiayi.me/) [S181](https://qq-yang.com/) [S182](https://shamelfahmi.com/)。实习指导及合作不等于正式学位导师。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -654,6 +679,7 @@ graph TD
 | 人形机器人感知—全身控制与Agent化（分析） | CMU Kitani—NVIDIA DAIR/GEAR、UBTECH Thinker、Native-RUA及DirectAct作者 | SuperSONIC连接视觉、运动及统一技能；DirectAct研究确定性动作生成边界；Thinker和Native-RUA研究执行反馈、记忆及Agent训练。不同任务及硬件不直接排序。 [S165](https://nvlabs.github.io/SuperSONIC/) [S166](https://arxiv.org/html/2612.29037v1) [S167](https://arxiv.org/html/2612.18668v3) [S168](https://arxiv.org/abs/2612.28879) |
 | 工业移动机器人产学研；机器人Agent与多时间尺度RL（分析） | 梅雪松、张朝辉、边旭；NTU S-Lab、FQC作者 | 传统导航控制经校企合作转向具身产业；反思式训练与执行匹配Critic是两条独立研究路线，不据此推断合作或学术师承。 [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) [S172](https://arxiv.org/html/2612.31345) [S173](https://arxiv.org/abs/2612.30343) |
 | 异步执行、仿真经验迁移及信念状态（分析） | NUS xML Lab、NTU S-Lab与ACE Robotics；DR-JEPA与LiveRUA作者 | AsyncRUA减少等待，LiveRUA处理执行中断，CoSiT将仿真试错转为上下文，DR-JEPA维护潜在状态；不同研究问题及实验，不由此推断共同团队。 [S176](https://arxiv.org/html/2612.35234v1) [S177](https://arxiv.org/html/2612.34071v1) [S178](https://arxiv.org/abs/2612.35193) [S179](https://arxiv.org/abs/2612.34811) |
+| 视频监督、异构在线RL与安全动作块（分析） | WAM Beats VLA、RUA-R1、Constrained Chunking作者 | 分别检验视频监督、仿真器多样性、成本Critic；不能据此推定师承或同一团队。 [S183](https://arxiv.org/abs/2612.41454) [S184](https://arxiv.org/abs/2612.41437) [S185](https://arxiv.org/abs/2612.40531) |
 
 # 研究成果索引
 
@@ -715,6 +741,9 @@ graph TD
 | CoSiT；2026-12-21；arXiv预印本 | Yongwei Chen、Zexin He、Zhi Hou、Xingang Pan。NTU S-Lab（Chen、He、Pan）与ACE Robotics（Hou）论文署名 | 由VLM构建物理场景、物理引擎产生交互代理视频、扩散渲染器改善真实感，试错记录迁移为固定策略上下文。 四项真机任务同策略有/无仿真试错记录：总动作分段−62.0%，主动执行时间−39.7%；不是成功率提升。 | [S177](https://arxiv.org/html/2612.34071v1) |
 | DR-JEPA；2026-12-21；arXiv预印本 | Yonghao Wang、Yunpeng Zhang、Dalong Du、Shuai Shen、Yang Li。仅摘要署名；不推断机构或导师 | 正向预测器结合已执行动作估计当前潜状态，逆动力学控制；新观测纠偏并分解子目标。 摘要：30M模型覆盖LIBERO四套40任务；每50步一图时75.7%，LIBERO-VPro过期观测58.9%；仿真，未核实代码完整性。 | [S178](https://arxiv.org/abs/2612.35193) |
 | LiveRUA；2026-12-21；arXiv预印本 | Yixiang Zhu、Chenxi Xu、Jiangtao Xu、Yusong Hu、Xinyu Chen。仅摘要署名；不推断机构或导师 | 冻结规划器、异步遥测监控及软制动执行循环；根据扰动中断与重规划。 摘要：LIBERO-Live 40任务3种子；3D目标切换相对二值停止转发+17.5个百分点。真机3任务90次，中断成功率100%、误停止0%，触发156.8–229ms另需约200ms制动；20–30Hz为执行Harness。 | [S179](https://arxiv.org/abs/2612.34811) |
+| WAM Beats VLA on Most Tasks in a Controlled Comparison；2026-12-24 UTC；arXiv预印本 | Ying Wu、Boxuan Dong、Heshuai Li、Xuanchen Liu、Yuanhao Guo、Junyi Hu、Weijia Wu、Zhenxiong Tan、Weihao Yu；仅摘要署名 | 相同638M动作专家设计与示范训练计划；训练期视频监督，推理直接出动作。 摘要：114项任务WAM胜62、平20；真机四项标准试验72%→78%，干扰26.67%→40%；去视频监督的WAM六组均落后VLA。主干与预训练历史不同。 | [S183](https://arxiv.org/abs/2612.41454) |
+| RUA-R1；2026-12-24 UTC；arXiv预印本 | Zhexuan Xu、Yuchen Yan、Zuojun Li、Ke Cheng、Chao Yu、Yu Wang；仅摘要署名 | Qwen3.8-27B纯在线RL，七仿真器、五物理引擎、十本体、13890场景；共享接口与DAGPO。 摘要：四个仿真基准平均80.0%，较基础模型+60.1个百分点；零样本LIBERO-PRO 88.3%；四类真机平台零样本迁移；未复核完整协议。 | [S184](https://arxiv.org/abs/2612.41437) |
+| Constrained Chunking；2026-12-24 UTC；arXiv预印本 | Yuxing Qin、Shuai Tian、Yuhui Chen、Yupeng Zheng、Mingcai Zhou、Zhengtao Zhang、Haoran Li、Dongbin Zhao；仅摘要署名 | 在线RL分离任务奖励与成本感知动作块修正，利用可微成本Critic。 摘要：四项真机任务降低峰值接触力并保持成功率，作者报告约1.5倍收敛速度；未逐项核实基线和样本。RA-L接收为作者自报。 | [S185](https://arxiv.org/abs/2612.40531) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -743,7 +772,7 @@ graph TD
 
 # 关系证据明细
 
-以下262条为截至2026年12月23日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下273条为截至2026年12月26日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -863,6 +892,10 @@ graph TD
 | Xinchao Wang | 博士指导 | Shihua Zhang | 2025起；博士在读 | [S174](https://suhzhang.github.io/) |
 | Kui Jia | 本硕阶段科研指导（未拆分） | 陈永炜 | 华南理工本硕阶段；2023-12获硕士；正式学位指导范围未细分 | [S175](https://cyw-3d.github.io/) |
 | Xingang Pan | 博士指导 | 陈永炜 | 2024-03起；博士在读 | [S175](https://cyw-3d.github.io/) |
+| 王鹤 He Wang | 企业实习指导 | 苏佳奕 Jiayi Su | 银河通用；具体指导起始日未署；非学位导师 | [S180](https://www.sujiayi.me/) |
+| Zhizheng Zhang | 企业实习指导 | 苏佳奕 Jiayi Su | 银河通用；具体指导起始日未署；非学位导师 | [S180](https://www.sujiayi.me/) |
+| Kenji Shimada | 博士指导 | Qianqian Yang | 2026-08起博士在读；本人主页 | [S181](https://qq-yang.com/) |
+| Sangbae Kim | 研究合作 | Shamel Fahmi | MIT阶段；具体起止未署；非学位导师 | [S182](https://shamelfahmi.com/) |
 
 ## 学术机构、企业任职与创业
 
@@ -935,6 +968,13 @@ graph TD
 | 西安交通大学 | 共建具身智能机器人研究院 | 优艾智合 | 2024-11；揭牌报道2024-11-28 | [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
 | Shihua Zhang | 博士阶段实验室归属 | NUS xML Lab | 2025起；本人主页 | [S174](https://suhzhang.github.io/) |
 | 陈永炜 | 博士阶段实验室归属 | NTU MMLab | 2024-03起；本人主页 | [S175](https://cyw-3d.github.io/) |
+| 苏佳奕 Jiayi Su | 博士在读 | CASIA | 2026-09起 | [S180](https://www.sujiayi.me/) |
+| 苏佳奕 Jiayi Su | 博士阶段实验室归属 | EPIC Lab | 2026起；本人主页 | [S180](https://www.sujiayi.me/) |
+| 苏佳奕 Jiayi Su | 研究实习 | GALBOT | 2025-08起；本人现列 | [S180](https://www.sujiayi.me/) |
+| Qianqian Yang | 博士在读 | Carnegie Mellon University | 2026-08起 | [S181](https://qq-yang.com/) |
+| Qianqian Yang | 博士阶段实验室归属 | CERLAB | 2026-08起博士阶段；本人主页 | [S181](https://qq-yang.com/) |
+| Shamel Fahmi | 历史任职 | Robotics and AI Institute | Amazon之前；强化学习研究科学家；起止未署 | [S182](https://shamelfahmi.com/) |
+| Shamel Fahmi | 高级应用科学家兼技术负责人 | Amazon | 2026-12-20本人公告；不推断FAR归属 | [S182](https://shamelfahmi.com/) |
 
 ## 论文合作与项目角色
 
@@ -1051,7 +1091,7 @@ graph TD
 
 # 来源索引
 
-S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。 S120–S129核验日期为2026年12月15日。 S149–S155核验日期为2026年12月19日。 S156–S160核验于2026-12-20；S160补证既有Max博士指导。 S161–S168核验于2026-12-21。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。 S120–S129核验日期为2026年12月15日。 S149–S155核验日期为2026年12月19日。 S156–S160核验于2026-12-20；S160补证既有Max博士指导。 S161–S168核验于2026-12-21。 S180–S185核验于2026-12-26。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -1234,3 +1274,9 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S177 CoSiT arXiv v1 正文](https://arxiv.org/html/2612.34071v1) | 2026-12-21 UTC | 作者及NTU S-Lab、ACE Robotics署名；四真机任务固定策略试错记录对照；核验2026-12-23 |
 | [S178 DR-JEPA arXiv v1 摘要](https://arxiv.org/abs/2612.35193) | 2026-12-21 UTC；北京时间12-22 | 作者、正逆动力学与信念状态、30M参数及仿真指标；仅摘要；核验2026-12-23 |
 | [S179 LiveRUA arXiv v1 摘要](https://arxiv.org/abs/2612.34811) | 2026-12-21 UTC | 作者、冻结规划器三循环框架、仿真和真机中断指标；仅摘要；核验2026-12-23 |
+| [S180 苏佳奕本人主页](https://www.sujiayi.me/) | 未署更新日 | 厦大本科、CASIA博士在读、银河通用实习及王鹤与Zhizheng Zhang实习指导；核验2026-12-26 |
+| [S181 Qianqian Yang本人主页](https://qq-yang.com/) | 2026-12新闻；整体未署更新日 | UCL本科、CMU研究型硕士、2026-08起博士在读、Kenji Shimada博士指导；核验2026-12-26 |
+| [S182 Shamel Fahmi本人主页](https://shamelfahmi.com/) | 2026-12-20入职公告 | Amazon高级应用科学家兼技术负责人、RAI历史任职及MIT研究合作；核验2026-12-26 |
+| [S183 WAM Beats VLA arXiv v1摘要](https://arxiv.org/abs/2612.41454) | 2026-12-24 UTC（北京时间12-25） | 作者、114项任务、真机与视频监督消融；仅摘要；核验2026-12-26 |
+| [S184 RUA-R1 arXiv v1摘要](https://arxiv.org/abs/2612.41437) | 2026-12-24 UTC（北京时间12-25） | 作者、纯在线RL、异构仿真器与评估；仅摘要；核验2026-12-26 |
+| [S185 Constrained Chunking arXiv v1摘要](https://arxiv.org/abs/2612.40531) | 2026-12-24 UTC | 作者、成本Critic及四项真机任务；RA-L录用为作者自报；仅摘要；核验2026-12-26 |
