@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-26",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 54,
-    "verified_relations": 262,
+    "core_profiles": 57,
+    "verified_relations": 273,
     "pending_items": 5,
-    "works": 72,
-    "source_references": 179,
-    "history_scope": "截至2026-12-23，人物第74期、实验室第71期、行业第76期为新批次；可见结果各12000字符且截断。仅核验选取线索，未返回及未入库部分和基线前历史待回填。"
+    "works": 75,
+    "source_references": 185,
+    "history_scope": "截至2026-12-26，三项上游均提供当日结果，各12000字符且截断；12月24–25未取得独立完整结果。仅选取一手核验线索，未返回、未入库部分及基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -308,7 +308,8 @@
       "identity_url": "https://cfcs.pku.edu.cn/english/people/faculty/hewang/index.htm",
       "sources": [
         "S22",
-        "S23"
+        "S23",
+        "S180"
       ]
     },
     {
@@ -503,7 +504,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "named organization or work",
       "sources": [
-        "S23"
+        "S23",
+        "S180"
       ]
     },
     {
@@ -2622,7 +2624,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "限于本次所引一手资料与具体关系",
       "sources": [
-        "S132"
+        "S132",
+        "S182"
       ]
     },
     {
@@ -3046,7 +3049,8 @@
       "sources": [
         "S149",
         "S150",
-        "S151"
+        "S151",
+        "S181"
       ]
     },
     {
@@ -3487,6 +3491,138 @@
       "identity_scope": "限于所引本人主页或原始论文证据",
       "sources": [
         "S177"
+      ]
+    },
+    {
+      "id": "person:jiayi-su-casia",
+      "type": "person",
+      "name": "苏佳奕 Jiayi Su",
+      "aliases": [
+        "苏佳奕",
+        "Jiayi Su",
+        "Su Jiayi"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://www.sujiayi.me/",
+      "sources": [
+        "S180"
+      ]
+    },
+    {
+      "id": "person:qianqian-yang-cmu",
+      "type": "person",
+      "name": "Qianqian Yang",
+      "aliases": [
+        "Qianqian Yang"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://qq-yang.com/",
+      "sources": [
+        "S181"
+      ]
+    },
+    {
+      "id": "person:shamel-fahmi",
+      "type": "person",
+      "name": "Shamel Fahmi",
+      "aliases": [
+        "Shamel Fahmi"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://shamelfahmi.com/",
+      "sources": [
+        "S182"
+      ]
+    },
+    {
+      "id": "person:zhizheng-zhang-galbot",
+      "type": "person",
+      "name": "Zhizheng Zhang",
+      "aliases": [
+        "Zhizheng Zhang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S180"
+      ]
+    },
+    {
+      "id": "organization:casia",
+      "type": "organization",
+      "name": "CASIA",
+      "aliases": [
+        "CASIA"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S180"
+      ]
+    },
+    {
+      "id": "organization:epic-lab",
+      "type": "organization",
+      "name": "EPIC Lab",
+      "aliases": [
+        "EPIC Lab"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S180"
+      ]
+    },
+    {
+      "id": "person:kenji-shimada",
+      "type": "person",
+      "name": "Kenji Shimada",
+      "aliases": [
+        "Kenji Shimada"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S181"
+      ]
+    },
+    {
+      "id": "organization:cerlab",
+      "type": "organization",
+      "name": "CERLAB",
+      "aliases": [
+        "CERLAB"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S181"
+      ]
+    },
+    {
+      "id": "organization:rai-institute",
+      "type": "organization",
+      "name": "Robotics and AI Institute",
+      "aliases": [
+        "Robotics and AI Institute"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S182"
+      ]
+    },
+    {
+      "id": "organization:amazon",
+      "type": "organization",
+      "name": "Amazon",
+      "aliases": [
+        "Amazon"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S182"
       ]
     }
   ],
@@ -4572,6 +4708,62 @@
       ],
       "checked_at": "2026-12-23",
       "first_seen": "2026-12-23",
+      "profile_status": "core"
+    },
+    {
+      "id": "jiayi-su-casia",
+      "name": "苏佳奕 Jiayi Su",
+      "aliases": [
+        "苏佳奕",
+        "Jiayi Su",
+        "Su Jiayi"
+      ],
+      "group": "国内团队",
+      "home": "https://www.sujiayi.me/",
+      "education": "厦门大学计算机科学与技术本科（2022-09至2026）；2026-09起CASIA博士在读，正式学位导师未证实。",
+      "academic": "CASIA、EPIC Lab；VLA操作、世界模型及视频模型（研究路线归纳）。",
+      "industry": "2025-08起银河通用研究实习，接受王鹤和Zhizheng Zhang指导；2025-02至05上海交通大学科研助理。",
+      "sources": [
+        "S180"
+      ],
+      "checked_at": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "profile_status": "core"
+    },
+    {
+      "id": "qianqian-yang-cmu",
+      "name": "Qianqian Yang",
+      "aliases": [
+        "Qianqian Yang"
+      ],
+      "group": "视觉与操作",
+      "home": "https://qq-yang.com/",
+      "education": "UCL机械工程学士；CMU机械工程研究型硕士已获；2026-08起CMU机械工程博士在读，导师Kenji Shimada。",
+      "academic": "CERLAB；第一视角视觉触觉学习和接触丰富型灵巧操作（研究路线归纳）。",
+      "industry": "企业实习未核实。",
+      "sources": [
+        "S181"
+      ],
+      "checked_at": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "profile_status": "core"
+    },
+    {
+      "id": "shamel-fahmi",
+      "name": "Shamel Fahmi",
+      "aliases": [
+        "Shamel Fahmi"
+      ],
+      "group": "机器人学习",
+      "home": "https://shamelfahmi.com/",
+      "education": "本人主页未明示学位授予及导师；MIT阶段与Sangbae Kim研究合作，不是学位导师证据。",
+      "academic": "机器人运动、全身控制与学习型控制（研究路线归纳）；曾在MIT及意大利理工研究院研究。",
+      "industry": "曾任RAI Institute强化学习研究科学家；2026-12-20本人宣布加入Amazon任高级应用科学家兼技术负责人，具体团队未公开。",
+      "sources": [
+        "S182"
+      ],
+      "checked_at": "2026-12-26",
+      "first_seen": "2026-12-26",
       "profile_status": "core"
     }
   ],
@@ -8550,6 +8742,171 @@
       "last_verified": "2026-12-23",
       "subject_id": "person:yongwei-chen-ntu",
       "object_id": "person:zhi-hou-ace"
+    },
+    {
+      "key": "王鹤 He Wang|企业实习指导|苏佳奕 Jiayi Su|银河通用；具体指导起始日未署；非学位导师",
+      "subject": "王鹤 He Wang",
+      "relation": "企业实习指导",
+      "object": "苏佳奕 Jiayi Su",
+      "period": "银河通用；具体指导起始日未署；非学位导师",
+      "status": "verified",
+      "sources": [
+        "S180"
+      ],
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "subject_id": "person:he-wang",
+      "object_id": "person:jiayi-su-casia"
+    },
+    {
+      "key": "Zhizheng Zhang|企业实习指导|苏佳奕 Jiayi Su|银河通用；具体指导起始日未署；非学位导师",
+      "subject": "Zhizheng Zhang",
+      "relation": "企业实习指导",
+      "object": "苏佳奕 Jiayi Su",
+      "period": "银河通用；具体指导起始日未署；非学位导师",
+      "status": "verified",
+      "sources": [
+        "S180"
+      ],
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "subject_id": "person:zhizheng-zhang-galbot",
+      "object_id": "person:jiayi-su-casia"
+    },
+    {
+      "key": "Kenji Shimada|博士指导|Qianqian Yang|2026-08起博士在读；本人主页",
+      "subject": "Kenji Shimada",
+      "relation": "博士指导",
+      "object": "Qianqian Yang",
+      "period": "2026-08起博士在读；本人主页",
+      "status": "verified",
+      "sources": [
+        "S181"
+      ],
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "subject_id": "person:kenji-shimada",
+      "object_id": "person:qianqian-yang-cmu"
+    },
+    {
+      "key": "Sangbae Kim|研究合作|Shamel Fahmi|MIT阶段；具体起止未署；非学位导师",
+      "subject": "Sangbae Kim",
+      "relation": "研究合作",
+      "object": "Shamel Fahmi",
+      "period": "MIT阶段；具体起止未署；非学位导师",
+      "status": "verified",
+      "sources": [
+        "S182"
+      ],
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "subject_id": "person:sangbae-kim",
+      "object_id": "person:shamel-fahmi"
+    },
+    {
+      "key": "苏佳奕 Jiayi Su|博士在读|CASIA|2026-09起",
+      "subject": "苏佳奕 Jiayi Su",
+      "relation": "博士在读",
+      "object": "CASIA",
+      "period": "2026-09起",
+      "status": "verified",
+      "sources": [
+        "S180"
+      ],
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "subject_id": "person:jiayi-su-casia",
+      "object_id": "organization:casia"
+    },
+    {
+      "key": "苏佳奕 Jiayi Su|博士阶段实验室归属|EPIC Lab|2026起；本人主页",
+      "subject": "苏佳奕 Jiayi Su",
+      "relation": "博士阶段实验室归属",
+      "object": "EPIC Lab",
+      "period": "2026起；本人主页",
+      "status": "verified",
+      "sources": [
+        "S180"
+      ],
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "subject_id": "person:jiayi-su-casia",
+      "object_id": "organization:epic-lab"
+    },
+    {
+      "key": "苏佳奕 Jiayi Su|研究实习|GALBOT|2025-08起；本人现列",
+      "subject": "苏佳奕 Jiayi Su",
+      "relation": "研究实习",
+      "object": "GALBOT",
+      "period": "2025-08起；本人现列",
+      "status": "verified",
+      "sources": [
+        "S180"
+      ],
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "subject_id": "person:jiayi-su-casia",
+      "object_id": "organization:galbot"
+    },
+    {
+      "key": "Qianqian Yang|博士在读|Carnegie Mellon University|2026-08起",
+      "subject": "Qianqian Yang",
+      "relation": "博士在读",
+      "object": "Carnegie Mellon University",
+      "period": "2026-08起",
+      "status": "verified",
+      "sources": [
+        "S181"
+      ],
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "subject_id": "person:qianqian-yang-cmu",
+      "object_id": "organization:carnegie-mellon-university"
+    },
+    {
+      "key": "Qianqian Yang|博士阶段实验室归属|CERLAB|2026-08起博士阶段；本人主页",
+      "subject": "Qianqian Yang",
+      "relation": "博士阶段实验室归属",
+      "object": "CERLAB",
+      "period": "2026-08起博士阶段；本人主页",
+      "status": "verified",
+      "sources": [
+        "S181"
+      ],
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "subject_id": "person:qianqian-yang-cmu",
+      "object_id": "organization:cerlab"
+    },
+    {
+      "key": "Shamel Fahmi|历史任职|Robotics and AI Institute|Amazon之前；强化学习研究科学家；起止未署",
+      "subject": "Shamel Fahmi",
+      "relation": "历史任职",
+      "object": "Robotics and AI Institute",
+      "period": "Amazon之前；强化学习研究科学家；起止未署",
+      "status": "verified",
+      "sources": [
+        "S182"
+      ],
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "subject_id": "person:shamel-fahmi",
+      "object_id": "organization:rai-institute"
+    },
+    {
+      "key": "Shamel Fahmi|高级应用科学家兼技术负责人|Amazon|2026-12-20本人公告；不推断FAR归属",
+      "subject": "Shamel Fahmi",
+      "relation": "高级应用科学家兼技术负责人",
+      "object": "Amazon",
+      "period": "2026-12-20本人公告；不推断FAR归属",
+      "status": "verified",
+      "sources": [
+        "S182"
+      ],
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "subject_id": "person:shamel-fahmi",
+      "object_id": "organization:amazon"
     }
   ],
   "pending": [
@@ -10366,6 +10723,83 @@
       ],
       "first_seen": "2026-12-23",
       "last_verified": "2026-12-23"
+    },
+    {
+      "id": "arxiv:2612.41454",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "authors_focus": [
+        "Ying Wu",
+        "Boxuan Dong",
+        "Heshuai Li",
+        "Xuanchen Liu",
+        "Yuanhao Guo",
+        "Junyi Hu",
+        "Weijia Wu",
+        "Zhenxiong Tan",
+        "Weihao Yu"
+      ],
+      "summary": "相同638M动作专家设计与示范训练计划；训练期视频监督，推理直接出动作。",
+      "protocol": "摘要：114项任务WAM胜62、平20；真机四项标准试验72%→78%，干扰26.67%→40%；去视频监督的WAM六组均落后VLA。主干与预训练历史不同。",
+      "sources": [
+        "S183"
+      ],
+      "first_published": "2026-12-24",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "仅摘要署名；不推断机构或师承",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26"
+    },
+    {
+      "id": "arxiv:2612.41437",
+      "title": "RUA-R1",
+      "authors_focus": [
+        "Zhexuan Xu",
+        "Yuchen Yan",
+        "Zuojun Li",
+        "Ke Cheng",
+        "Chao Yu",
+        "Yu Wang"
+      ],
+      "summary": "Qwen3.8-27B纯在线RL，七仿真器、五物理引擎、十本体、13890场景；共享接口与DAGPO。",
+      "protocol": "摘要：四个仿真基准平均80.0%，较基础模型+60.1个百分点；零样本LIBERO-PRO 88.3%；四类真机平台零样本迁移；未复核完整协议。",
+      "sources": [
+        "S184"
+      ],
+      "first_published": "2026-12-24",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "仅摘要署名；不推断机构或师承",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26"
+    },
+    {
+      "id": "arxiv:2612.40531",
+      "title": "Constrained Chunking",
+      "authors_focus": [
+        "Yuxing Qin",
+        "Shuai Tian",
+        "Yuhui Chen",
+        "Yupeng Zheng",
+        "Mingcai Zhou",
+        "Zhengtao Zhang",
+        "Haoran Li",
+        "Dongbin Zhao"
+      ],
+      "summary": "在线RL分离任务奖励与成本感知动作块修正，利用可微成本Critic。",
+      "protocol": "摘要：四项真机任务降低峰值接触力并保持成功率，作者报告约1.5倍收敛速度；未逐项核实基线和样本。RA-L接收为作者自报。",
+      "sources": [
+        "S185"
+      ],
+      "first_published": "2026-12-24",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "仅摘要署名；不推断机构或师承",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26"
     }
   ],
   "sources": [
@@ -11979,6 +12413,60 @@
       "evidence": "作者、冻结规划器三循环框架、仿真和真机中断指标；仅摘要",
       "checked_at": "2026-12-23",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S180",
+      "title": "苏佳奕本人主页",
+      "url": "https://www.sujiayi.me/",
+      "published": "未署更新日",
+      "evidence": "厦大本科、CASIA博士在读、银河通用实习及王鹤与Zhizheng Zhang实习指导",
+      "checked_at": "2026-12-26",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S181",
+      "title": "Qianqian Yang本人主页",
+      "url": "https://qq-yang.com/",
+      "published": "2026-12新闻；整体未署更新日",
+      "evidence": "UCL本科、CMU研究型硕士、2026-08起博士在读、Kenji Shimada博士指导",
+      "checked_at": "2026-12-26",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S182",
+      "title": "Shamel Fahmi本人主页",
+      "url": "https://shamelfahmi.com/",
+      "published": "2026-12-20入职公告",
+      "evidence": "Amazon高级应用科学家兼技术负责人、RAI历史任职及MIT研究合作",
+      "checked_at": "2026-12-26",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S183",
+      "title": "WAM Beats VLA arXiv v1摘要",
+      "url": "https://arxiv.org/abs/2612.41454",
+      "published": "2026-12-24 UTC（北京时间12-25）",
+      "evidence": "作者、114项任务、真机与视频监督消融；仅摘要",
+      "checked_at": "2026-12-26",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S184",
+      "title": "RUA-R1 arXiv v1摘要",
+      "url": "https://arxiv.org/abs/2612.41437",
+      "published": "2026-12-24 UTC（北京时间12-25）",
+      "evidence": "作者、纯在线RL、异构仿真器与评估；仅摘要",
+      "checked_at": "2026-12-26",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S185",
+      "title": "Constrained Chunking arXiv v1摘要",
+      "url": "https://arxiv.org/abs/2612.40531",
+      "published": "2026-12-24 UTC",
+      "evidence": "作者、成本Critic及四项真机任务；RA-L录用为作者自报；仅摘要",
+      "checked_at": "2026-12-26",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -12197,6 +12685,16 @@
       "new_works": 4,
       "new_sources": 6,
       "description": "历史补录Shihua Zhang与陈永炜；明确AsyncRUA两位共同第一作者及CoSiT跨机构署名；新增AsyncRUA、CoSiT、DR-JEPA、LiveRUA四篇12月21日预印本。 截至2026-12-23，人物第74期、实验室第71期、行业第76期为新批次；可见结果各12000字符且截断。仅核验选取线索，未返回及未入库部分和基线前历史待回填。"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "daily_increment",
+      "new_core_profiles": 3,
+      "new_verified_relations": 11,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 6,
+      "description": "历史补录苏佳奕、Qianqian Yang、Shamel Fahmi；区分实习指导、MIT研究合作与学位指导；Fahmi于12月20日自报加入Amazon。新增WAM Beats VLA、RUA-R1、Constrained Chunking三篇12月24日预印本（仅摘要核验）。 截至2026-12-26，三项上游均提供当日结果，各12000字符且截断；12月24–25未取得独立完整结果。仅选取一手核验线索，未返回、未入库部分及基线前历史待回填。"
     }
   ]
 }
