@@ -48,3 +48,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 - 2026-12-23 · [第070讲：稀疏奖励与 GRPO 冷启动](lectures/070-grpo-cold-start.md)
 
 - 2026-12-26 · [第071讲：Critic 加权模仿与机器人纠错](lectures/071-critic-weighted-corrections.md)
+- 2026-12-27 · [第072讲：速度可行域与跨本体动作投影](lectures/072-velocity-feasibility-projection.md)
