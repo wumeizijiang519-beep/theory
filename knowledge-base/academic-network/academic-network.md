@@ -2,9 +2,15 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **57份核心人物档案、273条已证实关系、5项待核实记录、75项研究成果索引**。其中18项为历史代表成果或补录，57项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入57份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **59份核心人物档案、289条已证实关系、5项待核实记录、78项研究成果索引**。其中18项为历史代表成果或补录，60项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入59份完整人物档案。
 
 # 最近更新
+
+**2026年12月27日 增量核验**
+
+- 历史补录薛浩儒与Wenli Xiao，区分博士指导、硕士阶段研究合作、企业实习指导与任职。新增Agent-Guided RL、MoRA-World、ETA0三篇12月23–24日预印本；均核验原始摘要。
+- 新增2份核心档案、16条已证实关系、3项成果、6份来源；原5项待核实不变。
+- 截至2026-12-27，三个上游均有当天已完成新结果，各12000字符截断；12月24–25历史状态均无更新记录，不推断完整历史已读。仅选取一手核验线索；未返回、未入库部分及基线前历史待回填。
 
 **2026年12月26日 增量核验**
 
@@ -187,6 +193,8 @@
 | Max Sobol Mark | Stanford计算机科学B.S.及M.S.，本人称在Stanford期间由Chelsea Finn指导，未分别明确本硕指导范围；CMU计算机博士在读，导师Aviral Kumar。具体起止年份未署。 | 机器人RL、离线到在线策略适应（研究路线归纳）；Optimist三位共同第一作者之一。 | 本次未独立核实企业任职起止。 | [S149](https://maxsobolmark.com/) [S151](https://maxsobolmark.com/optimist/) [S160](https://csd.cs.cmu.edu/people/doctoral-student/max-sobol-mark) |
 | Sreyas Venkataraman | 曾在IIT Kharagpur学习；CMU机器人硕士在读，导师Max Simchowitz和Aviral Kumar。具体此前学位授予年份未署。 | RL、生成模型与表征学习（研究路线归纳）；此前与Aritra Hazra及Balaraman Ravindran开展研究；Optimist三位共同第一作者之一。 | 本次未独立核实企业任职。 | [S150](https://vsreyas.github.io/) [S151](https://maxsobolmark.com/optimist/) |
 | Shamel Fahmi | 本人主页未明示学位授予及导师；MIT阶段与Sangbae Kim研究合作，不是学位导师证据。 | 机器人运动、全身控制与学习型控制（研究路线归纳）；曾在MIT及意大利理工研究院研究。 | 曾任RAI Institute强化学习研究科学家；2026-12-20本人宣布加入Amazon任高级应用科学家兼技术负责人，具体团队未公开。 | [S182](https://shamelfahmi.com/) |
+| 薛浩儒 Haoru Xue | UCSD电子工程学习2018–2021；CMU机器人硕士阶段2022–2024，与Guanya Shi及John Dolan研究合作；2024起UC Berkeley博士在读，导师Shankar Sastry；不推断已毕业。 | BAIR、EMBER Center；长时序推理、通用机器人学习及灵巧控制（研究路线归纳）。 | NVIDIA GEAR博士研究实习2025-05至2026-01，Jim Fan及Yuke Zhu指导；Amazon FAR博士研究实习2026-02起（本人主页现列），Pieter Abbeel及Rocky Duan指导。 | [S186](https://haoruxue.github.io/) |
+| Wenli Xiao | CMU Robotics博士在读，Guanya Shi指导（CMU官方目录确认）；2026-11本人报告通过博士论文开题，不等于毕业。本科学位暂不补录。 | CMU LeCAR Lab；VLA预训练、后训练及真机策略自改进（研究路线归纳）。 | NVIDIA GEAR历史实习2024–2026，Jim Fan及Yuke Zhu科研指导；2026-06加入Physical Intelligence暑期研究，后在Amazon FAR实习（主页现列，起始月未明确）。 | [S187](https://wenlixiao.com/) [S188](https://www.ri.cmu.edu/directory/wenli-xiao) |
 
 ## 视觉与操作
 
@@ -644,6 +652,22 @@ graph TD
 
 证据：[S180](https://www.sujiayi.me/) [S181](https://qq-yang.com/) [S182](https://shamelfahmi.com/)。实习指导及合作不等于正式学位导师。
 
+## Berkeley—CMU—GEAR—FAR：机器人学习研究训练
+
+```mermaid
+flowchart TD
+  SS[Shankar Sastry] -->|博士指导| HX[薛浩儒]
+  GS[Guanya Shi] -->|博士指导| WX[Wenli Xiao]
+  GS ---|硕士阶段研究合作| HX
+  HX -->|历史研究实习| NG[NVIDIA GEAR]
+  WX -->|历史研究实习| NG
+  HX -->|研究实习| AF[Amazon FAR]
+  WX -->|研究实习| AF
+  WX -->|历史暑期研究| PI[Physical Intelligence]
+```
+
+证据：[S186](https://haoruxue.github.io/) [S187](https://wenlixiao.com/) [S188](https://www.ri.cmu.edu/directory/wenli-xiao)。实习及科研合作不是学位师承，主页现列不代表永久任职。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -680,6 +704,7 @@ graph TD
 | 工业移动机器人产学研；机器人Agent与多时间尺度RL（分析） | 梅雪松、张朝辉、边旭；NTU S-Lab、FQC作者 | 传统导航控制经校企合作转向具身产业；反思式训练与执行匹配Critic是两条独立研究路线，不据此推断合作或学术师承。 [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) [S172](https://arxiv.org/html/2612.31345) [S173](https://arxiv.org/abs/2612.30343) |
 | 异步执行、仿真经验迁移及信念状态（分析） | NUS xML Lab、NTU S-Lab与ACE Robotics；DR-JEPA与LiveRUA作者 | AsyncRUA减少等待，LiveRUA处理执行中断，CoSiT将仿真试错转为上下文，DR-JEPA维护潜在状态；不同研究问题及实验，不由此推断共同团队。 [S176](https://arxiv.org/html/2612.35234v1) [S177](https://arxiv.org/html/2612.34071v1) [S178](https://arxiv.org/abs/2612.35193) [S179](https://arxiv.org/abs/2612.34811) |
 | 视频监督、异构在线RL与安全动作块（分析） | WAM Beats VLA、RUA-R1、Constrained Chunking作者 | 分别检验视频监督、仿真器多样性、成本Critic；不能据此推定师承或同一团队。 [S183](https://arxiv.org/abs/2612.41454) [S184](https://arxiv.org/abs/2612.41437) [S185](https://arxiv.org/abs/2612.40531) |
+| 通用智能体与策略后训练（分析） | Berkeley、CMU LeCAR、NVIDIA GEAR及Amazon FAR人才流动；三篇新论文作者 | 研究训练经历与论文技术方向的交叉，不推断正式派系或新师承。 [S186](https://haoruxue.github.io/) [S187](https://wenlixiao.com/) [S188](https://www.ri.cmu.edu/directory/wenli-xiao) [S189](https://arxiv.org/abs/2612.38679) [S190](https://arxiv.org/abs/2612.40964) [S191](https://arxiv.org/abs/2612.40976) |
 
 # 研究成果索引
 
@@ -744,6 +769,9 @@ graph TD
 | WAM Beats VLA on Most Tasks in a Controlled Comparison；2026-12-24 UTC；arXiv预印本 | Ying Wu、Boxuan Dong、Heshuai Li、Xuanchen Liu、Yuanhao Guo、Junyi Hu、Weijia Wu、Zhenxiong Tan、Weihao Yu；仅摘要署名 | 相同638M动作专家设计与示范训练计划；训练期视频监督，推理直接出动作。 摘要：114项任务WAM胜62、平20；真机四项标准试验72%→78%，干扰26.67%→40%；去视频监督的WAM六组均落后VLA。主干与预训练历史不同。 | [S183](https://arxiv.org/abs/2612.41454) |
 | RUA-R1；2026-12-24 UTC；arXiv预印本 | Zhexuan Xu、Yuchen Yan、Zuojun Li、Ke Cheng、Chao Yu、Yu Wang；仅摘要署名 | Qwen3.8-27B纯在线RL，七仿真器、五物理引擎、十本体、13890场景；共享接口与DAGPO。 摘要：四个仿真基准平均80.0%，较基础模型+60.1个百分点；零样本LIBERO-PRO 88.3%；四类真机平台零样本迁移；未复核完整协议。 | [S184](https://arxiv.org/abs/2612.41437) |
 | Constrained Chunking；2026-12-24 UTC；arXiv预印本 | Yuxing Qin、Shuai Tian、Yuhui Chen、Yupeng Zheng、Mingcai Zhou、Zhengtao Zhang、Haoran Li、Dongbin Zhao；仅摘要署名 | 在线RL分离任务奖励与成本感知动作块修正，利用可微成本Critic。 摘要：四项真机任务降低峰值接触力并保持成功率，作者报告约1.5倍收敛速度；未逐项核实基线和样本。RA-L接收为作者自报。 | [S185](https://arxiv.org/abs/2612.40531) |
+| Agent-Guided Reinforcement Learning for Robot Policy Improvement；2026-12-23；预印本 | Weijun Dong、Carl Qi、Mingyuan Zhang、Manikantan Nambi、Lillian J. Ratliff、Jeroen Vanbaar、Dylan Randle、Jose Barreiros；仅摘要署名 | 推理Agent异步分析失败轨迹，提出修正动作，软模仿与RL联合训练。 摘要：10项LIBERO仿真操作、400 episode交互预算，归一化成功吞吐量为最强纯RL基线的6.9倍；不是成功率倍数。 | [S189](https://arxiv.org/abs/2612.38679) |
+| MoRA-World: A World Robots Can Practice In；2026-12-24；预印本 | Ye Fang、Shuai Yang、Xin Ma、Yixuan Li、Dongzhou Cheng、Tong Wu；仅摘要署名 | 用物理引导和视频生成结合的混合仿真，OMP从少量示教生成视觉训练数据。 摘要：超过5000小时、七种机器人平台及人手；3项桌面和2项移动真机任务平均成功率18%→66%（+48个百分点）；24fps为交互视频，不是控制频率。 | [S190](https://arxiv.org/abs/2612.40964) |
+| ETA0: On the Emergence of Robot Use Capabilities in Agentic Models；2026-12-24；预印本 | Yifei Zhang、Zezheng Huai、Jinhao Wu、Kai Lv、Xipeng Qiu；仅摘要署名 | 27B Agent通过OpenETA执行、观察和更新计划。 摘要：仅仿真2083条成功轨迹训练，24项RoboCasa厨房任务25.0%→50.4%；另一个真实及仿真混合训练完整模型在Franka完成29/30次，不能混用配置。 | [S191](https://arxiv.org/abs/2612.40976) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -772,7 +800,7 @@ graph TD
 
 # 关系证据明细
 
-以下273条为截至2026年12月26日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下289条为截至2026年12月27日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -896,6 +924,16 @@ graph TD
 | Zhizheng Zhang | 企业实习指导 | 苏佳奕 Jiayi Su | 银河通用；具体指导起始日未署；非学位导师 | [S180](https://www.sujiayi.me/) |
 | Kenji Shimada | 博士指导 | Qianqian Yang | 2026-08起博士在读；本人主页 | [S181](https://qq-yang.com/) |
 | Sangbae Kim | 研究合作 | Shamel Fahmi | MIT阶段；具体起止未署；非学位导师 | [S182](https://shamelfahmi.com/) |
+| Shankar Sastry | 博士指导 | 薛浩儒 Haoru Xue | 2024起博士在读；本人主页 | [S186](https://haoruxue.github.io/) |
+| Guanya Shi | 硕士阶段研究合作 | 薛浩儒 Haoru Xue | 2022–2024 CMU；非正式学位导师推断 | [S186](https://haoruxue.github.io/) |
+| John Dolan | 硕士阶段研究合作 | 薛浩儒 Haoru Xue | 2022–2024 CMU；非正式学位导师推断 | [S186](https://haoruxue.github.io/) |
+| Jim Fan | 企业实习指导 | 薛浩儒 Haoru Xue | 2025-05至2026-01 NVIDIA GEAR | [S186](https://haoruxue.github.io/) |
+| Yuke Zhu | 企业实习指导 | 薛浩儒 Haoru Xue | 2025-05至2026-01 NVIDIA GEAR | [S186](https://haoruxue.github.io/) |
+| Pieter Abbeel | 企业实习指导 | 薛浩儒 Haoru Xue | 2026-02起 Amazon FAR | [S186](https://haoruxue.github.io/) |
+| Rocky Duan | 企业实习指导 | 薛浩儒 Haoru Xue | 2026-02起 Amazon FAR | [S186](https://haoruxue.github.io/) |
+| Guanya Shi | 博士指导 | Wenli Xiao | 博士在读；2026-11开题；起始日期未核验 | [S187](https://wenlixiao.com/) [S188](https://www.ri.cmu.edu/directory/wenli-xiao) |
+| Jim Fan | 企业实习指导 | Wenli Xiao | 2024–2026 NVIDIA GEAR | [S187](https://wenlixiao.com/) |
+| Yuke Zhu | 企业实习指导 | Wenli Xiao | 2024–2026 NVIDIA GEAR | [S187](https://wenlixiao.com/) |
 
 ## 学术机构、企业任职与创业
 
@@ -975,6 +1013,12 @@ graph TD
 | Qianqian Yang | 博士阶段实验室归属 | CERLAB | 2026-08起博士阶段；本人主页 | [S181](https://qq-yang.com/) |
 | Shamel Fahmi | 历史任职 | Robotics and AI Institute | Amazon之前；强化学习研究科学家；起止未署 | [S182](https://shamelfahmi.com/) |
 | Shamel Fahmi | 高级应用科学家兼技术负责人 | Amazon | 2026-12-20本人公告；不推断FAR归属 | [S182](https://shamelfahmi.com/) |
+| 薛浩儒 Haoru Xue | 历史研究实习 | NVIDIA GEAR | 2025-05至2026-01 | [S186](https://haoruxue.github.io/) |
+| 薛浩儒 Haoru Xue | 研究实习 | Amazon FAR | 2026-02起；本人主页现列 | [S186](https://haoruxue.github.io/) |
+| Wenli Xiao | 实验室归属 | CMU LeCAR Lab | CMU官方目录现列；起始未署 | [S188](https://www.ri.cmu.edu/directory/wenli-xiao) |
+| Wenli Xiao | 历史研究实习 | NVIDIA GEAR | 2024–2026 | [S187](https://wenlixiao.com/) |
+| Wenli Xiao | 历史暑期研究 | Physical Intelligence | 2026-06加入；结束月未署 | [S187](https://wenlixiao.com/) |
+| Wenli Xiao | 研究实习 | Amazon FAR | 本人主页现列；起始月未署 | [S187](https://wenlixiao.com/) |
 
 ## 论文合作与项目角色
 
@@ -1280,3 +1324,9 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S183 WAM Beats VLA arXiv v1摘要](https://arxiv.org/abs/2612.41454) | 2026-12-24 UTC（北京时间12-25） | 作者、114项任务、真机与视频监督消融；仅摘要；核验2026-12-26 |
 | [S184 RUA-R1 arXiv v1摘要](https://arxiv.org/abs/2612.41437) | 2026-12-24 UTC（北京时间12-25） | 作者、纯在线RL、异构仿真器与评估；仅摘要；核验2026-12-26 |
 | [S185 Constrained Chunking arXiv v1摘要](https://arxiv.org/abs/2612.40531) | 2026-12-24 UTC | 作者、成本Critic及四项真机任务；RA-L录用为作者自报；仅摘要；核验2026-12-26 |
+| [S186 Haoru Xue本人主页](https://haoruxue.github.io/) | 未署整体更新日；新闻列2026-12 | 教育、博士指导、硕士阶段研究合作、企业实习时间与指导；核验2026-12-27 |
+| [S187 Wenli Xiao本人主页](https://wenlixiao.com/) | 未署整体更新日；新闻列2026-12 | 博士在读、11月开题、NVIDIA/PI/Amazon实习、研究方向；核验2026-12-27 |
+| [S188 CMU Robotics Institute Wenli Xiao官方档案](https://www.ri.cmu.edu/directory/wenli-xiao) | 未署更新日 | 博士生、Guanya Shi导师、LeCAR Lab；核验2026-12-27 |
+| [S189 Agent-Guided Reinforcement Learning arXiv v1摘要](https://arxiv.org/abs/2612.38679) | 2026-12-23 UTC | 作者、异步诊断、软模仿、400 episode及10项LIBERO任务；仅摘要；核验2026-12-27 |
+| [S190 MoRA-World arXiv v1摘要](https://arxiv.org/abs/2612.40964) | 2026-12-24 UTC | 作者、混合仿真、5000+小时与五项真机任务；仅摘要；核验2026-12-27 |
+| [S191 ETA0 arXiv v1摘要](https://arxiv.org/abs/2612.40976) | 2026-12-24 UTC | 作者、OpenETA、仿真轨迹与真机指标；仅摘要；核验2026-12-27 |

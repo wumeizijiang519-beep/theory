@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 57,
-    "verified_relations": 273,
+    "core_profiles": 59,
+    "verified_relations": 289,
     "pending_items": 5,
-    "works": 75,
-    "source_references": 185,
-    "history_scope": "截至2026-12-26，三项上游均提供当日结果，各12000字符且截断；12月24–25未取得独立完整结果。仅选取一手核验线索，未返回、未入库部分及基线前历史待回填。"
+    "works": 78,
+    "source_references": 191,
+    "history_scope": "截至2026-12-27，三个上游均有当天已完成新结果，各12000字符截断；12月24–25历史状态均无更新记录，不推断完整历史已读。仅选取一手核验线索；未返回、未入库部分及基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -43,7 +43,8 @@
       "identity_url": "https://www.amazon.science/author/pieter-abbeel",
       "sources": [
         "S01",
-        "S02"
+        "S02",
+        "S186"
       ]
     },
     {
@@ -204,7 +205,9 @@
         "S16",
         "S17",
         "S18",
-        "S37"
+        "S37",
+        "S186",
+        "S187"
       ]
     },
     {
@@ -394,7 +397,9 @@
       "identity_scope": "named organization or work",
       "sources": [
         "S01",
-        "S130"
+        "S130",
+        "S186",
+        "S187"
       ]
     },
     {
@@ -409,7 +414,8 @@
       "sources": [
         "S40",
         "S05",
-        "S08"
+        "S08",
+        "S187"
       ]
     },
     {
@@ -464,7 +470,9 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "named organization or work",
       "sources": [
-        "S37"
+        "S37",
+        "S186",
+        "S187"
       ]
     },
     {
@@ -477,7 +485,9 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "limited to the cited relationship or paper; verify before merging new records",
       "sources": [
-        "S37"
+        "S37",
+        "S186",
+        "S187"
       ]
     },
     {
@@ -1530,7 +1540,10 @@
       "identity_scope": "限于所引一手来源与对应关系",
       "sources": [
         "S84",
-        "S85"
+        "S85",
+        "S186",
+        "S187",
+        "S188"
       ]
     },
     {
@@ -1543,7 +1556,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "限于所引一手来源与对应关系",
       "sources": [
-        "S85"
+        "S85",
+        "S188"
       ]
     },
     {
@@ -1994,7 +2008,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "限于所引一手资料与具体关系",
       "sources": [
-        "S104"
+        "S104",
+        "S186"
       ]
     },
     {
@@ -3624,6 +3639,60 @@
       "sources": [
         "S182"
       ]
+    },
+    {
+      "id": "person:haoru-xue",
+      "type": "person",
+      "name": "薛浩儒 Haoru Xue",
+      "aliases": [
+        "薛浩儒",
+        "Haoru Xue"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://haoruxue.github.io/",
+      "sources": [
+        "S186"
+      ]
+    },
+    {
+      "id": "person:wenli-xiao",
+      "type": "person",
+      "name": "Wenli Xiao",
+      "aliases": [
+        "Wenli Xiao"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://wenlixiao.com/",
+      "sources": [
+        "S187",
+        "S188"
+      ]
+    },
+    {
+      "id": "person:john-dolan",
+      "type": "person",
+      "name": "John Dolan",
+      "aliases": [
+        "John Dolan"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S186"
+      ]
+    },
+    {
+      "id": "person:rocky-duan",
+      "type": "person",
+      "name": "Rocky Duan",
+      "aliases": [
+        "Rocky Duan"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S186"
+      ]
     }
   ],
   "profiles": [
@@ -4764,6 +4833,44 @@
       ],
       "checked_at": "2026-12-26",
       "first_seen": "2026-12-26",
+      "profile_status": "core"
+    },
+    {
+      "id": "haoru-xue",
+      "name": "薛浩儒 Haoru Xue",
+      "aliases": [
+        "薛浩儒",
+        "Haoru Xue"
+      ],
+      "group": "机器人学习",
+      "home": "https://haoruxue.github.io/",
+      "education": "UCSD电子工程学习2018–2021；CMU机器人硕士阶段2022–2024，与Guanya Shi及John Dolan研究合作；2024起UC Berkeley博士在读，导师Shankar Sastry；不推断已毕业。",
+      "academic": "BAIR、EMBER Center；长时序推理、通用机器人学习及灵巧控制（研究路线归纳）。",
+      "industry": "NVIDIA GEAR博士研究实习2025-05至2026-01，Jim Fan及Yuke Zhu指导；Amazon FAR博士研究实习2026-02起（本人主页现列），Pieter Abbeel及Rocky Duan指导。",
+      "sources": [
+        "S186"
+      ],
+      "checked_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "profile_status": "core"
+    },
+    {
+      "id": "wenli-xiao",
+      "name": "Wenli Xiao",
+      "aliases": [
+        "Wenli Xiao"
+      ],
+      "group": "机器人学习",
+      "home": "https://wenlixiao.com/",
+      "education": "CMU Robotics博士在读，Guanya Shi指导（CMU官方目录确认）；2026-11本人报告通过博士论文开题，不等于毕业。本科学位暂不补录。",
+      "academic": "CMU LeCAR Lab；VLA预训练、后训练及真机策略自改进（研究路线归纳）。",
+      "industry": "NVIDIA GEAR历史实习2024–2026，Jim Fan及Yuke Zhu科研指导；2026-06加入Physical Intelligence暑期研究，后在Amazon FAR实习（主页现列，起始月未明确）。",
+      "sources": [
+        "S187",
+        "S188"
+      ],
+      "checked_at": "2026-12-27",
+      "first_seen": "2026-12-27",
       "profile_status": "core"
     }
   ],
@@ -8907,6 +9014,247 @@
       "last_verified": "2026-12-26",
       "subject_id": "person:shamel-fahmi",
       "object_id": "organization:amazon"
+    },
+    {
+      "key": "Shankar Sastry|博士指导|薛浩儒 Haoru Xue|2024起博士在读；本人主页",
+      "subject": "Shankar Sastry",
+      "relation": "博士指导",
+      "object": "薛浩儒 Haoru Xue",
+      "period": "2024起博士在读；本人主页",
+      "status": "verified",
+      "sources": [
+        "S186"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:shankar-sastry",
+      "object_id": "person:haoru-xue"
+    },
+    {
+      "key": "Guanya Shi|硕士阶段研究合作|薛浩儒 Haoru Xue|2022–2024 CMU；非正式学位导师推断",
+      "subject": "Guanya Shi",
+      "relation": "硕士阶段研究合作",
+      "object": "薛浩儒 Haoru Xue",
+      "period": "2022–2024 CMU；非正式学位导师推断",
+      "status": "verified",
+      "sources": [
+        "S186"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:guanya-shi",
+      "object_id": "person:haoru-xue"
+    },
+    {
+      "key": "John Dolan|硕士阶段研究合作|薛浩儒 Haoru Xue|2022–2024 CMU；非正式学位导师推断",
+      "subject": "John Dolan",
+      "relation": "硕士阶段研究合作",
+      "object": "薛浩儒 Haoru Xue",
+      "period": "2022–2024 CMU；非正式学位导师推断",
+      "status": "verified",
+      "sources": [
+        "S186"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:john-dolan",
+      "object_id": "person:haoru-xue"
+    },
+    {
+      "key": "Jim Fan|企业实习指导|薛浩儒 Haoru Xue|2025-05至2026-01 NVIDIA GEAR",
+      "subject": "Jim Fan",
+      "relation": "企业实习指导",
+      "object": "薛浩儒 Haoru Xue",
+      "period": "2025-05至2026-01 NVIDIA GEAR",
+      "status": "verified",
+      "sources": [
+        "S186"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:jim-fan",
+      "object_id": "person:haoru-xue"
+    },
+    {
+      "key": "Yuke Zhu|企业实习指导|薛浩儒 Haoru Xue|2025-05至2026-01 NVIDIA GEAR",
+      "subject": "Yuke Zhu",
+      "relation": "企业实习指导",
+      "object": "薛浩儒 Haoru Xue",
+      "period": "2025-05至2026-01 NVIDIA GEAR",
+      "status": "verified",
+      "sources": [
+        "S186"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:yuke-zhu",
+      "object_id": "person:haoru-xue"
+    },
+    {
+      "key": "Pieter Abbeel|企业实习指导|薛浩儒 Haoru Xue|2026-02起 Amazon FAR",
+      "subject": "Pieter Abbeel",
+      "relation": "企业实习指导",
+      "object": "薛浩儒 Haoru Xue",
+      "period": "2026-02起 Amazon FAR",
+      "status": "verified",
+      "sources": [
+        "S186"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:pieter-abbeel",
+      "object_id": "person:haoru-xue"
+    },
+    {
+      "key": "Rocky Duan|企业实习指导|薛浩儒 Haoru Xue|2026-02起 Amazon FAR",
+      "subject": "Rocky Duan",
+      "relation": "企业实习指导",
+      "object": "薛浩儒 Haoru Xue",
+      "period": "2026-02起 Amazon FAR",
+      "status": "verified",
+      "sources": [
+        "S186"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:rocky-duan",
+      "object_id": "person:haoru-xue"
+    },
+    {
+      "key": "薛浩儒 Haoru Xue|历史研究实习|NVIDIA GEAR|2025-05至2026-01",
+      "subject": "薛浩儒 Haoru Xue",
+      "relation": "历史研究实习",
+      "object": "NVIDIA GEAR",
+      "period": "2025-05至2026-01",
+      "status": "verified",
+      "sources": [
+        "S186"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:haoru-xue",
+      "object_id": "organization:nvidia-gear"
+    },
+    {
+      "key": "薛浩儒 Haoru Xue|研究实习|Amazon FAR|2026-02起；本人主页现列",
+      "subject": "薛浩儒 Haoru Xue",
+      "relation": "研究实习",
+      "object": "Amazon FAR",
+      "period": "2026-02起；本人主页现列",
+      "status": "verified",
+      "sources": [
+        "S186"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:haoru-xue",
+      "object_id": "organization:amazon-far"
+    },
+    {
+      "key": "Guanya Shi|博士指导|Wenli Xiao|博士在读；2026-11开题；起始日期未核验",
+      "subject": "Guanya Shi",
+      "relation": "博士指导",
+      "object": "Wenli Xiao",
+      "period": "博士在读；2026-11开题；起始日期未核验",
+      "status": "verified",
+      "sources": [
+        "S187",
+        "S188"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:guanya-shi",
+      "object_id": "person:wenli-xiao"
+    },
+    {
+      "key": "Jim Fan|企业实习指导|Wenli Xiao|2024–2026 NVIDIA GEAR",
+      "subject": "Jim Fan",
+      "relation": "企业实习指导",
+      "object": "Wenli Xiao",
+      "period": "2024–2026 NVIDIA GEAR",
+      "status": "verified",
+      "sources": [
+        "S187"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:jim-fan",
+      "object_id": "person:wenli-xiao"
+    },
+    {
+      "key": "Yuke Zhu|企业实习指导|Wenli Xiao|2024–2026 NVIDIA GEAR",
+      "subject": "Yuke Zhu",
+      "relation": "企业实习指导",
+      "object": "Wenli Xiao",
+      "period": "2024–2026 NVIDIA GEAR",
+      "status": "verified",
+      "sources": [
+        "S187"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:yuke-zhu",
+      "object_id": "person:wenli-xiao"
+    },
+    {
+      "key": "Wenli Xiao|实验室归属|CMU LeCAR Lab|CMU官方目录现列；起始未署",
+      "subject": "Wenli Xiao",
+      "relation": "实验室归属",
+      "object": "CMU LeCAR Lab",
+      "period": "CMU官方目录现列；起始未署",
+      "status": "verified",
+      "sources": [
+        "S188"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:wenli-xiao",
+      "object_id": "organization:cmu-lecar"
+    },
+    {
+      "key": "Wenli Xiao|历史研究实习|NVIDIA GEAR|2024–2026",
+      "subject": "Wenli Xiao",
+      "relation": "历史研究实习",
+      "object": "NVIDIA GEAR",
+      "period": "2024–2026",
+      "status": "verified",
+      "sources": [
+        "S187"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:wenli-xiao",
+      "object_id": "organization:nvidia-gear"
+    },
+    {
+      "key": "Wenli Xiao|历史暑期研究|Physical Intelligence|2026-06加入；结束月未署",
+      "subject": "Wenli Xiao",
+      "relation": "历史暑期研究",
+      "object": "Physical Intelligence",
+      "period": "2026-06加入；结束月未署",
+      "status": "verified",
+      "sources": [
+        "S187"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:wenli-xiao",
+      "object_id": "organization:physical-intelligence"
+    },
+    {
+      "key": "Wenli Xiao|研究实习|Amazon FAR|本人主页现列；起始月未署",
+      "subject": "Wenli Xiao",
+      "relation": "研究实习",
+      "object": "Amazon FAR",
+      "period": "本人主页现列；起始月未署",
+      "status": "verified",
+      "sources": [
+        "S187"
+      ],
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "subject_id": "person:wenli-xiao",
+      "object_id": "organization:amazon-far"
     }
   ],
   "pending": [
@@ -10800,6 +11148,79 @@
       "affiliation_scope": "仅摘要署名；不推断机构或师承",
       "first_seen": "2026-12-26",
       "last_verified": "2026-12-26"
+    },
+    {
+      "id": "arxiv:2612.38679",
+      "title": "Agent-Guided Reinforcement Learning for Robot Policy Improvement",
+      "authors_focus": [
+        "Weijun Dong",
+        "Carl Qi",
+        "Mingyuan Zhang",
+        "Manikantan Nambi",
+        "Lillian J. Ratliff",
+        "Jeroen Vanbaar",
+        "Dylan Randle",
+        "Jose Barreiros"
+      ],
+      "summary": "推理Agent异步分析失败轨迹，提出修正动作，软模仿与RL联合训练。",
+      "protocol": "摘要：10项LIBERO仿真操作、400 episode交互预算，归一化成功吞吐量为最强纯RL基线的6.9倍；不是成功率倍数。",
+      "sources": [
+        "S189"
+      ],
+      "first_published": "2026-12-23",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "仅核验摘要署名（部分代表作者）；不推断机构或师承",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27"
+    },
+    {
+      "id": "arxiv:2612.40964",
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "authors_focus": [
+        "Ye Fang",
+        "Shuai Yang",
+        "Xin Ma",
+        "Yixuan Li",
+        "Dongzhou Cheng",
+        "Tong Wu"
+      ],
+      "summary": "用物理引导和视频生成结合的混合仿真，OMP从少量示教生成视觉训练数据。",
+      "protocol": "摘要：超过5000小时、七种机器人平台及人手；3项桌面和2项移动真机任务平均成功率18%→66%（+48个百分点）；24fps为交互视频，不是控制频率。",
+      "sources": [
+        "S190"
+      ],
+      "first_published": "2026-12-24",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "仅核验摘要署名（部分代表作者）；不推断机构或师承",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27"
+    },
+    {
+      "id": "arxiv:2612.40976",
+      "title": "ETA0: On the Emergence of Robot Use Capabilities in Agentic Models",
+      "authors_focus": [
+        "Yifei Zhang",
+        "Zezheng Huai",
+        "Jinhao Wu",
+        "Kai Lv",
+        "Xipeng Qiu"
+      ],
+      "summary": "27B Agent通过OpenETA执行、观察和更新计划。",
+      "protocol": "摘要：仅仿真2083条成功轨迹训练，24项RoboCasa厨房任务25.0%→50.4%；另一个真实及仿真混合训练完整模型在Franka完成29/30次，不能混用配置。",
+      "sources": [
+        "S191"
+      ],
+      "first_published": "2026-12-24",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "仅核验摘要署名（部分代表作者）；不推断机构或师承",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27"
     }
   ],
   "sources": [
@@ -12467,6 +12888,60 @@
       "evidence": "作者、成本Critic及四项真机任务；RA-L录用为作者自报；仅摘要",
       "checked_at": "2026-12-26",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S186",
+      "title": "Haoru Xue本人主页",
+      "url": "https://haoruxue.github.io/",
+      "published": "未署整体更新日；新闻列2026-12",
+      "evidence": "教育、博士指导、硕士阶段研究合作、企业实习时间与指导",
+      "checked_at": "2026-12-27",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S187",
+      "title": "Wenli Xiao本人主页",
+      "url": "https://wenlixiao.com/",
+      "published": "未署整体更新日；新闻列2026-12",
+      "evidence": "博士在读、11月开题、NVIDIA/PI/Amazon实习、研究方向",
+      "checked_at": "2026-12-27",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S188",
+      "title": "CMU Robotics Institute Wenli Xiao官方档案",
+      "url": "https://www.ri.cmu.edu/directory/wenli-xiao",
+      "published": "未署更新日",
+      "evidence": "博士生、Guanya Shi导师、LeCAR Lab",
+      "checked_at": "2026-12-27",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S189",
+      "title": "Agent-Guided Reinforcement Learning arXiv v1摘要",
+      "url": "https://arxiv.org/abs/2612.38679",
+      "published": "2026-12-23 UTC",
+      "evidence": "作者、异步诊断、软模仿、400 episode及10项LIBERO任务；仅摘要",
+      "checked_at": "2026-12-27",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S190",
+      "title": "MoRA-World arXiv v1摘要",
+      "url": "https://arxiv.org/abs/2612.40964",
+      "published": "2026-12-24 UTC",
+      "evidence": "作者、混合仿真、5000+小时与五项真机任务；仅摘要",
+      "checked_at": "2026-12-27",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S191",
+      "title": "ETA0 arXiv v1摘要",
+      "url": "https://arxiv.org/abs/2612.40976",
+      "published": "2026-12-24 UTC",
+      "evidence": "作者、OpenETA、仿真轨迹与真机指标；仅摘要",
+      "checked_at": "2026-12-27",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -12695,6 +13170,16 @@
       "new_works": 3,
       "new_sources": 6,
       "description": "历史补录苏佳奕、Qianqian Yang、Shamel Fahmi；区分实习指导、MIT研究合作与学位指导；Fahmi于12月20日自报加入Amazon。新增WAM Beats VLA、RUA-R1、Constrained Chunking三篇12月24日预印本（仅摘要核验）。 截至2026-12-26，三项上游均提供当日结果，各12000字符且截断；12月24–25未取得独立完整结果。仅选取一手核验线索，未返回、未入库部分及基线前历史待回填。"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 16,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 6,
+      "description": "历史补录薛浩儒与Wenli Xiao，区分博士指导、硕士阶段研究合作、企业实习指导与任职。新增Agent-Guided RL、MoRA-World、ETA0三篇12月23–24日预印本；均核验原始摘要。 截至2026-12-27，三个上游均有当天已完成新结果，各12000字符截断；12月24–25历史状态均无更新记录，不推断完整历史已读。仅选取一手核验线索；未返回、未入库部分及基线前历史待回填。"
     }
   ]
 }
