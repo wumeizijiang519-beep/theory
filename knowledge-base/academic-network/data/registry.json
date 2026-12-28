@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 59,
-    "verified_relations": 289,
+    "core_profiles": 62,
+    "verified_relations": 309,
     "pending_items": 5,
-    "works": 78,
-    "source_references": 191,
-    "history_scope": "截至2026-12-27，三个上游均有当天已完成新结果，各12000字符截断；12月24–25历史状态均无更新记录，不推断完整历史已读。仅选取一手核验线索；未返回、未入库部分及基线前历史待回填。"
+    "works": 81,
+    "source_references": 198,
+    "history_scope": "截至2026-12-28，三项上游均有当日已完成结果，各12000字符截断；仅选取一手核验线索。未返回、未入库部分及基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -88,7 +88,10 @@
       "sources": [
         "S05",
         "S06",
-        "S44"
+        "S44",
+        "S192",
+        "S193",
+        "S196"
       ]
     },
     {
@@ -415,7 +418,9 @@
         "S40",
         "S05",
         "S08",
-        "S187"
+        "S187",
+        "S192",
+        "S193"
       ]
     },
     {
@@ -3363,7 +3368,8 @@
       "identity_scope": "所引官方学校资料",
       "sources": [
         "S169",
-        "S171"
+        "S171",
+        "S194"
       ]
     },
     {
@@ -3572,7 +3578,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "限于所引一手证据",
       "sources": [
-        "S180"
+        "S180",
+        "S195"
       ]
     },
     {
@@ -3692,6 +3699,261 @@
       "identity_scope": "限于所引一手证据",
       "sources": [
         "S186"
+      ]
+    },
+    {
+      "id": "person:bo-ai",
+      "type": "person",
+      "name": "Bo Ai",
+      "aliases": [
+        "Bo Ai"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://albertboai.com/",
+      "sources": [
+        "S192",
+        "S193",
+        "S196"
+      ]
+    },
+    {
+      "id": "person:haoyun-tang",
+      "type": "person",
+      "name": "Haoyun Tang",
+      "aliases": [
+        "Haoyun Tang"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://haoyunt.github.io/",
+      "sources": [
+        "S194"
+      ]
+    },
+    {
+      "id": "person:jiawei-he",
+      "type": "person",
+      "name": "Jiawei He",
+      "aliases": [
+        "Jiawei He"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://jiaweihe.com/index.html",
+      "sources": [
+        "S195"
+      ]
+    },
+    {
+      "id": "person:hao-su",
+      "type": "person",
+      "name": "Hao Su",
+      "aliases": [
+        "Hao Su",
+        "苏昊"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S192",
+        "S193"
+      ]
+    },
+    {
+      "id": "person:henrik-i-christensen",
+      "type": "person",
+      "name": "Henrik I. Christensen",
+      "aliases": [
+        "Henrik I. Christensen",
+        "Henrik Christensen"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S192",
+        "S193"
+      ]
+    },
+    {
+      "id": "person:david-hsu",
+      "type": "person",
+      "name": "David Hsu",
+      "aliases": [
+        "David Hsu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S192"
+      ]
+    },
+    {
+      "id": "person:zhaoxiang-zhang",
+      "type": "person",
+      "name": "张兆翔 Zhaoxiang Zhang",
+      "aliases": [
+        "张兆翔 Zhaoxiang Zhang",
+        "张兆翔",
+        "Zhaoxiang Zhang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S195"
+      ]
+    },
+    {
+      "id": "person:haoran-wen",
+      "type": "person",
+      "name": "Haoran Wen",
+      "aliases": [
+        "Haoran Wen"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S194"
+      ]
+    },
+    {
+      "id": "person:zehao-huang",
+      "type": "person",
+      "name": "Zehao Huang",
+      "aliases": [
+        "Zehao Huang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S195"
+      ]
+    },
+    {
+      "id": "person:naiyan-wang",
+      "type": "person",
+      "name": "Naiyan Wang",
+      "aliases": [
+        "Naiyan Wang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S195"
+      ]
+    },
+    {
+      "id": "organization:stanford-university",
+      "type": "organization",
+      "name": "Stanford University",
+      "aliases": [
+        "Stanford University",
+        "Stanford",
+        "斯坦福大学"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S192",
+        "S193"
+      ]
+    },
+    {
+      "id": "organization:uc-san-diego",
+      "type": "organization",
+      "name": "UC San Diego",
+      "aliases": [
+        "UC San Diego",
+        "UCSD"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S192",
+        "S193"
+      ]
+    },
+    {
+      "id": "organization:li-auto",
+      "type": "organization",
+      "name": "理想汽车 Li Auto",
+      "aliases": [
+        "理想汽车 Li Auto",
+        "理想汽车",
+        "Li Auto"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S194"
+      ]
+    },
+    {
+      "id": "organization:baai",
+      "type": "organization",
+      "name": "北京智源人工智能研究院 BAAI",
+      "aliases": [
+        "北京智源人工智能研究院 BAAI",
+        "BAAI",
+        "北京智源人工智能研究院",
+        "智源"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S195"
+      ]
+    },
+    {
+      "id": "organization:xyz-embodied-ai",
+      "type": "organization",
+      "name": "星源智 XYZ Embodied AI",
+      "aliases": [
+        "星源智 XYZ Embodied AI",
+        "星源智",
+        "XYZ Embodied AI"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S195"
+      ]
+    },
+    {
+      "id": "organization:xyz-asr",
+      "type": "organization",
+      "name": "XYZ-ASR",
+      "aliases": [
+        "XYZ-ASR"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S195"
+      ]
+    },
+    {
+      "id": "organization:tusimple",
+      "type": "organization",
+      "name": "TuSimple",
+      "aliases": [
+        "TuSimple"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S195"
+      ]
+    },
+    {
+      "id": "person:shresth-grover",
+      "type": "person",
+      "name": "Shresth Grover",
+      "aliases": [
+        "Shresth Grover"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据",
+      "sources": [
+        "S192",
+        "S196"
       ]
     }
   ],
@@ -4871,6 +5133,62 @@
       ],
       "checked_at": "2026-12-27",
       "first_seen": "2026-12-27",
+      "profile_status": "core"
+    },
+    {
+      "id": "bo-ai",
+      "name": "Bo Ai",
+      "aliases": [
+        "Bo Ai"
+      ],
+      "group": "机器人学习",
+      "home": "https://albertboai.com/",
+      "education": "NUS计算机本科、统计学第二专业，本科David Hsu指导；2024秋进入UCSD博士阶段，Hao Su与Henrik I. Christensen指导；2026-03-15宣布转往Stanford，现Stanford计算机博士一年级，Chelsea Finn指导；未取得博士学位。",
+      "academic": "跨本体迁移与机器人世界模型（研究路线归纳）；CORES共同作者。",
+      "industry": "2025-09-16宣布当年秋季赴Physical Intelligence实习；个人主页自报领导跨本体迁移研究，具体实习结束时间未署。",
+      "sources": [
+        "S192",
+        "S193",
+        "S196"
+      ],
+      "checked_at": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "profile_status": "core"
+    },
+    {
+      "id": "haoyun-tang",
+      "name": "Haoyun Tang",
+      "aliases": [
+        "Haoyun Tang"
+      ],
+      "group": "国内团队",
+      "home": "https://haoyunt.github.io/",
+      "education": "新疆大学数学与应用数学学士2022-09至2026-06；西安交大应用数学硕士2026-09起在读，正式学位导师未核实。",
+      "academic": "具身Agent、世界模型和VLM/VLA后训练（研究路线归纳）。",
+      "industry": "2026-12-24本人宣布加入理想汽车上海基础模型团队任研究实习生，Haoran Wen企业指导；非正式员工或学位导师证据。此前在北大、港大、灵心巧手、美团、自动化所实习，未逐段核验起止。",
+      "sources": [
+        "S194"
+      ],
+      "checked_at": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "profile_status": "core"
+    },
+    {
+      "id": "jiawei-he",
+      "name": "Jiawei He",
+      "aliases": [
+        "Jiawei He"
+      ],
+      "group": "国内团队",
+      "home": "https://jiaweihe.com/index.html",
+      "education": "西安交通大学本科2019年获学位；2024-06获中科院自动化所博士学位，导师张兆翔。",
+      "academic": "本人现列北京智源人工智能研究院研究员、博导；领导XYZ-ASR联合研究中心；空间智能、VLA、WAM与三维感知（研究路线归纳）。",
+      "industry": "2025-08共同创办星源智（XYZ Embodied AI），本人现列联合创始人；此前TuSimple研究实习2020–2022，Zehao Huang和Naiyan Wang指导（本人履历）。",
+      "sources": [
+        "S195"
+      ],
+      "checked_at": "2026-12-28",
+      "first_seen": "2026-12-28",
       "profile_status": "core"
     }
   ],
@@ -9255,6 +9573,313 @@
       "last_verified": "2026-12-27",
       "subject_id": "person:wenli-xiao",
       "object_id": "organization:amazon-far"
+    },
+    {
+      "key": "Chelsea Finn|博士指导|Bo Ai|Stanford博士在读；2026年转入，确切生效日未署",
+      "subject": "Chelsea Finn",
+      "relation": "博士指导",
+      "object": "Bo Ai",
+      "period": "Stanford博士在读；2026年转入，确切生效日未署",
+      "status": "verified",
+      "sources": [
+        "S192",
+        "S193"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:chelsea-finn",
+      "object_id": "person:bo-ai"
+    },
+    {
+      "key": "Hao Su|历史博士指导|Bo Ai|UCSD博士阶段；2024秋入学至2026转校前",
+      "subject": "Hao Su",
+      "relation": "历史博士指导",
+      "object": "Bo Ai",
+      "period": "UCSD博士阶段；2024秋入学至2026转校前",
+      "status": "verified",
+      "sources": [
+        "S192",
+        "S193"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:hao-su",
+      "object_id": "person:bo-ai"
+    },
+    {
+      "key": "Henrik I. Christensen|历史博士指导|Bo Ai|UCSD博士阶段；2024秋入学至2026转校前",
+      "subject": "Henrik I. Christensen",
+      "relation": "历史博士指导",
+      "object": "Bo Ai",
+      "period": "UCSD博士阶段；2024秋入学至2026转校前",
+      "status": "verified",
+      "sources": [
+        "S192",
+        "S193"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:henrik-i-christensen",
+      "object_id": "person:bo-ai"
+    },
+    {
+      "key": "David Hsu|本科研究指导|Bo Ai|NUS本科阶段；具体起止未署",
+      "subject": "David Hsu",
+      "relation": "本科研究指导",
+      "object": "Bo Ai",
+      "period": "NUS本科阶段；具体起止未署",
+      "status": "verified",
+      "sources": [
+        "S192"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:david-hsu",
+      "object_id": "person:bo-ai"
+    },
+    {
+      "key": "张兆翔 Zhaoxiang Zhang|博士指导|Jiawei He|CASIA博士阶段；2024-06获博士学位",
+      "subject": "张兆翔 Zhaoxiang Zhang",
+      "relation": "博士指导",
+      "object": "Jiawei He",
+      "period": "CASIA博士阶段；2024-06获博士学位",
+      "status": "verified",
+      "sources": [
+        "S195"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:zhaoxiang-zhang",
+      "object_id": "person:jiawei-he"
+    },
+    {
+      "key": "Haoran Wen|企业实习指导|Haoyun Tang|理想汽车基础模型团队；2026-12起",
+      "subject": "Haoran Wen",
+      "relation": "企业实习指导",
+      "object": "Haoyun Tang",
+      "period": "理想汽车基础模型团队；2026-12起",
+      "status": "verified",
+      "sources": [
+        "S194"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:haoran-wen",
+      "object_id": "person:haoyun-tang"
+    },
+    {
+      "key": "Zehao Huang|企业实习指导|Jiawei He|TuSimple研究实习2020–2022",
+      "subject": "Zehao Huang",
+      "relation": "企业实习指导",
+      "object": "Jiawei He",
+      "period": "TuSimple研究实习2020–2022",
+      "status": "verified",
+      "sources": [
+        "S195"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:zehao-huang",
+      "object_id": "person:jiawei-he"
+    },
+    {
+      "key": "Naiyan Wang|企业实习指导|Jiawei He|TuSimple研究实习2020–2022",
+      "subject": "Naiyan Wang",
+      "relation": "企业实习指导",
+      "object": "Jiawei He",
+      "period": "TuSimple研究实习2020–2022",
+      "status": "verified",
+      "sources": [
+        "S195"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:naiyan-wang",
+      "object_id": "person:jiawei-he"
+    },
+    {
+      "key": "Bo Ai|博士在读|Stanford University|2026转入；本人现列",
+      "subject": "Bo Ai",
+      "relation": "博士在读",
+      "object": "Stanford University",
+      "period": "2026转入；本人现列",
+      "status": "verified",
+      "sources": [
+        "S192",
+        "S193"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:bo-ai",
+      "object_id": "organization:stanford-university"
+    },
+    {
+      "key": "Bo Ai|历史博士阶段|UC San Diego|2024秋起；2026转校前；不等于博士毕业",
+      "subject": "Bo Ai",
+      "relation": "历史博士阶段",
+      "object": "UC San Diego",
+      "period": "2024秋起；2026转校前；不等于博士毕业",
+      "status": "verified",
+      "sources": [
+        "S192",
+        "S193"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:bo-ai",
+      "object_id": "organization:uc-san-diego"
+    },
+    {
+      "key": "Bo Ai|历史研究实习|Physical Intelligence|2025秋季实习本人公告；结束时间未署",
+      "subject": "Bo Ai",
+      "relation": "历史研究实习",
+      "object": "Physical Intelligence",
+      "period": "2025秋季实习本人公告；结束时间未署",
+      "status": "verified",
+      "sources": [
+        "S192",
+        "S193"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:bo-ai",
+      "object_id": "organization:physical-intelligence"
+    },
+    {
+      "key": "Haoyun Tang|硕士在读|西安交通大学|2026-09起",
+      "subject": "Haoyun Tang",
+      "relation": "硕士在读",
+      "object": "西安交通大学",
+      "period": "2026-09起",
+      "status": "verified",
+      "sources": [
+        "S194"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:haoyun-tang",
+      "object_id": "organization:xian-jiaotong-university"
+    },
+    {
+      "key": "Haoyun Tang|研究实习|理想汽车 Li Auto|2026-12-24本人宣布加入；上海基础模型团队",
+      "subject": "Haoyun Tang",
+      "relation": "研究实习",
+      "object": "理想汽车 Li Auto",
+      "period": "2026-12-24本人宣布加入；上海基础模型团队",
+      "status": "verified",
+      "sources": [
+        "S194"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:haoyun-tang",
+      "object_id": "organization:li-auto"
+    },
+    {
+      "key": "Jiawei He|博士学位|CASIA|2024-06获学位",
+      "subject": "Jiawei He",
+      "relation": "博士学位",
+      "object": "CASIA",
+      "period": "2024-06获学位",
+      "status": "verified",
+      "sources": [
+        "S195"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:jiawei-he",
+      "object_id": "organization:casia"
+    },
+    {
+      "key": "Jiawei He|研究员及博导|北京智源人工智能研究院 BAAI|本人现列；任职起始时间未署",
+      "subject": "Jiawei He",
+      "relation": "研究员及博导",
+      "object": "北京智源人工智能研究院 BAAI",
+      "period": "本人现列；任职起始时间未署",
+      "status": "verified",
+      "sources": [
+        "S195"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:jiawei-he",
+      "object_id": "organization:baai"
+    },
+    {
+      "key": "Jiawei He|联合创始人|星源智 XYZ Embodied AI|2025-08创业；本人现列",
+      "subject": "Jiawei He",
+      "relation": "联合创始人",
+      "object": "星源智 XYZ Embodied AI",
+      "period": "2025-08创业；本人现列",
+      "status": "verified",
+      "sources": [
+        "S195"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:jiawei-he",
+      "object_id": "organization:xyz-embodied-ai"
+    },
+    {
+      "key": "Jiawei He|研究中心负责人|XYZ-ASR|本人现列；共建中心成立日期未署",
+      "subject": "Jiawei He",
+      "relation": "研究中心负责人",
+      "object": "XYZ-ASR",
+      "period": "本人现列；共建中心成立日期未署",
+      "status": "verified",
+      "sources": [
+        "S195"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:jiawei-he",
+      "object_id": "organization:xyz-asr"
+    },
+    {
+      "key": "Jiawei He|历史研究实习|TuSimple|2020–2022",
+      "subject": "Jiawei He",
+      "relation": "历史研究实习",
+      "object": "TuSimple",
+      "period": "2020–2022",
+      "status": "verified",
+      "sources": [
+        "S195"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:jiawei-he",
+      "object_id": "organization:tusimple"
+    },
+    {
+      "key": "Bo Ai|共同作者|Chelsea Finn|Scaling Embodiments for Robot Manipulation；arXiv:2612.31577",
+      "subject": "Bo Ai",
+      "relation": "共同作者",
+      "object": "Chelsea Finn",
+      "period": "Scaling Embodiments for Robot Manipulation；arXiv:2612.31577",
+      "status": "verified",
+      "sources": [
+        "S196"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:bo-ai",
+      "object_id": "person:chelsea-finn"
+    },
+    {
+      "key": "Bo Ai|共同作者|Shresth Grover|Scaling Embodiments for Robot Manipulation；arXiv:2612.31577；作者主页标等贡献",
+      "subject": "Bo Ai",
+      "relation": "共同作者",
+      "object": "Shresth Grover",
+      "period": "Scaling Embodiments for Robot Manipulation；arXiv:2612.31577；作者主页标等贡献",
+      "status": "verified",
+      "sources": [
+        "S192",
+        "S196"
+      ],
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "subject_id": "person:bo-ai",
+      "object_id": "person:shresth-grover"
     }
   ],
   "pending": [
@@ -11221,6 +11846,79 @@
       "affiliation_scope": "仅核验摘要署名（部分代表作者）；不推断机构或师承",
       "first_seen": "2026-12-27",
       "last_verified": "2026-12-27"
+    },
+    {
+      "id": "arxiv:2612.31577",
+      "title": "Scaling Embodiments for Robot Manipulation",
+      "authors_focus": [
+        "Bo Ai",
+        "Shresth Grover",
+        "Darin Djapri",
+        "Etienne Casanova",
+        "Marcel Torne",
+        "Yixuan Huang",
+        "Jiankai Sun",
+        "Tom Silver",
+        "Anirudha Majumdar",
+        "Dhruv Shah",
+        "Chelsea Finn"
+      ],
+      "summary": "CORES使用规模化仿真本体变化及显式本体token实现跨本体策略迁移。",
+      "protocol": "摘要：公共机器人数据加140万仿真示范，覆盖8.6万生成本体；对两种TidyBot机械臂配置和静态YAM零样本迁移。未核验任务级基线及成功率；作者12月22日新闻并非首次预印本日期。",
+      "sources": [
+        "S196",
+        "S193"
+      ],
+      "first_published": "2026-12-18",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "仅摘要署名；不推断机构及导师关系",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
+    },
+    {
+      "id": "arxiv:2612.41331",
+      "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+      "authors_focus": [
+        "Yuanshuai Li",
+        "Yuping Yan",
+        "Yunqi Zhao",
+        "Jiaqi Cheng",
+        "Bingxun Guo",
+        "Yaochu Jin"
+      ],
+      "summary": "冻结基础模型，在本地机器人状态上加入可达性、偏差诊断及任务进度保护。",
+      "protocol": "摘要：BEHAVIOR-1K 100任务300回合成功率70.7%，匹配推理投入比既有通用Agent高21个百分点；20任务消融30%→75%，与完整评测不同。作者报告真机迁移；未核验真机样本或全文。",
+      "sources": [
+        "S197"
+      ],
+      "first_published": "2026-12-24",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "仅摘要署名；不推断机构及导师关系",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
+    },
+    {
+      "id": "project:figure-the-loop",
+      "title": "Figure The Loop：Real-World Reinforcement Learning at Fleet Scale",
+      "authors_focus": [
+        "Figure AI"
+      ],
+      "summary": "企业研究设施开展人形机器人集群经验共享与模型后训练。",
+      "protocol": "官方自报400台机器人持续练习洗碗及装载洗碗机，每5分钟上传成功及失败经验并循环更新策略；未披露算法基线、学习曲线或单位成本；不等于商业部署规模。",
+      "sources": [
+        "S198"
+      ],
+      "first_published": "2026-12-22",
+      "version": "官方公告",
+      "kind": "recent",
+      "venue": "企业技术公告",
+      "affiliation_scope": "Figure官方发布；未披露具名研究领导及作者",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
     }
   ],
   "sources": [
@@ -12942,6 +13640,69 @@
       "evidence": "作者、OpenETA、仿真轨迹与真机指标；仅摘要",
       "checked_at": "2026-12-27",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S192",
+      "title": "Bo Ai本人主页",
+      "url": "https://albertboai.com/",
+      "published": "未署整体更新日",
+      "evidence": "NUS本科及指导、UCSD原博士导师、Stanford现博士导师、PI科研经历",
+      "checked_at": "2026-12-28",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S193",
+      "title": "Bo Ai本人新闻页",
+      "url": "https://albertboai.com/news/",
+      "published": "2026-03-15、2025-09-16、2026-12-22条目",
+      "evidence": "转学公告、PI实习公告、跨本体研究发布；公告日不等于学籍生效日",
+      "checked_at": "2026-12-28",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S194",
+      "title": "Haoyun Tang本人主页",
+      "url": "https://haoyunt.github.io/",
+      "published": "2026-12-24新闻；整体未署更新日",
+      "evidence": "新疆大学学士、西安交大硕士在读、理想汽车实习及Haoran Wen企业指导",
+      "checked_at": "2026-12-28",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S195",
+      "title": "Jiawei He本人主页",
+      "url": "https://jiaweihe.com/index.html",
+      "published": "整体未署更新日；2025-08创业条目",
+      "evidence": "西安交大本科、2024-06自动化所博士毕业及张兆翔指导、智源任职、星源智创业及XYZ-ASR负责人",
+      "checked_at": "2026-12-28",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S196",
+      "title": "Scaling Embodiments for Robot Manipulation arXiv v1摘要",
+      "url": "https://arxiv.org/abs/2612.31577",
+      "published": "2026-12-18 UTC",
+      "evidence": "作者、140万示范、8.6万仿真本体及未见真机本体迁移；仅摘要",
+      "checked_at": "2026-12-28",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S197",
+      "title": "GroundedRUA arXiv v1摘要",
+      "url": "https://arxiv.org/abs/2612.41331",
+      "published": "2026-12-24 UTC",
+      "evidence": "作者、物理验证与进度保护、300回合/100任务、消融；仅摘要",
+      "checked_at": "2026-12-28",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S198",
+      "title": "Figure官方The Loop技术公告",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "published": "2026-12-22",
+      "evidence": "企业自报400台机器人与5分钟经验上传；未公开算法对照、成本或独立验证",
+      "checked_at": "2026-12-28",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -13180,6 +13941,16 @@
       "new_works": 3,
       "new_sources": 6,
       "description": "历史补录薛浩儒与Wenli Xiao，区分博士指导、硕士阶段研究合作、企业实习指导与任职。新增Agent-Guided RL、MoRA-World、ETA0三篇12月23–24日预印本；均核验原始摘要。 截至2026-12-27，三个上游均有当天已完成新结果，各12000字符截断；12月24–25历史状态均无更新记录，不推断完整历史已读。仅选取一手核验线索；未返回、未入库部分及基线前历史待回填。"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "daily_increment",
+      "new_core_profiles": 3,
+      "new_verified_relations": 20,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 7,
+      "description": "历史补录Bo Ai、Haoyun Tang、Jiawei He；明确UCSD博士阶段与Stanford转学、理想汽车研究实习而非正式任职、自动化所博士学位与星源智创业。新收录CORES、GroundedRUA及Figure The Loop；均为12月18–24日已发布成果。 截至2026-12-28，三项上游均有当日已完成结果，各12000字符截断；仅选取一手核验线索。未返回、未入库部分及基线前历史待回填。"
     }
   ]
 }

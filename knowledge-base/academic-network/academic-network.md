@@ -2,9 +2,17 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **59份核心人物档案、289条已证实关系、5项待核实记录、78项研究成果索引**。其中18项为历史代表成果或补录，60项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入59份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **62份核心人物档案、309条已证实关系、5项待核实记录、81项研究成果索引**。其中18项为历史代表成果或补录，63项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入62份完整人物档案。
 
 # 最近更新
+
+**2026年12月28日 增量核验**
+
+- 历史补录Bo Ai、Haoyun Tang、Jiawei He；明确UCSD博士阶段与Stanford转学、理想汽车研究实习而非正式任职、自动化所博士学位与星源智创业。新收录CORES、GroundedRUA及Figure The Loop；均为12月18–24日已发布成果。
+
+- 新增3份核心档案、20条已证实关系、3项成果、7份来源；原5项待核实不变。
+
+- 截至2026-12-28，三项上游均有当日已完成结果，各12000字符截断；仅选取一手核验线索。未返回、未入库部分及基线前历史待回填。
 
 **2026年12月27日 增量核验**
 
@@ -195,6 +203,7 @@
 | Shamel Fahmi | 本人主页未明示学位授予及导师；MIT阶段与Sangbae Kim研究合作，不是学位导师证据。 | 机器人运动、全身控制与学习型控制（研究路线归纳）；曾在MIT及意大利理工研究院研究。 | 曾任RAI Institute强化学习研究科学家；2026-12-20本人宣布加入Amazon任高级应用科学家兼技术负责人，具体团队未公开。 | [S182](https://shamelfahmi.com/) |
 | 薛浩儒 Haoru Xue | UCSD电子工程学习2018–2021；CMU机器人硕士阶段2022–2024，与Guanya Shi及John Dolan研究合作；2024起UC Berkeley博士在读，导师Shankar Sastry；不推断已毕业。 | BAIR、EMBER Center；长时序推理、通用机器人学习及灵巧控制（研究路线归纳）。 | NVIDIA GEAR博士研究实习2025-05至2026-01，Jim Fan及Yuke Zhu指导；Amazon FAR博士研究实习2026-02起（本人主页现列），Pieter Abbeel及Rocky Duan指导。 | [S186](https://haoruxue.github.io/) |
 | Wenli Xiao | CMU Robotics博士在读，Guanya Shi指导（CMU官方目录确认）；2026-11本人报告通过博士论文开题，不等于毕业。本科学位暂不补录。 | CMU LeCAR Lab；VLA预训练、后训练及真机策略自改进（研究路线归纳）。 | NVIDIA GEAR历史实习2024–2026，Jim Fan及Yuke Zhu科研指导；2026-06加入Physical Intelligence暑期研究，后在Amazon FAR实习（主页现列，起始月未明确）。 | [S187](https://wenlixiao.com/) [S188](https://www.ri.cmu.edu/directory/wenli-xiao) |
+| Bo Ai | NUS计算机本科、统计学第二专业，本科David Hsu指导；2024秋进入UCSD博士阶段，Hao Su与Henrik I. Christensen指导；2026-03-15宣布转往Stanford，现Stanford计算机博士一年级，Chelsea Finn指导；未取得博士学位。 | 跨本体迁移与机器人世界模型（研究路线归纳）；CORES共同作者。 | 2025-09-16宣布当年秋季赴Physical Intelligence实习；个人主页自报领导跨本体迁移研究，具体实习结束时间未署。 | [S192](https://albertboai.com/) [S193](https://albertboai.com/news/) [S196](https://arxiv.org/abs/2612.31577) |
 
 ## 视觉与操作
 
@@ -236,6 +245,8 @@
 | 张朝辉 | 西安交通大学机械工程及自动化学士（2014-07）；机械工程机器人专业博士在读（2026-12-21招股章程明确）；梅雪松博士指导。 | 移动机器人定位导航与工业应用（研究路线归纳）；未核实独立硕士学位。 | 2017-05创立优艾智合；任董事长、执行董事、CEO至2026-12-21披露日；公司同日发布全球发售招股章程（03671），不等于已上市。 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
 | 边旭 | 西安交通大学机械工程及自动化学士（2015-06）、机械工程博士（2025-09）；梅雪松博士指导。独立硕士学位授予未在招股章程列明。 | 移动机器人定位导航、工业机器人技术研发（研究路线归纳）。 | 2017-05共同创业，任优艾智合执行董事、CTO至2026-12-21披露日。 | [S169](https://news.xjtu.edu.cn/info/1033/213857.htm) [S170](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf) [S171](https://news.xjtu.edu.cn/info/1219/216472.htm) |
 | 苏佳奕 Jiayi Su | 厦门大学计算机科学与技术本科（2022-09至2026）；2026-09起CASIA博士在读，正式学位导师未证实。 | CASIA、EPIC Lab；VLA操作、世界模型及视频模型（研究路线归纳）。 | 2025-08起银河通用研究实习，接受王鹤和Zhizheng Zhang指导；2025-02至05上海交通大学科研助理。 | [S180](https://www.sujiayi.me/) |
+| Haoyun Tang | 新疆大学数学与应用数学学士2022-09至2026-06；西安交大应用数学硕士2026-09起在读，正式学位导师未核实。 | 具身Agent、世界模型和VLM/VLA后训练（研究路线归纳）。 | 2026-12-24本人宣布加入理想汽车上海基础模型团队任研究实习生，Haoran Wen企业指导；非正式员工或学位导师证据。此前在北大、港大、灵心巧手、美团、自动化所实习，未逐段核验起止。 | [S194](https://haoyunt.github.io/) |
+| Jiawei He | 西安交通大学本科2019年获学位；2024-06获中科院自动化所博士学位，导师张兆翔。 | 本人现列北京智源人工智能研究院研究员、博导；领导XYZ-ASR联合研究中心；空间智能、VLA、WAM与三维感知（研究路线归纳）。 | 2025-08共同创办星源智（XYZ Embodied AI），本人现列联合创始人；此前TuSimple研究实习2020–2022，Zehao Huang和Naiyan Wang指导（本人履历）。 | [S195](https://jiaweihe.com/index.html) |
 
 # 关系图谱
 
@@ -668,6 +679,23 @@ flowchart TD
 
 证据：[S186](https://haoruxue.github.io/) [S187](https://wenlixiao.com/) [S188](https://www.ri.cmu.edu/directory/wenli-xiao)。实习及科研合作不是学位师承，主页现列不代表永久任职。
 
+## Stanford—UCSD、自动化所—智源—星源智及理想汽车研究路径
+
+```mermaid
+graph TD
+  CF[Chelsea Finn] -->|博士指导| BA[Bo Ai]
+  HS[Hao Su] -->|历史博士指导| BA
+  HC[Henrik I. Christensen] -->|历史博士指导| BA
+  BA -->|历史研究实习| PI[Physical Intelligence]
+  ZZ[张兆翔] -->|博士指导| JH[Jiawei He]
+  JH -->|研究员及博导| BAAI[智源]
+  JH -->|联合创始人| XYZ[星源智]
+  HW[Haoran Wen] -->|企业实习指导| HT[Haoyun Tang]
+  HT -->|研究实习| LA[理想汽车]
+```
+
+图为三个独立研究训练路径；不表示三个团队相互合作。史实及来源见关系证据表。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -705,6 +733,8 @@ flowchart TD
 | 异步执行、仿真经验迁移及信念状态（分析） | NUS xML Lab、NTU S-Lab与ACE Robotics；DR-JEPA与LiveRUA作者 | AsyncRUA减少等待，LiveRUA处理执行中断，CoSiT将仿真试错转为上下文，DR-JEPA维护潜在状态；不同研究问题及实验，不由此推断共同团队。 [S176](https://arxiv.org/html/2612.35234v1) [S177](https://arxiv.org/html/2612.34071v1) [S178](https://arxiv.org/abs/2612.35193) [S179](https://arxiv.org/abs/2612.34811) |
 | 视频监督、异构在线RL与安全动作块（分析） | WAM Beats VLA、RUA-R1、Constrained Chunking作者 | 分别检验视频监督、仿真器多样性、成本Critic；不能据此推定师承或同一团队。 [S183](https://arxiv.org/abs/2612.41454) [S184](https://arxiv.org/abs/2612.41437) [S185](https://arxiv.org/abs/2612.40531) |
 | 通用智能体与策略后训练（分析） | Berkeley、CMU LeCAR、NVIDIA GEAR及Amazon FAR人才流动；三篇新论文作者 | 研究训练经历与论文技术方向的交叉，不推断正式派系或新师承。 [S186](https://haoruxue.github.io/) [S187](https://wenlixiao.com/) [S188](https://www.ri.cmu.edu/directory/wenli-xiao) [S189](https://arxiv.org/abs/2612.38679) [S190](https://arxiv.org/abs/2612.40964) [S191](https://arxiv.org/abs/2612.40976) |
+| 跨本体规模化、物理验证与集群RL（分析） | Stanford/UCSD/PI研究路径、GroundedRUA论文团队及Figure | 三条路线分别针对异构本体泛化、执行时可靠性与真机经验规模化；不能据此推断共属团队或师承。 [S192](https://albertboai.com/) [S196](https://arxiv.org/abs/2612.31577) [S197](https://arxiv.org/abs/2612.41331) [S198](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) |
+| 自动化所—智源—星源智与高校—企业实习（分析） | Jiawei He、Haoyun Tang | 学术成果转化与后训练人才培养的不同职业路径，非两人有直接合作关系。 [S194](https://haoyunt.github.io/) [S195](https://jiaweihe.com/index.html) |
 
 # 研究成果索引
 
@@ -772,6 +802,9 @@ flowchart TD
 | Agent-Guided Reinforcement Learning for Robot Policy Improvement；2026-12-23；预印本 | Weijun Dong、Carl Qi、Mingyuan Zhang、Manikantan Nambi、Lillian J. Ratliff、Jeroen Vanbaar、Dylan Randle、Jose Barreiros；仅摘要署名 | 推理Agent异步分析失败轨迹，提出修正动作，软模仿与RL联合训练。 摘要：10项LIBERO仿真操作、400 episode交互预算，归一化成功吞吐量为最强纯RL基线的6.9倍；不是成功率倍数。 | [S189](https://arxiv.org/abs/2612.38679) |
 | MoRA-World: A World Robots Can Practice In；2026-12-24；预印本 | Ye Fang、Shuai Yang、Xin Ma、Yixuan Li、Dongzhou Cheng、Tong Wu；仅摘要署名 | 用物理引导和视频生成结合的混合仿真，OMP从少量示教生成视觉训练数据。 摘要：超过5000小时、七种机器人平台及人手；3项桌面和2项移动真机任务平均成功率18%→66%（+48个百分点）；24fps为交互视频，不是控制频率。 | [S190](https://arxiv.org/abs/2612.40964) |
 | ETA0: On the Emergence of Robot Use Capabilities in Agentic Models；2026-12-24；预印本 | Yifei Zhang、Zezheng Huai、Jinhao Wu、Kai Lv、Xipeng Qiu；仅摘要署名 | 27B Agent通过OpenETA执行、观察和更新计划。 摘要：仅仿真2083条成功轨迹训练，24项RoboCasa厨房任务25.0%→50.4%；另一个真实及仿真混合训练完整模型在Franka完成29/30次，不能混用配置。 | [S191](https://arxiv.org/abs/2612.40976) |
+| Scaling Embodiments for Robot Manipulation；2026-12-18；arXiv预印本 | Bo Ai、Shresth Grover、Darin Djapri、Etienne Casanova、Marcel Torne、Yixuan Huang、Jiankai Sun、Tom Silver、Anirudha Majumdar、Dhruv Shah、Chelsea Finn；仅摘要署名；不推断机构及导师关系 | CORES使用规模化仿真本体变化及显式本体token实现跨本体策略迁移。 摘要：公共机器人数据加140万仿真示范，覆盖8.6万生成本体；对两种TidyBot机械臂配置和静态YAM零样本迁移。未核验任务级基线及成功率；作者12月22日新闻并非首次预印本日期。 | [S196](https://arxiv.org/abs/2612.31577) [S193](https://albertboai.com/news/) |
+| GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents；2026-12-24；arXiv预印本 | Yuanshuai Li、Yuping Yan、Yunqi Zhao、Jiaqi Cheng、Bingxun Guo、Yaochu Jin；仅摘要署名；不推断机构及导师关系 | 冻结基础模型，在本地机器人状态上加入可达性、偏差诊断及任务进度保护。 摘要：BEHAVIOR-1K 100任务300回合成功率70.7%，匹配推理投入比既有通用Agent高21个百分点；20任务消融30%→75%，与完整评测不同。作者报告真机迁移；未核验真机样本或全文。 | [S197](https://arxiv.org/abs/2612.41331) |
+| Figure The Loop：Real-World Reinforcement Learning at Fleet Scale；2026-12-22；企业技术公告 | Figure AI；Figure官方发布；未披露具名研究领导及作者 | 企业研究设施开展人形机器人集群经验共享与模型后训练。 官方自报400台机器人持续练习洗碗及装载洗碗机，每5分钟上传成功及失败经验并循环更新策略；未披露算法基线、学习曲线或单位成本；不等于商业部署规模。 | [S198](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -934,6 +967,14 @@ flowchart TD
 | Guanya Shi | 博士指导 | Wenli Xiao | 博士在读；2026-11开题；起始日期未核验 | [S187](https://wenlixiao.com/) [S188](https://www.ri.cmu.edu/directory/wenli-xiao) |
 | Jim Fan | 企业实习指导 | Wenli Xiao | 2024–2026 NVIDIA GEAR | [S187](https://wenlixiao.com/) |
 | Yuke Zhu | 企业实习指导 | Wenli Xiao | 2024–2026 NVIDIA GEAR | [S187](https://wenlixiao.com/) |
+| Chelsea Finn | 博士指导 | Bo Ai | Stanford博士在读；2026年转入，确切生效日未署 | [S192](https://albertboai.com/) [S193](https://albertboai.com/news/) |
+| Hao Su | 历史博士指导 | Bo Ai | UCSD博士阶段；2024秋入学至2026转校前 | [S192](https://albertboai.com/) [S193](https://albertboai.com/news/) |
+| Henrik I. Christensen | 历史博士指导 | Bo Ai | UCSD博士阶段；2024秋入学至2026转校前 | [S192](https://albertboai.com/) [S193](https://albertboai.com/news/) |
+| David Hsu | 本科研究指导 | Bo Ai | NUS本科阶段；具体起止未署 | [S192](https://albertboai.com/) |
+| 张兆翔 Zhaoxiang Zhang | 博士指导 | Jiawei He | CASIA博士阶段；2024-06获博士学位 | [S195](https://jiaweihe.com/index.html) |
+| Haoran Wen | 企业实习指导 | Haoyun Tang | 理想汽车基础模型团队；2026-12起 | [S194](https://haoyunt.github.io/) |
+| Zehao Huang | 企业实习指导 | Jiawei He | TuSimple研究实习2020–2022 | [S195](https://jiaweihe.com/index.html) |
+| Naiyan Wang | 企业实习指导 | Jiawei He | TuSimple研究实习2020–2022 | [S195](https://jiaweihe.com/index.html) |
 
 ## 学术机构、企业任职与创业
 
@@ -1019,6 +1060,16 @@ flowchart TD
 | Wenli Xiao | 历史研究实习 | NVIDIA GEAR | 2024–2026 | [S187](https://wenlixiao.com/) |
 | Wenli Xiao | 历史暑期研究 | Physical Intelligence | 2026-06加入；结束月未署 | [S187](https://wenlixiao.com/) |
 | Wenli Xiao | 研究实习 | Amazon FAR | 本人主页现列；起始月未署 | [S187](https://wenlixiao.com/) |
+| Bo Ai | 博士在读 | Stanford University | 2026转入；本人现列 | [S192](https://albertboai.com/) [S193](https://albertboai.com/news/) |
+| Bo Ai | 历史博士阶段 | UC San Diego | 2024秋起；2026转校前；不等于博士毕业 | [S192](https://albertboai.com/) [S193](https://albertboai.com/news/) |
+| Bo Ai | 历史研究实习 | Physical Intelligence | 2025秋季实习本人公告；结束时间未署 | [S192](https://albertboai.com/) [S193](https://albertboai.com/news/) |
+| Haoyun Tang | 硕士在读 | 西安交通大学 | 2026-09起 | [S194](https://haoyunt.github.io/) |
+| Haoyun Tang | 研究实习 | 理想汽车 Li Auto | 2026-12-24本人宣布加入；上海基础模型团队 | [S194](https://haoyunt.github.io/) |
+| Jiawei He | 博士学位 | CASIA | 2024-06获学位 | [S195](https://jiaweihe.com/index.html) |
+| Jiawei He | 研究员及博导 | 北京智源人工智能研究院 BAAI | 本人现列；任职起始时间未署 | [S195](https://jiaweihe.com/index.html) |
+| Jiawei He | 联合创始人 | 星源智 XYZ Embodied AI | 2025-08创业；本人现列 | [S195](https://jiaweihe.com/index.html) |
+| Jiawei He | 研究中心负责人 | XYZ-ASR | 本人现列；共建中心成立日期未署 | [S195](https://jiaweihe.com/index.html) |
+| Jiawei He | 历史研究实习 | TuSimple | 2020–2022 | [S195](https://jiaweihe.com/index.html) |
 
 ## 论文合作与项目角色
 
@@ -1105,6 +1156,8 @@ flowchart TD
 | Ye Yuan | 等贡献共同作者 | Jinhyung (David) Park | SuperSONIC；2026-12项目 | [S165](https://nvlabs.github.io/SuperSONIC/) |
 | Shihua Zhang | 共同第一作者 | Zhenxiong Tan | AsyncRUA（arXiv:2612.35234）；2026-12-21 UTC | [S176](https://arxiv.org/html/2612.35234v1) |
 | 陈永炜 | 论文共同作者 | Zhi Hou | CoSiT（arXiv:2612.34071）；2026-12-21 UTC；NTU S-Lab与ACE Robotics论文署名 | [S177](https://arxiv.org/html/2612.34071v1) |
+| Bo Ai | 共同作者 | Chelsea Finn | Scaling Embodiments for Robot Manipulation；arXiv:2612.31577 | [S196](https://arxiv.org/abs/2612.31577) |
+| Bo Ai | 共同作者 | Shresth Grover | Scaling Embodiments for Robot Manipulation；arXiv:2612.31577；作者主页标等贡献 | [S192](https://albertboai.com/) [S196](https://arxiv.org/abs/2612.31577) |
 
 # 待核实关系与字段
 
@@ -1330,3 +1383,10 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S189 Agent-Guided Reinforcement Learning arXiv v1摘要](https://arxiv.org/abs/2612.38679) | 2026-12-23 UTC | 作者、异步诊断、软模仿、400 episode及10项LIBERO任务；仅摘要；核验2026-12-27 |
 | [S190 MoRA-World arXiv v1摘要](https://arxiv.org/abs/2612.40964) | 2026-12-24 UTC | 作者、混合仿真、5000+小时与五项真机任务；仅摘要；核验2026-12-27 |
 | [S191 ETA0 arXiv v1摘要](https://arxiv.org/abs/2612.40976) | 2026-12-24 UTC | 作者、OpenETA、仿真轨迹与真机指标；仅摘要；核验2026-12-27 |
+| [S192 Bo Ai本人主页](https://albertboai.com/) | 未署整体更新日 | NUS本科及指导、UCSD原博士导师、Stanford现博士导师、PI科研经历；核验2026-12-28 |
+| [S193 Bo Ai本人新闻页](https://albertboai.com/news/) | 2026-03-15、2025-09-16、2026-12-22条目 | 转学公告、PI实习公告、跨本体研究发布；公告日不等于学籍生效日；核验2026-12-28 |
+| [S194 Haoyun Tang本人主页](https://haoyunt.github.io/) | 2026-12-24新闻；整体未署更新日 | 新疆大学学士、西安交大硕士在读、理想汽车实习及Haoran Wen企业指导；核验2026-12-28 |
+| [S195 Jiawei He本人主页](https://jiaweihe.com/index.html) | 整体未署更新日；2025-08创业条目 | 西安交大本科、2024-06自动化所博士毕业及张兆翔指导、智源任职、星源智创业及XYZ-ASR负责人；核验2026-12-28 |
+| [S196 Scaling Embodiments for Robot Manipulation arXiv v1摘要](https://arxiv.org/abs/2612.31577) | 2026-12-18 UTC | 作者、140万示范、8.6万仿真本体及未见真机本体迁移；仅摘要；核验2026-12-28 |
+| [S197 GroundedRUA arXiv v1摘要](https://arxiv.org/abs/2612.41331) | 2026-12-24 UTC | 作者、物理验证与进度保护、300回合/100任务、消融；仅摘要；核验2026-12-28 |
+| [S198 Figure官方The Loop技术公告](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) | 2026-12-22 | 企业自报400台机器人与5分钟经验上传；未公开算法对照、成本或独立验证；核验2026-12-28 |
