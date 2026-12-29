@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 62,
-    "verified_relations": 309,
+    "core_profiles": 64,
+    "verified_relations": 320,
     "pending_items": 5,
-    "works": 81,
-    "source_references": 198,
-    "history_scope": "截至2026-12-28，三项上游均有当日已完成结果，各12000字符截断；仅选取一手核验线索。未返回、未入库部分及基线前历史待回填。"
+    "works": 84,
+    "source_references": 204,
+    "history_scope": "截至2026-12-29，三项上游均有当日新完成结果，各12000字符截断；只入库选取的一手核验线索，未返回、未入库部分及基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -2507,7 +2507,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "限于本次所引一手资料与具体关系",
       "sources": [
-        "S128"
+        "S128",
+        "S201"
       ]
     },
     {
@@ -3852,7 +3853,9 @@
       "identity_scope": "限于所引一手证据",
       "sources": [
         "S192",
-        "S193"
+        "S193",
+        "S199",
+        "S200"
       ]
     },
     {
@@ -3955,6 +3958,165 @@
         "S192",
         "S196"
       ]
+    },
+    {
+      "id": "person:qianzhong-chen",
+      "type": "person",
+      "name": "陈钱中 Qianzhong Chen",
+      "aliases": [
+        "陈钱中",
+        "Qianzhong Chen"
+      ],
+      "sources": [
+        "S199",
+        "S200"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://qianzhong-chen.github.io/"
+    },
+    {
+      "id": "person:sixiang-chen",
+      "type": "person",
+      "name": "Sixiang Chen",
+      "aliases": [
+        "Sixiang Chen"
+      ],
+      "sources": [
+        "S201"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://cscsx.cn/"
+    },
+    {
+      "id": "person:mac-schwager",
+      "type": "person",
+      "name": "Mac Schwager",
+      "aliases": [
+        "Mac Schwager"
+      ],
+      "sources": [
+        "S199",
+        "S200"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系"
+    },
+    {
+      "id": "organization:zhejiang-university",
+      "type": "organization",
+      "name": "浙江大学",
+      "aliases": [
+        "浙江大学",
+        "Zhejiang University",
+        "ZJU"
+      ],
+      "sources": [
+        "S199",
+        "S200"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系"
+    },
+    {
+      "id": "organization:uiuc",
+      "type": "organization",
+      "name": "UIUC",
+      "aliases": [
+        "UIUC",
+        "University of Illinois Urbana-Champaign"
+      ],
+      "sources": [
+        "S199",
+        "S200"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系"
+    },
+    {
+      "id": "organization:stanford-msl",
+      "type": "organization",
+      "name": "Stanford Multi-Robot Systems Lab",
+      "aliases": [
+        "Stanford MSL",
+        "Stanford Multi-Robot Systems Lab"
+      ],
+      "sources": [
+        "S199"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系"
+    },
+    {
+      "id": "organization:amazon-fauna",
+      "type": "organization",
+      "name": "Amazon Fauna",
+      "aliases": [
+        "Amazon Fauna"
+      ],
+      "sources": [
+        "S200"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系"
+    },
+    {
+      "id": "organization:nanjing-university",
+      "type": "organization",
+      "name": "南京大学",
+      "aliases": [
+        "南京大学",
+        "Nanjing University"
+      ],
+      "sources": [
+        "S201"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系"
+    },
+    {
+      "id": "organization:peking-university",
+      "type": "organization",
+      "name": "北京大学",
+      "aliases": [
+        "北京大学",
+        "Peking University",
+        "PKU",
+        "北大"
+      ],
+      "sources": [
+        "S201",
+        "S202"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系"
+    },
+    {
+      "id": "organization:pku-hmi-lab",
+      "type": "organization",
+      "name": "PKU Human-Machine-Intelligence Lab",
+      "aliases": [
+        "Human-Machine-Intelligence Lab",
+        "PKU HMI Lab"
+      ],
+      "sources": [
+        "S201"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系"
+    },
+    {
+      "id": "organization:dexmal",
+      "type": "organization",
+      "name": "原力灵机 Dexmal",
+      "aliases": [
+        "Dexmal",
+        "原力灵机"
+      ],
+      "sources": [
+        "S204"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系"
     }
   ],
   "profiles": [
@@ -5189,6 +5351,44 @@
       ],
       "checked_at": "2026-12-28",
       "first_seen": "2026-12-28",
+      "profile_status": "core"
+    },
+    {
+      "id": "qianzhong-chen",
+      "name": "陈钱中 Qianzhong Chen",
+      "aliases": [
+        "陈钱中",
+        "Qianzhong Chen"
+      ],
+      "group": "机器人学习",
+      "home": "https://qianzhong-chen.github.io/",
+      "education": "2023浙江大学及UIUC机械工程本科双学位；2025获Stanford机械工程硕士；2025起Stanford航空航天工程博士在读，导师Mac Schwager。",
+      "academic": "Stanford Multi-Robot Systems Lab（官方档案）；VLA、奖励模型、世界模型与RL（研究路线归纳）。本人列WEVO、SARM及SARM2。",
+      "industry": "本人2026-06动态称开始在Amazon Fauna任Applied Scientist Intern；履历标2026夏季实习，非正式员工、未确认与Amazon FAR同一团队。",
+      "sources": [
+        "S199",
+        "S200"
+      ],
+      "checked_at": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "profile_status": "core"
+    },
+    {
+      "id": "sixiang-chen",
+      "name": "Sixiang Chen",
+      "aliases": [
+        "Sixiang Chen"
+      ],
+      "group": "国内团队",
+      "home": "https://cscsx.cn/",
+      "education": "南京大学计算机科学与技术本科2021–2025；2025起北京大学计算机学院博士在读，导师Shanghang Zhang（张尚航）。",
+      "academic": "Human-Machine-Intelligence Lab；具身智能、VLA及RL（研究路线归纳）。本人2026-09-01公告SafeDojo获CoRL录用，未独立核验会议最终档案。",
+      "industry": "企业实习的起止与角色未在本次一手可见正文独立核实，不入关系表。",
+      "sources": [
+        "S201"
+      ],
+      "checked_at": "2026-12-29",
+      "first_seen": "2026-12-29",
       "profile_status": "core"
     }
   ],
@@ -9880,6 +10080,176 @@
       "last_verified": "2026-12-28",
       "subject_id": "person:bo-ai",
       "object_id": "person:shresth-grover"
+    },
+    {
+      "key": "陈钱中 Qianzhong Chen|本科毕业|浙江大学|2023获机械工程本科学位（双学位之一）",
+      "subject": "陈钱中 Qianzhong Chen",
+      "relation": "本科毕业",
+      "object": "浙江大学",
+      "period": "2023获机械工程本科学位（双学位之一）",
+      "status": "verified",
+      "sources": [
+        "S199",
+        "S200"
+      ],
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "subject_id": "person:qianzhong-chen",
+      "object_id": "organization:zhejiang-university"
+    },
+    {
+      "key": "陈钱中 Qianzhong Chen|本科毕业|UIUC|2023获机械工程本科学位（双学位之一）",
+      "subject": "陈钱中 Qianzhong Chen",
+      "relation": "本科毕业",
+      "object": "UIUC",
+      "period": "2023获机械工程本科学位（双学位之一）",
+      "status": "verified",
+      "sources": [
+        "S199",
+        "S200"
+      ],
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "subject_id": "person:qianzhong-chen",
+      "object_id": "organization:uiuc"
+    },
+    {
+      "key": "陈钱中 Qianzhong Chen|硕士毕业|Stanford University|2025获机械工程硕士学位",
+      "subject": "陈钱中 Qianzhong Chen",
+      "relation": "硕士毕业",
+      "object": "Stanford University",
+      "period": "2025获机械工程硕士学位",
+      "status": "verified",
+      "sources": [
+        "S199",
+        "S200"
+      ],
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "subject_id": "person:qianzhong-chen",
+      "object_id": "organization:stanford-university"
+    },
+    {
+      "key": "陈钱中 Qianzhong Chen|博士在读|Stanford University|2025起航空航天工程博士阶段；非已获博士",
+      "subject": "陈钱中 Qianzhong Chen",
+      "relation": "博士在读",
+      "object": "Stanford University",
+      "period": "2025起航空航天工程博士阶段；非已获博士",
+      "status": "verified",
+      "sources": [
+        "S199",
+        "S200"
+      ],
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "subject_id": "person:qianzhong-chen",
+      "object_id": "organization:stanford-university"
+    },
+    {
+      "key": "Mac Schwager|博士指导|陈钱中 Qianzhong Chen|2025起Stanford博士阶段",
+      "subject": "Mac Schwager",
+      "relation": "博士指导",
+      "object": "陈钱中 Qianzhong Chen",
+      "period": "2025起Stanford博士阶段",
+      "status": "verified",
+      "sources": [
+        "S199",
+        "S200"
+      ],
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "subject_id": "person:mac-schwager",
+      "object_id": "person:qianzhong-chen"
+    },
+    {
+      "key": "陈钱中 Qianzhong Chen|实验室成员|Stanford Multi-Robot Systems Lab|官方实验室博士生档案；加入日期未署",
+      "subject": "陈钱中 Qianzhong Chen",
+      "relation": "实验室成员",
+      "object": "Stanford Multi-Robot Systems Lab",
+      "period": "官方实验室博士生档案；加入日期未署",
+      "status": "verified",
+      "sources": [
+        "S199"
+      ],
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "subject_id": "person:qianzhong-chen",
+      "object_id": "organization:stanford-msl"
+    },
+    {
+      "key": "陈钱中 Qianzhong Chen|历史研究实习|Amazon Fauna|2026夏季；本人2026-06宣布开始；精确结束日未署",
+      "subject": "陈钱中 Qianzhong Chen",
+      "relation": "历史研究实习",
+      "object": "Amazon Fauna",
+      "period": "2026夏季；本人2026-06宣布开始；精确结束日未署",
+      "status": "verified",
+      "sources": [
+        "S200"
+      ],
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "subject_id": "person:qianzhong-chen",
+      "object_id": "organization:amazon-fauna"
+    },
+    {
+      "key": "Sixiang Chen|本科毕业|南京大学|2021–2025计算机科学与技术本科",
+      "subject": "Sixiang Chen",
+      "relation": "本科毕业",
+      "object": "南京大学",
+      "period": "2021–2025计算机科学与技术本科",
+      "status": "verified",
+      "sources": [
+        "S201"
+      ],
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "subject_id": "person:sixiang-chen",
+      "object_id": "organization:nanjing-university"
+    },
+    {
+      "key": "Sixiang Chen|博士在读|北京大学|2025起计算机学院博士阶段；非已获博士",
+      "subject": "Sixiang Chen",
+      "relation": "博士在读",
+      "object": "北京大学",
+      "period": "2025起计算机学院博士阶段；非已获博士",
+      "status": "verified",
+      "sources": [
+        "S201"
+      ],
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "subject_id": "person:sixiang-chen",
+      "object_id": "organization:peking-university"
+    },
+    {
+      "key": "Shanghang Zhang|博士指导|Sixiang Chen|2025起北大博士阶段",
+      "subject": "Shanghang Zhang",
+      "relation": "博士指导",
+      "object": "Sixiang Chen",
+      "period": "2025起北大博士阶段",
+      "status": "verified",
+      "sources": [
+        "S201"
+      ],
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "subject_id": "person:shanghang-zhang",
+      "object_id": "person:sixiang-chen"
+    },
+    {
+      "key": "Sixiang Chen|实验室成员|PKU Human-Machine-Intelligence Lab|2025起；本人公开履历",
+      "subject": "Sixiang Chen",
+      "relation": "实验室成员",
+      "object": "PKU Human-Machine-Intelligence Lab",
+      "period": "2025起；本人公开履历",
+      "status": "verified",
+      "sources": [
+        "S201"
+      ],
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "subject_id": "person:sixiang-chen",
+      "object_id": "organization:pku-hmi-lab"
     }
   ],
   "pending": [
@@ -11919,6 +12289,73 @@
       "affiliation_scope": "Figure官方发布；未披露具名研究领导及作者",
       "first_seen": "2026-12-28",
       "last_verified": "2026-12-28"
+    },
+    {
+      "id": "arxiv:2612.39884",
+      "title": "SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining",
+      "authors_focus": [
+        "Jiaming Tan",
+        "Guodong Lv",
+        "Yixing Zhang",
+        "Xiangrui Wang",
+        "Daquan Zhou",
+        "Yuchao Yang",
+        "Yuqi Su"
+      ],
+      "summary": "通过动作无关上下文识别、限制VJP梯度范围及跨去噪步并行计算，加速已有WAM的RTC，无需重新训练。",
+      "protocol": "OpenWAM、Phoenix-MWA、Flex-π、EWAM；RTX PRO 6000/H800上相对CUDA Graph优化RTC加速1.71–2.40倍。相同Phoenix-MWA checkpoint，30Hz双臂AgileX PiPER传送带抓取：Inference RTC 13.3%、Naive Async 53.3%、SwiftRTC 86.7%；+33.4个百分点（相对后者）。30Hz是底层控制频率，不是模型前向频率。",
+      "sources": [
+        "S202"
+      ],
+      "first_published": "2026-12-23",
+      "version": "arXiv v1",
+      "kind": "recent",
+      "venue": "预印本",
+      "affiliation_scope": "原文署名Peking University；三位通讯作者Daquan Zhou、Yuchao Yang、Yuqi Su；不推断导师或同组。",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29"
+    },
+    {
+      "id": "arxiv:2612.41181",
+      "title": "When Should Robot-Use Agents Forget?",
+      "authors_focus": [
+        "Yi Zhang",
+        "Linseng Zhang",
+        "Xiqiao Xiong",
+        "Xiang Fan",
+        "Hongwei Du"
+      ],
+      "summary": "通过反事实抓取分支分析对话历史与真实物理状态的冲突，提出事件触发的Anchor Preemption。",
+      "protocol": "原始摘要：预设滑落场景闭环成功率12.1%→64.3%（+52.2个百分点）。盲目清除历史在主要策略中使滑落恢复提高44.3个百分点，却使完好抓取下降42.0个百分点；不能泛化至所有任务。全文协议未复核。",
+      "sources": [
+        "S203"
+      ],
+      "first_published": "2026-12-24",
+      "version": "arXiv v1",
+      "kind": "recent",
+      "venue": "预印本",
+      "affiliation_scope": "原始作者页五位署名；机构与指导关系未核实。",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29"
+    },
+    {
+      "id": "project:dexmal-dm1-flash",
+      "title": "DM1-Flash: Towards Dexterous Intelligence",
+      "authors_focus": [
+        "Dexmal"
+      ],
+      "summary": "5B具身基础模型统一推理与连续动作，提供Thinking及Non-Thinking模式；2026-12-28官方宣布vLLM-Omni适配。",
+      "protocol": "官方仓库RoboChallenge Zero八项真机任务（四单臂、四双臂）：DM1-Flash 35.0%、166.13秒；GPT-6.2 Astra 55.0%、370.95秒。企业自报，不代表独立复现或所有任务；178项自有评测本次未取得原始技术报告，不纳入数值。",
+      "sources": [
+        "S204"
+      ],
+      "first_published": "2026-12-28",
+      "version": "官方发布",
+      "kind": "recent",
+      "venue": "企业技术公告/开源项目",
+      "affiliation_scope": "Dexmal官方仓库发布；具体作者及负责人未核实。",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29"
     }
   ],
   "sources": [
@@ -13703,6 +14140,60 @@
       "evidence": "企业自报400台机器人与5分钟经验上传；未公开算法对照、成本或独立验证",
       "checked_at": "2026-12-28",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S199",
+      "title": "Stanford MSL官方陈钱中档案",
+      "url": "https://msl.stanford.edu/people/qianzhong",
+      "published": "未署更新日",
+      "evidence": "浙江大学及UIUC双本科、Stanford硕士、博士在读及Mac Schwager指导；研究方向",
+      "checked_at": "2026-12-29",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S200",
+      "title": "陈钱中个人主页",
+      "url": "https://qianzhong-chen.github.io/",
+      "published": "未署整页日期；2026-06动态",
+      "evidence": "2025起博士；2026夏Amazon Fauna应用科学家实习；WEVO、SARM2等成果",
+      "checked_at": "2026-12-29",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S201",
+      "title": "Sixiang Chen个人主页",
+      "url": "https://cscsx.cn/",
+      "published": "未署整页日期；2026-09-01动态",
+      "evidence": "南京大学2021–2025本科、北大2025起博士及张尚航指导；HMI Lab；SafeDojo录用自报",
+      "checked_at": "2026-12-29",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S202",
+      "title": "SwiftRTC arXiv v1正文",
+      "url": "https://arxiv.org/html/2612.39884v1",
+      "published": "2026-12-23（arXiv UTC）",
+      "evidence": "七位作者、北大署名、三项推理优化与真机对照",
+      "checked_at": "2026-12-29",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S203",
+      "title": "When Should Robot-Use Agents Forget? arXiv v1摘要",
+      "url": "https://arxiv.org/abs/2612.41181",
+      "published": "2026-12-24（arXiv UTC）",
+      "evidence": "五位作者、反事实滑落实验、主动遗忘机制；仅摘要核验",
+      "checked_at": "2026-12-29",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S204",
+      "title": "Dexmal OpenDM官方仓库",
+      "url": "https://github.com/dexmal/opendm",
+      "published": "2026-12-28发布条目",
+      "evidence": "DM1-Flash 5B及vLLM-Omni适配；官方自报RoboChallenge Zero八任务对照",
+      "checked_at": "2026-12-29",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -13951,6 +14442,16 @@
       "new_works": 3,
       "new_sources": 7,
       "description": "历史补录Bo Ai、Haoyun Tang、Jiawei He；明确UCSD博士阶段与Stanford转学、理想汽车研究实习而非正式任职、自动化所博士学位与星源智创业。新收录CORES、GroundedRUA及Figure The Loop；均为12月18–24日已发布成果。 截至2026-12-28，三项上游均有当日已完成结果，各12000字符截断；仅选取一手核验线索。未返回、未入库部分及基线前历史待回填。"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 11,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 6,
+      "description": "历史补录陈钱中与Sixiang Chen，核验博士指导、学历、实验室与Amazon Fauna夏季实习；新增SwiftRTC、When Should Robot-Use Agents Forget?及DM1-Flash（12月23–28日首次提交/发布）。纠正关系证据表滞后统计。 截至2026-12-29，三项上游均有当日新完成结果，各12000字符截断；只入库选取的一手核验线索，未返回、未入库部分及基线前历史待回填。"
     }
   ]
 }

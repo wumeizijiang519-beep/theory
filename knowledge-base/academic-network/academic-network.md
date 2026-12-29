@@ -2,9 +2,17 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **62份核心人物档案、309条已证实关系、5项待核实记录、81项研究成果索引**。其中18项为历史代表成果或补录，63项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入62份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **64份核心人物档案、320条已证实关系、5项待核实记录、84项研究成果索引**。其中18项为历史代表成果或补录，66项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入64份完整人物档案。
 
 # 最近更新
+
+**2026年12月29日 增量核验**
+
+- 历史补录陈钱中与Sixiang Chen，核验博士指导、学历、实验室与Amazon Fauna夏季实习；新增SwiftRTC、When Should Robot-Use Agents Forget?及DM1-Flash（12月23–28日首次提交/发布）。纠正关系证据表滞后统计。
+
+- 新增2份核心档案、11条已证实关系、3项成果及6份来源；原5项待核实不变。
+
+- 截至2026-12-29，三项上游均有当日新完成结果，各12000字符截断；只入库选取的一手核验线索，未返回、未入库部分及基线前历史待回填。
 
 **2026年12月28日 增量核验**
 
@@ -204,6 +212,7 @@
 | 薛浩儒 Haoru Xue | UCSD电子工程学习2018–2021；CMU机器人硕士阶段2022–2024，与Guanya Shi及John Dolan研究合作；2024起UC Berkeley博士在读，导师Shankar Sastry；不推断已毕业。 | BAIR、EMBER Center；长时序推理、通用机器人学习及灵巧控制（研究路线归纳）。 | NVIDIA GEAR博士研究实习2025-05至2026-01，Jim Fan及Yuke Zhu指导；Amazon FAR博士研究实习2026-02起（本人主页现列），Pieter Abbeel及Rocky Duan指导。 | [S186](https://haoruxue.github.io/) |
 | Wenli Xiao | CMU Robotics博士在读，Guanya Shi指导（CMU官方目录确认）；2026-11本人报告通过博士论文开题，不等于毕业。本科学位暂不补录。 | CMU LeCAR Lab；VLA预训练、后训练及真机策略自改进（研究路线归纳）。 | NVIDIA GEAR历史实习2024–2026，Jim Fan及Yuke Zhu科研指导；2026-06加入Physical Intelligence暑期研究，后在Amazon FAR实习（主页现列，起始月未明确）。 | [S187](https://wenlixiao.com/) [S188](https://www.ri.cmu.edu/directory/wenli-xiao) |
 | Bo Ai | NUS计算机本科、统计学第二专业，本科David Hsu指导；2024秋进入UCSD博士阶段，Hao Su与Henrik I. Christensen指导；2026-03-15宣布转往Stanford，现Stanford计算机博士一年级，Chelsea Finn指导；未取得博士学位。 | 跨本体迁移与机器人世界模型（研究路线归纳）；CORES共同作者。 | 2025-09-16宣布当年秋季赴Physical Intelligence实习；个人主页自报领导跨本体迁移研究，具体实习结束时间未署。 | [S192](https://albertboai.com/) [S193](https://albertboai.com/news/) [S196](https://arxiv.org/abs/2612.31577) |
+| 陈钱中 Qianzhong Chen | 2023浙江大学及UIUC机械工程本科双学位；2025获Stanford机械工程硕士；2025起Stanford航空航天工程博士在读，导师Mac Schwager。 | Stanford Multi-Robot Systems Lab（官方档案）；VLA、奖励模型、世界模型与RL（研究路线归纳）。本人列WEVO、SARM及SARM2。 | 本人2026-06动态称开始在Amazon Fauna任Applied Scientist Intern；履历标2026夏季实习，非正式员工、未确认与Amazon FAR同一团队。 | [S199](https://msl.stanford.edu/people/qianzhong) [S200](https://qianzhong-chen.github.io/) |
 
 ## 视觉与操作
 
@@ -247,6 +256,7 @@
 | 苏佳奕 Jiayi Su | 厦门大学计算机科学与技术本科（2022-09至2026）；2026-09起CASIA博士在读，正式学位导师未证实。 | CASIA、EPIC Lab；VLA操作、世界模型及视频模型（研究路线归纳）。 | 2025-08起银河通用研究实习，接受王鹤和Zhizheng Zhang指导；2025-02至05上海交通大学科研助理。 | [S180](https://www.sujiayi.me/) |
 | Haoyun Tang | 新疆大学数学与应用数学学士2022-09至2026-06；西安交大应用数学硕士2026-09起在读，正式学位导师未核实。 | 具身Agent、世界模型和VLM/VLA后训练（研究路线归纳）。 | 2026-12-24本人宣布加入理想汽车上海基础模型团队任研究实习生，Haoran Wen企业指导；非正式员工或学位导师证据。此前在北大、港大、灵心巧手、美团、自动化所实习，未逐段核验起止。 | [S194](https://haoyunt.github.io/) |
 | Jiawei He | 西安交通大学本科2019年获学位；2024-06获中科院自动化所博士学位，导师张兆翔。 | 本人现列北京智源人工智能研究院研究员、博导；领导XYZ-ASR联合研究中心；空间智能、VLA、WAM与三维感知（研究路线归纳）。 | 2025-08共同创办星源智（XYZ Embodied AI），本人现列联合创始人；此前TuSimple研究实习2020–2022，Zehao Huang和Naiyan Wang指导（本人履历）。 | [S195](https://jiaweihe.com/index.html) |
+| Sixiang Chen | 南京大学计算机科学与技术本科2021–2025；2025起北京大学计算机学院博士在读，导师Shanghang Zhang（张尚航）。 | Human-Machine-Intelligence Lab；具身智能、VLA及RL（研究路线归纳）。本人2026-09-01公告SafeDojo获CoRL录用，未独立核验会议最终档案。 | 企业实习的起止与角色未在本次一手可见正文独立核实，不入关系表。 | [S201](https://cscsx.cn/) |
 
 # 关系图谱
 
@@ -696,6 +706,20 @@ graph TD
 
 图为三个独立研究训练路径；不表示三个团队相互合作。史实及来源见关系证据表。
 
+## Stanford—Amazon Fauna、北大HMI：世界模型与强化学习
+
+```mermaid
+graph TD
+  MS[Mac Schwager] -->|博士指导| QC[陈钱中]
+  QC -->|博士在读| ST[Stanford]
+  QC -->|历史研究实习| AF[Amazon Fauna]
+  SZ[张尚航] -->|博士指导| SC[Sixiang Chen]
+  SC -->|博士在读| PK[北京大学]
+  SC -->|成员| HM[HMI Lab]
+```
+
+两个独立研究训练路径；不推断两组合作或Amazon Fauna与FAR为同一团队。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -805,6 +829,9 @@ graph TD
 | Scaling Embodiments for Robot Manipulation；2026-12-18；arXiv预印本 | Bo Ai、Shresth Grover、Darin Djapri、Etienne Casanova、Marcel Torne、Yixuan Huang、Jiankai Sun、Tom Silver、Anirudha Majumdar、Dhruv Shah、Chelsea Finn；仅摘要署名；不推断机构及导师关系 | CORES使用规模化仿真本体变化及显式本体token实现跨本体策略迁移。 摘要：公共机器人数据加140万仿真示范，覆盖8.6万生成本体；对两种TidyBot机械臂配置和静态YAM零样本迁移。未核验任务级基线及成功率；作者12月22日新闻并非首次预印本日期。 | [S196](https://arxiv.org/abs/2612.31577) [S193](https://albertboai.com/news/) |
 | GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents；2026-12-24；arXiv预印本 | Yuanshuai Li、Yuping Yan、Yunqi Zhao、Jiaqi Cheng、Bingxun Guo、Yaochu Jin；仅摘要署名；不推断机构及导师关系 | 冻结基础模型，在本地机器人状态上加入可达性、偏差诊断及任务进度保护。 摘要：BEHAVIOR-1K 100任务300回合成功率70.7%，匹配推理投入比既有通用Agent高21个百分点；20任务消融30%→75%，与完整评测不同。作者报告真机迁移；未核验真机样本或全文。 | [S197](https://arxiv.org/abs/2612.41331) |
 | Figure The Loop：Real-World Reinforcement Learning at Fleet Scale；2026-12-22；企业技术公告 | Figure AI；Figure官方发布；未披露具名研究领导及作者 | 企业研究设施开展人形机器人集群经验共享与模型后训练。 官方自报400台机器人持续练习洗碗及装载洗碗机，每5分钟上传成功及失败经验并循环更新策略；未披露算法基线、学习曲线或单位成本；不等于商业部署规模。 | [S198](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) |
+| SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining；2026-12-23；预印本 | Jiaming Tan、Guodong Lv、Yixing Zhang、Xiangrui Wang、Daquan Zhou、Yuchao Yang、Yuqi Su。原文署名Peking University；三位通讯作者Daquan Zhou、Yuchao Yang、Yuqi Su；不推断导师或同组。 | 通过动作无关上下文识别、限制VJP梯度范围及跨去噪步并行计算，加速已有WAM的RTC，无需重新训练。OpenWAM、Phoenix-MWA、Flex-π、EWAM；RTX PRO 6000/H800上相对CUDA Graph优化RTC加速1.71–2.40倍。相同Phoenix-MWA checkpoint，30Hz双臂AgileX PiPER传送带抓取：Inference RTC 13.3%、Naive Async 53.3%、SwiftRTC 86.7%；+33.4个百分点（相对后者）。30Hz是底层控制频率，不是模型前向频率。 | [S202](https://arxiv.org/html/2612.39884v1) |
+| When Should Robot-Use Agents Forget?；2026-12-24；预印本 | Yi Zhang、Linseng Zhang、Xiqiao Xiong、Xiang Fan、Hongwei Du。原始作者页五位署名；机构与指导关系未核实。 | 通过反事实抓取分支分析对话历史与真实物理状态的冲突，提出事件触发的Anchor Preemption。原始摘要：预设滑落场景闭环成功率12.1%→64.3%（+52.2个百分点）。盲目清除历史在主要策略中使滑落恢复提高44.3个百分点，却使完好抓取下降42.0个百分点；不能泛化至所有任务。全文协议未复核。 | [S203](https://arxiv.org/abs/2612.41181) |
+| DM1-Flash: Towards Dexterous Intelligence；2026-12-28；企业技术公告/开源项目 | Dexmal。Dexmal官方仓库发布；具体作者及负责人未核实。 | 5B具身基础模型统一推理与连续动作，提供Thinking及Non-Thinking模式；2026-12-28官方宣布vLLM-Omni适配。官方仓库RoboChallenge Zero八项真机任务（四单臂、四双臂）：DM1-Flash 35.0%、166.13秒；GPT-6.2 Astra 55.0%、370.95秒。企业自报，不代表独立复现或所有任务；178项自有评测本次未取得原始技术报告，不纳入数值。 | [S204](https://github.com/dexmal/opendm) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -833,7 +860,7 @@ graph TD
 
 # 关系证据明细
 
-以下289条为截至2026年12月27日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下320条为截至2026年12月29日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -975,6 +1002,14 @@ graph TD
 | Haoran Wen | 企业实习指导 | Haoyun Tang | 理想汽车基础模型团队；2026-12起 | [S194](https://haoyunt.github.io/) |
 | Zehao Huang | 企业实习指导 | Jiawei He | TuSimple研究实习2020–2022 | [S195](https://jiaweihe.com/index.html) |
 | Naiyan Wang | 企业实习指导 | Jiawei He | TuSimple研究实习2020–2022 | [S195](https://jiaweihe.com/index.html) |
+| 陈钱中 Qianzhong Chen | 本科毕业 | 浙江大学 | 2023获机械工程本科学位（双学位之一） | [S199](https://msl.stanford.edu/people/qianzhong) [S200](https://qianzhong-chen.github.io/) |
+| 陈钱中 Qianzhong Chen | 本科毕业 | UIUC | 2023获机械工程本科学位（双学位之一） | [S199](https://msl.stanford.edu/people/qianzhong) [S200](https://qianzhong-chen.github.io/) |
+| 陈钱中 Qianzhong Chen | 硕士毕业 | Stanford University | 2025获机械工程硕士学位 | [S199](https://msl.stanford.edu/people/qianzhong) [S200](https://qianzhong-chen.github.io/) |
+| 陈钱中 Qianzhong Chen | 博士在读 | Stanford University | 2025起航空航天工程博士阶段；非已获博士 | [S199](https://msl.stanford.edu/people/qianzhong) [S200](https://qianzhong-chen.github.io/) |
+| Mac Schwager | 博士指导 | 陈钱中 Qianzhong Chen | 2025起Stanford博士阶段 | [S199](https://msl.stanford.edu/people/qianzhong) [S200](https://qianzhong-chen.github.io/) |
+| Sixiang Chen | 本科毕业 | 南京大学 | 2021–2025计算机科学与技术本科 | [S201](https://cscsx.cn/) |
+| Sixiang Chen | 博士在读 | 北京大学 | 2025起计算机学院博士阶段；非已获博士 | [S201](https://cscsx.cn/) |
+| Shanghang Zhang | 博士指导 | Sixiang Chen | 2025起北大博士阶段 | [S201](https://cscsx.cn/) |
 
 ## 学术机构、企业任职与创业
 
@@ -1070,6 +1105,9 @@ graph TD
 | Jiawei He | 联合创始人 | 星源智 XYZ Embodied AI | 2025-08创业；本人现列 | [S195](https://jiaweihe.com/index.html) |
 | Jiawei He | 研究中心负责人 | XYZ-ASR | 本人现列；共建中心成立日期未署 | [S195](https://jiaweihe.com/index.html) |
 | Jiawei He | 历史研究实习 | TuSimple | 2020–2022 | [S195](https://jiaweihe.com/index.html) |
+| 陈钱中 Qianzhong Chen | 实验室成员 | Stanford Multi-Robot Systems Lab | 官方实验室博士生档案；加入日期未署 | [S199](https://msl.stanford.edu/people/qianzhong) |
+| 陈钱中 Qianzhong Chen | 历史研究实习 | Amazon Fauna | 2026夏季；本人2026-06宣布开始；精确结束日未署 | [S200](https://qianzhong-chen.github.io/) |
+| Sixiang Chen | 实验室成员 | PKU Human-Machine-Intelligence Lab | 2025起；本人公开履历 | [S201](https://cscsx.cn/) |
 
 ## 论文合作与项目角色
 
@@ -1390,3 +1428,9 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S196 Scaling Embodiments for Robot Manipulation arXiv v1摘要](https://arxiv.org/abs/2612.31577) | 2026-12-18 UTC | 作者、140万示范、8.6万仿真本体及未见真机本体迁移；仅摘要；核验2026-12-28 |
 | [S197 GroundedRUA arXiv v1摘要](https://arxiv.org/abs/2612.41331) | 2026-12-24 UTC | 作者、物理验证与进度保护、300回合/100任务、消融；仅摘要；核验2026-12-28 |
 | [S198 Figure官方The Loop技术公告](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) | 2026-12-22 | 企业自报400台机器人与5分钟经验上传；未公开算法对照、成本或独立验证；核验2026-12-28 |
+| [S199 Stanford MSL官方陈钱中档案](https://msl.stanford.edu/people/qianzhong) | 未署更新日 | 浙江大学及UIUC双本科、Stanford硕士、博士在读及Mac Schwager指导；研究方向；核验2026-12-29 |
+| [S200 陈钱中个人主页](https://qianzhong-chen.github.io/) | 未署整页日期；2026-06动态 | 2025起博士；2026夏Amazon Fauna应用科学家实习；WEVO、SARM2等成果；核验2026-12-29 |
+| [S201 Sixiang Chen个人主页](https://cscsx.cn/) | 未署整页日期；2026-09-01动态 | 南京大学2021–2025本科、北大2025起博士及张尚航指导；HMI Lab；SafeDojo录用自报；核验2026-12-29 |
+| [S202 SwiftRTC arXiv v1正文](https://arxiv.org/html/2612.39884v1) | 2026-12-23（arXiv UTC） | 七位作者、北大署名、三项推理优化与真机对照；核验2026-12-29 |
+| [S203 When Should Robot-Use Agents Forget? arXiv v1摘要](https://arxiv.org/abs/2612.41181) | 2026-12-24（arXiv UTC） | 五位作者、反事实滑落实验、主动遗忘机制；仅摘要核验；核验2026-12-29 |
+| [S204 Dexmal OpenDM官方仓库](https://github.com/dexmal/opendm) | 2026-12-28发布条目 | DM1-Flash 5B及vLLM-Omni适配；官方自报RoboChallenge Zero八任务对照；核验2026-12-29 |
