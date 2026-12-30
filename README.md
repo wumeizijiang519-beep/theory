@@ -51,3 +51,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 - 2026-12-27 · [第072讲：速度可行域与跨本体动作投影](lectures/072-velocity-feasibility-projection.md)
 - 2026-12-29 · [第073讲：表征锚定与灾难性遗忘](lectures/073-representation-anchoring.md)
 - 2026-12-30 · [第074讲：捕获点与人形机器人动态平衡](lectures/074-capture-point-dynamics.md)
+- 2026-12-31 · [第075讲：等变 Koopman 动力学](lectures/075-equivariant-koopman.md)
