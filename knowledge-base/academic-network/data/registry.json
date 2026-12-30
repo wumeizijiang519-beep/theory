@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 64,
-    "verified_relations": 320,
+    "core_profiles": 65,
+    "verified_relations": 330,
     "pending_items": 5,
-    "works": 84,
-    "source_references": 204,
-    "history_scope": "截至2026-12-29，三项上游均有当日新完成结果，各12000字符截断；只入库选取的一手核验线索，未返回、未入库部分及基线前历史待回填。"
+    "works": 88,
+    "source_references": 210,
+    "history_scope": "截至2026-12-30，三项上游各有当日新完成结果，各12000字符截断；只入库选取的一手核验线索；未返回及未入库部分、12月24–25独立结果与基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -402,7 +402,8 @@
         "S01",
         "S130",
         "S186",
-        "S187"
+        "S187",
+        "S205"
       ]
     },
     {
@@ -4117,6 +4118,140 @@
       ],
       "profile_level": "relationship_anchor",
       "identity_scope": "限于所引一手证据与具体关系"
+    },
+    {
+      "id": "person:botao-he",
+      "type": "person",
+      "name": "Botao He",
+      "aliases": [
+        "Botao He"
+      ],
+      "sources": [
+        "S205",
+        "S206"
+      ],
+      "profile_level": "core",
+      "identity_scope": "限于所引一手来源与具体关系"
+    },
+    {
+      "id": "person:yiannis-aloimonos",
+      "type": "person",
+      "name": "Yiannis Aloimonos",
+      "aliases": [
+        "Yiannis Aloimonos"
+      ],
+      "sources": [
+        "S205",
+        "S206"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系"
+    },
+    {
+      "id": "person:cornelia-fermueller",
+      "type": "person",
+      "name": "Cornelia Fermüller",
+      "aliases": [
+        "Cornelia Fermüller"
+      ],
+      "sources": [
+        "S205",
+        "S206"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系"
+    },
+    {
+      "id": "organization:nanjing-institute-of-technology",
+      "type": "organization",
+      "name": "南京工程学院",
+      "aliases": [
+        "南京工程学院"
+      ],
+      "sources": [
+        "S205"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系"
+    },
+    {
+      "id": "organization:umd-college-park",
+      "type": "organization",
+      "name": "University of Maryland, College Park",
+      "aliases": [
+        "University of Maryland, College Park"
+      ],
+      "sources": [
+        "S205",
+        "S206"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系"
+    },
+    {
+      "id": "organization:umd-prg",
+      "type": "organization",
+      "name": "UMD Perception and Robotics Group",
+      "aliases": [
+        "UMD Perception and Robotics Group"
+      ],
+      "sources": [
+        "S205"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系"
+    },
+    {
+      "id": "organization:honda-research-institute-usa",
+      "type": "organization",
+      "name": "Honda Research Institute USA",
+      "aliases": [
+        "Honda Research Institute USA"
+      ],
+      "sources": [
+        "S205"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系"
+    },
+    {
+      "id": "organization:zju-fast-lab",
+      "type": "organization",
+      "name": "浙江大学 FAST Lab",
+      "aliases": [
+        "浙江大学 FAST Lab"
+      ],
+      "sources": [
+        "S205"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系"
+    },
+    {
+      "id": "person:fei-gao",
+      "type": "person",
+      "name": "Fei Gao",
+      "aliases": [
+        "Fei Gao"
+      ],
+      "sources": [
+        "S205"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系"
+    },
+    {
+      "id": "person:ji-zhang-cmu",
+      "type": "person",
+      "name": "Ji Zhang",
+      "aliases": [
+        "Ji Zhang"
+      ],
+      "sources": [
+        "S205"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源与具体关系"
     }
   ],
   "profiles": [
@@ -5389,6 +5524,25 @@
       ],
       "checked_at": "2026-12-29",
       "first_seen": "2026-12-29",
+      "profile_status": "core"
+    },
+    {
+      "id": "botao-he",
+      "name": "Botao He",
+      "aliases": [
+        "Botao He"
+      ],
+      "group": "机器人学习",
+      "home": "https://botao.me/",
+      "education": "南京工程学院机器人工程本科2018-09至2022-07；2022-08起UMD计算机博士在读，Yiannis Aloimonos与Cornelia Fermüller共同指导；2026-08-31官方博士开题公告确认博士候选人。",
+      "academic": "UMD Perception and Robotics Group；接触丰富的世界模型、力感知、灵巧操作（研究路线归纳）；2020-02至2022-08浙大FAST Lab访问学生，由Fei Gao指导；2023–2025与CMU Ji Zhang研究合作。",
+      "industry": "2025-05至08 Honda Research Institute USA科研实习；本人现列2026-01起Amazon FAR科研实习，DexHand团队由Jitendra Malik领导；非正式员工。",
+      "sources": [
+        "S205",
+        "S206"
+      ],
+      "checked_at": "2026-12-30",
+      "first_seen": "2026-12-30",
       "profile_status": "core"
     }
   ],
@@ -10250,6 +10404,159 @@
       "last_verified": "2026-12-29",
       "subject_id": "person:sixiang-chen",
       "object_id": "organization:pku-hmi-lab"
+    },
+    {
+      "key": "Botao He|本科毕业|南京工程学院|2018-09至2022-07；机器人工程",
+      "subject": "Botao He",
+      "relation": "本科毕业",
+      "object": "南京工程学院",
+      "period": "2018-09至2022-07；机器人工程",
+      "status": "verified",
+      "sources": [
+        "S205"
+      ],
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "subject_id": "person:botao-he",
+      "object_id": "organization:nanjing-institute-of-technology"
+    },
+    {
+      "key": "Botao He|博士在读|University of Maryland, College Park|2022-08起；计算机；非已获博士",
+      "subject": "Botao He",
+      "relation": "博士在读",
+      "object": "University of Maryland, College Park",
+      "period": "2022-08起；计算机；非已获博士",
+      "status": "verified",
+      "sources": [
+        "S205",
+        "S206"
+      ],
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "subject_id": "person:botao-he",
+      "object_id": "organization:umd-college-park"
+    },
+    {
+      "key": "Yiannis Aloimonos|博士共同指导|Botao He|2022-08起博士阶段；2026-08-31官方确认",
+      "subject": "Yiannis Aloimonos",
+      "relation": "博士共同指导",
+      "object": "Botao He",
+      "period": "2022-08起博士阶段；2026-08-31官方确认",
+      "status": "verified",
+      "sources": [
+        "S205",
+        "S206"
+      ],
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "subject_id": "person:yiannis-aloimonos",
+      "object_id": "person:botao-he"
+    },
+    {
+      "key": "Cornelia Fermüller|博士共同指导|Botao He|2022-08起博士阶段；2026-08-31官方确认",
+      "subject": "Cornelia Fermüller",
+      "relation": "博士共同指导",
+      "object": "Botao He",
+      "period": "2022-08起博士阶段；2026-08-31官方确认",
+      "status": "verified",
+      "sources": [
+        "S205",
+        "S206"
+      ],
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "subject_id": "person:cornelia-fermueller",
+      "object_id": "person:botao-he"
+    },
+    {
+      "key": "Fei Gao|访问研究指导|Botao He|2020-02至2022-08；FAST Lab，非学位指导",
+      "subject": "Fei Gao",
+      "relation": "访问研究指导",
+      "object": "Botao He",
+      "period": "2020-02至2022-08；FAST Lab，非学位指导",
+      "status": "verified",
+      "sources": [
+        "S205"
+      ],
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "subject_id": "person:fei-gao",
+      "object_id": "person:botao-he"
+    },
+    {
+      "key": "Botao He|实验室成员|UMD Perception and Robotics Group|2022-08起博士阶段",
+      "subject": "Botao He",
+      "relation": "实验室成员",
+      "object": "UMD Perception and Robotics Group",
+      "period": "2022-08起博士阶段",
+      "status": "verified",
+      "sources": [
+        "S205"
+      ],
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "subject_id": "person:botao-he",
+      "object_id": "organization:umd-prg"
+    },
+    {
+      "key": "Botao He|研究实习|Amazon FAR|2026-01起；本人现列；非正式员工",
+      "subject": "Botao He",
+      "relation": "研究实习",
+      "object": "Amazon FAR",
+      "period": "2026-01起；本人现列；非正式员工",
+      "status": "verified",
+      "sources": [
+        "S205"
+      ],
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "subject_id": "person:botao-he",
+      "object_id": "organization:amazon-far"
+    },
+    {
+      "key": "Botao He|历史研究实习|Honda Research Institute USA|2025-05至08",
+      "subject": "Botao He",
+      "relation": "历史研究实习",
+      "object": "Honda Research Institute USA",
+      "period": "2025-05至08",
+      "status": "verified",
+      "sources": [
+        "S205"
+      ],
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "subject_id": "person:botao-he",
+      "object_id": "organization:honda-research-institute-usa"
+    },
+    {
+      "key": "Botao He|访问学生|浙江大学 FAST Lab|2020-02至2022-08",
+      "subject": "Botao He",
+      "relation": "访问学生",
+      "object": "浙江大学 FAST Lab",
+      "period": "2020-02至2022-08",
+      "status": "verified",
+      "sources": [
+        "S205"
+      ],
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "subject_id": "person:botao-he",
+      "object_id": "organization:zju-fast-lab"
+    },
+    {
+      "key": "Botao He|研究合作|Ji Zhang|2023–2025；CMU交互导航及自主系统",
+      "subject": "Botao He",
+      "relation": "研究合作",
+      "object": "Ji Zhang",
+      "period": "2023–2025；CMU交互导航及自主系统",
+      "status": "verified",
+      "sources": [
+        "S205"
+      ],
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "subject_id": "person:botao-he",
+      "object_id": "person:ji-zhang-cmu"
     }
   ],
   "pending": [
@@ -12356,6 +12663,94 @@
       "affiliation_scope": "Dexmal官方仓库发布；具体作者及负责人未核实。",
       "first_seen": "2026-12-29",
       "last_verified": "2026-12-29"
+    },
+    {
+      "id": "arxiv:2612.42549",
+      "title": "Bringing π₀.₅ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation",
+      "authors_focus": [
+        "Zhenchen Dong",
+        "Qiuyou Lian",
+        "Zaiyang Liu",
+        "Yide Liu"
+      ],
+      "summary": "通过两步动作生成、混合精度及统一时钟调度实现60Hz重规划；120Hz底层控制。",
+      "protocol": "单张RTX 5090、三路相机，报告中原JAX P50 RTT 53.48ms，优化后9.64ms；SFT双臂抛接23,414次、99.7%成功率；不代表通用操作或Online RL。",
+      "sources": [
+        "S207"
+      ],
+      "first_published": "2026-12-26",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "WUJI Technology技术报告署名；四位作者见arXiv作者元数据；不推断劳动关系。",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "id": "arxiv:2612.42300",
+      "title": "DexHarness: Harness Learning for Dexterous Manipulation",
+      "authors_focus": [
+        "Dongjae Jeon",
+        "Hyunseung Kim",
+        "Kangwook Lee"
+      ],
+      "summary": "固定模型权重，通过执行日志学习通用控制工具及任务技能库。",
+      "protocol": "原始摘要：15项DexBench任务平均成功率44.7%→76.3%（+31.6个百分点）；全文评测协议未复核。",
+      "sources": [
+        "S208"
+      ],
+      "first_published": "2026-12-25",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "三位作者为论文署名；不推定师承或企业任职。",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "id": "arxiv:2612.43061",
+      "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves",
+      "authors_focus": [
+        "Yunbei Zhang",
+        "Janet Wang",
+        "Yue Yang",
+        "Peilin Meng",
+        "Yunhao Luo",
+        "Jihun Hamm",
+        "Nuno Vasconcelos",
+        "Yijiang Li"
+      ],
+      "summary": "先构建物理仿真并预演，将失败修正写入可复用的执行工具与技能。",
+      "protocol": "原始摘要：640个LIBERO衍生保留场景，单次程序63.3%、实时交互67.8%、预演79.7%、复用经验83.6%；Franka 10/10对照5/10及0/10；样本有限，全文协议未复核。",
+      "sources": [
+        "S209"
+      ],
+      "first_published": "2026-12-26",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "八位作者为论文署名；不推定师承或机构任职。",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "id": "arxiv:2612.45317",
+      "title": "η₀-RL Towards General Embodied Intelligence",
+      "authors_focus": [
+        "OpenETA Team"
+      ],
+      "summary": "以Qwen3.8-27B为基础，无人工示教，纯仿真可验证奖励强化学习训练RUA。",
+      "protocol": "原始摘要：多模拟器成功率11.2%→79.3%（+68.1个百分点），报告零样本真机迁移；完整评测协议与具名贡献分工未复核。",
+      "sources": [
+        "S210"
+      ],
+      "first_published": "2026-12-28",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "OpenETA Team集体署名；与已收录ETA0不同arXiv ID及RL报告，不将团队署名推定师承。",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30"
     }
   ],
   "sources": [
@@ -14194,6 +14589,60 @@
       "evidence": "DM1-Flash 5B及vLLM-Omni适配；官方自报RoboChallenge Zero八任务对照",
       "checked_at": "2026-12-29",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S205",
+      "title": "Botao He 本人主页",
+      "url": "https://botao.me/",
+      "published": "未署整页更新日；履历列2026-01起实习",
+      "evidence": "本科、博士在读、两位导师、访问及实习、DexHand项目合作",
+      "checked_at": "2026-12-30",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S206",
+      "title": "UMD 官方博士开题公告",
+      "url": "https://talks.cs.umd.edu/talks/4686",
+      "published": "2026-08-31（报告日期）",
+      "evidence": "博士候选人及两位导师、接触与力度研究",
+      "checked_at": "2026-12-30",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S207",
+      "title": "WUJI 60Hz 技术报告 v1",
+      "url": "https://arxiv.org/html/2612.42549v1",
+      "published": "2026-12-26（UTC）",
+      "evidence": "WUJI署名、三相机推理、控制时钟及真机抛接",
+      "checked_at": "2026-12-30",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S208",
+      "title": "DexHarness arXiv v1 摘要",
+      "url": "https://arxiv.org/abs/2612.42300",
+      "published": "2026-12-25（UTC）",
+      "evidence": "三位作者、两阶段工具及技能学习、DexBench对照",
+      "checked_at": "2026-12-30",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S209",
+      "title": "RUA-RSI arXiv v1 摘要",
+      "url": "https://arxiv.org/abs/2612.43061",
+      "published": "2026-12-26（UTC）",
+      "evidence": "八位作者、仿真预演和640场景对照",
+      "checked_at": "2026-12-30",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S210",
+      "title": "η₀-RL arXiv v1 摘要",
+      "url": "https://arxiv.org/abs/2612.45317",
+      "published": "2026-12-28（UTC）",
+      "evidence": "OpenETA Team集体署名、纯仿真RLVR及多模拟器结果",
+      "checked_at": "2026-12-30",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -14452,6 +14901,16 @@
       "new_works": 3,
       "new_sources": 6,
       "description": "历史补录陈钱中与Sixiang Chen，核验博士指导、学历、实验室与Amazon Fauna夏季实习；新增SwiftRTC、When Should Robot-Use Agents Forget?及DM1-Flash（12月23–28日首次提交/发布）。纠正关系证据表滞后统计。 截至2026-12-29，三项上游均有当日新完成结果，各12000字符截断；只入库选取的一手核验线索，未返回、未入库部分及基线前历史待回填。"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "daily_increment",
+      "new_core_profiles": 1,
+      "new_verified_relations": 10,
+      "new_pending_items": 0,
+      "new_works": 4,
+      "new_sources": 6,
+      "description": "历史补录Botao He及UMD两位博士共同导师、FAST Lab访问指导和Amazon FAR研究实习；Chenhao Li已入库，不重复。新增WUJI 60Hz、DexHarness、RUA-RSI及η₀-RL四项12月25–28日预印本；校正输入覆盖表的滞后日期。 截至2026-12-30，三项上游各有当日新完成结果，各12000字符截断；只入库选取的一手核验线索；未返回及未入库部分、12月24–25独立结果与基线前历史待回填。"
     }
   ]
 }
