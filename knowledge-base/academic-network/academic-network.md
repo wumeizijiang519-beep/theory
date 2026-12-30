@@ -2,9 +2,17 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **64份核心人物档案、320条已证实关系、5项待核实记录、84项研究成果索引**。其中18项为历史代表成果或补录，66项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入64份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **65份核心人物档案、330条已证实关系、5项待核实记录、88项研究成果索引**。其中18项为历史代表成果或补录，70项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入65份完整人物档案。
 
 # 最近更新
+
+**2026年12月30日 增量核验**
+
+- 历史补录Botao He及UMD两位博士共同导师、FAST Lab访问指导和Amazon FAR研究实习；Chenhao Li已入库，不重复。新增WUJI 60Hz、DexHarness、RUA-RSI及η₀-RL四项12月25–28日预印本；校正输入覆盖表的滞后日期。
+
+- 新增1份核心档案、10条已证实关系、4项成果及6份来源；原5项待核实不变。
+
+- 截至2026-12-30，三项上游各有当日新完成结果，各12000字符截断；只入库选取的一手核验线索；未返回及未入库部分、12月24–25独立结果与基线前历史待回填。
 
 **2026年12月29日 增量核验**
 
@@ -169,15 +177,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-26 第75期，截断部分 | 苏佳奕、Qianqian Yang、Shamel Fahmi |
-| 具身智能核心实验室每日介绍 | 2026-12-26，截断部分 | WAM Beats VLA、RUA-R1、Constrained Chunking |
-| 国内外具身智能行业情报汇总 | 2026-12-26，截断部分 | WAM Beats VLA、RUA-R1（跨任务去重） |
+| 具身智能领域人物工作经历介绍 | 2026-12-30，截断部分 | Botao He；Chenhao Li去重 |
+| 具身智能核心实验室每日介绍 | 2026-12-30，截断部分 | WUJI 60Hz、η₀-RL |
+| 国内外具身智能行业情报汇总 | 2026-12-30，截断部分 | WUJI 60Hz交叉去重、DexHarness、RUA-RSI |
 
-**历史覆盖范围：** 截至2026-12-26，三项上游均提供当日结果，各12000字符且截断；12月24–25未取得独立完整结果。仅选取一手核验线索，未返回、未入库部分及基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
+**历史覆盖范围：** 截至2026-12-30，三项上游各有当日新完成结果，各12000字符截断；只入库选取的一手核验线索；未返回及未入库部分、12月24–25独立结果与基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–26日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4–30日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -213,6 +221,7 @@
 | Wenli Xiao | CMU Robotics博士在读，Guanya Shi指导（CMU官方目录确认）；2026-11本人报告通过博士论文开题，不等于毕业。本科学位暂不补录。 | CMU LeCAR Lab；VLA预训练、后训练及真机策略自改进（研究路线归纳）。 | NVIDIA GEAR历史实习2024–2026，Jim Fan及Yuke Zhu科研指导；2026-06加入Physical Intelligence暑期研究，后在Amazon FAR实习（主页现列，起始月未明确）。 | [S187](https://wenlixiao.com/) [S188](https://www.ri.cmu.edu/directory/wenli-xiao) |
 | Bo Ai | NUS计算机本科、统计学第二专业，本科David Hsu指导；2024秋进入UCSD博士阶段，Hao Su与Henrik I. Christensen指导；2026-03-15宣布转往Stanford，现Stanford计算机博士一年级，Chelsea Finn指导；未取得博士学位。 | 跨本体迁移与机器人世界模型（研究路线归纳）；CORES共同作者。 | 2025-09-16宣布当年秋季赴Physical Intelligence实习；个人主页自报领导跨本体迁移研究，具体实习结束时间未署。 | [S192](https://albertboai.com/) [S193](https://albertboai.com/news/) [S196](https://arxiv.org/abs/2612.31577) |
 | 陈钱中 Qianzhong Chen | 2023浙江大学及UIUC机械工程本科双学位；2025获Stanford机械工程硕士；2025起Stanford航空航天工程博士在读，导师Mac Schwager。 | Stanford Multi-Robot Systems Lab（官方档案）；VLA、奖励模型、世界模型与RL（研究路线归纳）。本人列WEVO、SARM及SARM2。 | 本人2026-06动态称开始在Amazon Fauna任Applied Scientist Intern；履历标2026夏季实习，非正式员工、未确认与Amazon FAR同一团队。 | [S199](https://msl.stanford.edu/people/qianzhong) [S200](https://qianzhong-chen.github.io/) |
+| Botao He | 南京工程学院机器人工程本科2018-09至2022-07；2022-08起UMD计算机博士在读，Yiannis Aloimonos与Cornelia Fermüller共同指导；2026-08-31官方博士开题公告确认博士候选人。 | UMD Perception and Robotics Group；接触丰富的世界模型、力感知、灵巧操作（研究路线归纳）；2020-02至2022-08浙大FAST Lab访问学生，由Fei Gao指导；2023–2025与CMU Ji Zhang研究合作。 | 2025-05至08 Honda Research Institute USA科研实习；本人现列2026-01起Amazon FAR科研实习，DexHand团队由Jitendra Malik领导；非正式员工。 | [S205](https://botao.me/) [S206](https://talks.cs.umd.edu/talks/4686) |
 
 ## 视觉与操作
 
@@ -720,6 +729,19 @@ graph TD
 
 两个独立研究训练路径；不推断两组合作或Amazon Fauna与FAR为同一团队。
 
+## UMD—Amazon FAR：接触与力度学习
+
+```mermaid
+graph TD
+  YA[Yiannis Aloimonos] -->|博士共同指导| BH[Botao He]
+  CF[Cornelia Fermüller] -->|博士共同指导| BH
+  FG[Fei Gao] -->|访问研究指导| BH
+  BH -->|博士在读| UMD[UMD]
+  BH -->|研究实习| FAR[Amazon FAR]
+```
+
+两位博士导师由UMD官方开题公告及本人主页支持；Fei Gao为访问研究指导而非学位导师。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -759,6 +781,7 @@ graph TD
 | 通用智能体与策略后训练（分析） | Berkeley、CMU LeCAR、NVIDIA GEAR及Amazon FAR人才流动；三篇新论文作者 | 研究训练经历与论文技术方向的交叉，不推断正式派系或新师承。 [S186](https://haoruxue.github.io/) [S187](https://wenlixiao.com/) [S188](https://www.ri.cmu.edu/directory/wenli-xiao) [S189](https://arxiv.org/abs/2612.38679) [S190](https://arxiv.org/abs/2612.40964) [S191](https://arxiv.org/abs/2612.40976) |
 | 跨本体规模化、物理验证与集群RL（分析） | Stanford/UCSD/PI研究路径、GroundedRUA论文团队及Figure | 三条路线分别针对异构本体泛化、执行时可靠性与真机经验规模化；不能据此推断共属团队或师承。 [S192](https://albertboai.com/) [S196](https://arxiv.org/abs/2612.31577) [S197](https://arxiv.org/abs/2612.41331) [S198](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) |
 | 自动化所—智源—星源智与高校—企业实习（分析） | Jiawei He、Haoyun Tang | 学术成果转化与后训练人才培养的不同职业路径，非两人有直接合作关系。 [S194](https://haoyunt.github.io/) [S195](https://jiaweihe.com/index.html) |
+| 接触力感知与灵巧操作（分析） | UMD Perception and Robotics Group—Amazon FAR：Botao He | 以力觉与接触表征连接人类示范、世界模型及机器人操作；企业实习不等于学位师承。 |
 
 # 研究成果索引
 
@@ -832,6 +855,10 @@ graph TD
 | SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining；2026-12-23；预印本 | Jiaming Tan、Guodong Lv、Yixing Zhang、Xiangrui Wang、Daquan Zhou、Yuchao Yang、Yuqi Su。原文署名Peking University；三位通讯作者Daquan Zhou、Yuchao Yang、Yuqi Su；不推断导师或同组。 | 通过动作无关上下文识别、限制VJP梯度范围及跨去噪步并行计算，加速已有WAM的RTC，无需重新训练。OpenWAM、Phoenix-MWA、Flex-π、EWAM；RTX PRO 6000/H800上相对CUDA Graph优化RTC加速1.71–2.40倍。相同Phoenix-MWA checkpoint，30Hz双臂AgileX PiPER传送带抓取：Inference RTC 13.3%、Naive Async 53.3%、SwiftRTC 86.7%；+33.4个百分点（相对后者）。30Hz是底层控制频率，不是模型前向频率。 | [S202](https://arxiv.org/html/2612.39884v1) |
 | When Should Robot-Use Agents Forget?；2026-12-24；预印本 | Yi Zhang、Linseng Zhang、Xiqiao Xiong、Xiang Fan、Hongwei Du。原始作者页五位署名；机构与指导关系未核实。 | 通过反事实抓取分支分析对话历史与真实物理状态的冲突，提出事件触发的Anchor Preemption。原始摘要：预设滑落场景闭环成功率12.1%→64.3%（+52.2个百分点）。盲目清除历史在主要策略中使滑落恢复提高44.3个百分点，却使完好抓取下降42.0个百分点；不能泛化至所有任务。全文协议未复核。 | [S203](https://arxiv.org/abs/2612.41181) |
 | DM1-Flash: Towards Dexterous Intelligence；2026-12-28；企业技术公告/开源项目 | Dexmal。Dexmal官方仓库发布；具体作者及负责人未核实。 | 5B具身基础模型统一推理与连续动作，提供Thinking及Non-Thinking模式；2026-12-28官方宣布vLLM-Omni适配。官方仓库RoboChallenge Zero八项真机任务（四单臂、四双臂）：DM1-Flash 35.0%、166.13秒；GPT-6.2 Astra 55.0%、370.95秒。企业自报，不代表独立复现或所有任务；178项自有评测本次未取得原始技术报告，不纳入数值。 | [S204](https://github.com/dexmal/opendm) |
+| Bringing π₀.₅ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation；2026-12-26；预印本 | Zhenchen Dong、Qiuyou Lian、Zaiyang Liu、Yide Liu。WUJI Technology技术报告署名；四位作者见arXiv作者元数据；不推断劳动关系。 | 通过两步动作生成、混合精度及统一时钟调度实现60Hz重规划；120Hz底层控制。单张RTX 5090、三路相机，报告中原JAX P50 RTT 53.48ms，优化后9.64ms；SFT双臂抛接23,414次、99.7%成功率；不代表通用操作或Online RL。 | [S207](https://arxiv.org/html/2612.42549v1) |
+| DexHarness: Harness Learning for Dexterous Manipulation；2026-12-25；预印本 | Dongjae Jeon、Hyunseung Kim、Kangwook Lee。三位作者为论文署名；不推定师承或企业任职。 | 固定模型权重，通过执行日志学习通用控制工具及任务技能库。原始摘要：15项DexBench任务平均成功率44.7%→76.3%（+31.6个百分点）；全文评测协议未复核。 | [S208](https://arxiv.org/abs/2612.42300) |
+| RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves；2026-12-26；预印本 | Yunbei Zhang、Janet Wang、Yue Yang、Peilin Meng、Yunhao Luo、Jihun Hamm、Nuno Vasconcelos、Yijiang Li。八位作者为论文署名；不推定师承或机构任职。 | 先构建物理仿真并预演，将失败修正写入可复用的执行工具与技能。原始摘要：640个LIBERO衍生保留场景，单次程序63.3%、实时交互67.8%、预演79.7%、复用经验83.6%；Franka 10/10对照5/10及0/10；样本有限，全文协议未复核。 | [S209](https://arxiv.org/abs/2612.43061) |
+| η₀-RL Towards General Embodied Intelligence；2026-12-28；预印本 | OpenETA Team。OpenETA Team集体署名；与已收录ETA0不同arXiv ID及RL报告，不将团队署名推定师承。 | 以Qwen3.8-27B为基础，无人工示教，纯仿真可验证奖励强化学习训练RUA。原始摘要：多模拟器成功率11.2%→79.3%（+68.1个百分点），报告零样本真机迁移；完整评测协议与具名贡献分工未复核。 | [S210](https://arxiv.org/abs/2612.45317) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -860,7 +887,7 @@ graph TD
 
 # 关系证据明细
 
-以下320条为截至2026年12月29日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下330条为截至2026年12月30日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -1010,6 +1037,11 @@ graph TD
 | Sixiang Chen | 本科毕业 | 南京大学 | 2021–2025计算机科学与技术本科 | [S201](https://cscsx.cn/) |
 | Sixiang Chen | 博士在读 | 北京大学 | 2025起计算机学院博士阶段；非已获博士 | [S201](https://cscsx.cn/) |
 | Shanghang Zhang | 博士指导 | Sixiang Chen | 2025起北大博士阶段 | [S201](https://cscsx.cn/) |
+| Botao He | 本科毕业 | 南京工程学院 | 2018-09至2022-07；机器人工程 | [S205](https://botao.me/) |
+| Botao He | 博士在读 | University of Maryland, College Park | 2022-08起；计算机；非已获博士 | [S205](https://botao.me/) [S206](https://talks.cs.umd.edu/talks/4686) |
+| Yiannis Aloimonos | 博士共同指导 | Botao He | 2022-08起博士阶段；2026-08-31官方确认 | [S205](https://botao.me/) [S206](https://talks.cs.umd.edu/talks/4686) |
+| Cornelia Fermüller | 博士共同指导 | Botao He | 2022-08起博士阶段；2026-08-31官方确认 | [S205](https://botao.me/) [S206](https://talks.cs.umd.edu/talks/4686) |
+| Fei Gao | 访问研究指导 | Botao He | 2020-02至2022-08；FAST Lab，非学位指导 | [S205](https://botao.me/) |
 
 ## 学术机构、企业任职与创业
 
@@ -1108,6 +1140,10 @@ graph TD
 | 陈钱中 Qianzhong Chen | 实验室成员 | Stanford Multi-Robot Systems Lab | 官方实验室博士生档案；加入日期未署 | [S199](https://msl.stanford.edu/people/qianzhong) |
 | 陈钱中 Qianzhong Chen | 历史研究实习 | Amazon Fauna | 2026夏季；本人2026-06宣布开始；精确结束日未署 | [S200](https://qianzhong-chen.github.io/) |
 | Sixiang Chen | 实验室成员 | PKU Human-Machine-Intelligence Lab | 2025起；本人公开履历 | [S201](https://cscsx.cn/) |
+| Botao He | 实验室成员 | UMD Perception and Robotics Group | 2022-08起博士阶段 | [S205](https://botao.me/) |
+| Botao He | 研究实习 | Amazon FAR | 2026-01起；本人现列；非正式员工 | [S205](https://botao.me/) |
+| Botao He | 历史研究实习 | Honda Research Institute USA | 2025-05至08 | [S205](https://botao.me/) |
+| Botao He | 访问学生 | 浙江大学 FAST Lab | 2020-02至2022-08 | [S205](https://botao.me/) |
 
 ## 论文合作与项目角色
 
@@ -1196,6 +1232,7 @@ graph TD
 | 陈永炜 | 论文共同作者 | Zhi Hou | CoSiT（arXiv:2612.34071）；2026-12-21 UTC；NTU S-Lab与ACE Robotics论文署名 | [S177](https://arxiv.org/html/2612.34071v1) |
 | Bo Ai | 共同作者 | Chelsea Finn | Scaling Embodiments for Robot Manipulation；arXiv:2612.31577 | [S196](https://arxiv.org/abs/2612.31577) |
 | Bo Ai | 共同作者 | Shresth Grover | Scaling Embodiments for Robot Manipulation；arXiv:2612.31577；作者主页标等贡献 | [S192](https://albertboai.com/) [S196](https://arxiv.org/abs/2612.31577) |
+| Botao He | 研究合作 | Ji Zhang | 2023–2025；CMU交互导航及自主系统 | [S205](https://botao.me/) |
 
 # 待核实关系与字段
 
@@ -1226,7 +1263,7 @@ graph TD
 
 # 来源索引
 
-S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。 S120–S129核验日期为2026年12月15日。 S149–S155核验日期为2026年12月19日。 S156–S160核验于2026-12-20；S160补证既有Max博士指导。 S161–S168核验于2026-12-21。 S180–S185核验于2026-12-26。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。 S120–S129核验日期为2026年12月15日。 S149–S155核验日期为2026年12月19日。 S156–S160核验于2026-12-20；S160补证既有Max博士指导。 S161–S168核验于2026-12-21。 S174–S179核验于2026-12-23。 S180–S185核验于2026-12-26。 S186–S191核验于2026-12-27；S192–S198核验于2026-12-28。 S199–S204核验于2026-12-29。 S205–S210核验于2026-12-30。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -1434,3 +1471,9 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S202 SwiftRTC arXiv v1正文](https://arxiv.org/html/2612.39884v1) | 2026-12-23（arXiv UTC） | 七位作者、北大署名、三项推理优化与真机对照；核验2026-12-29 |
 | [S203 When Should Robot-Use Agents Forget? arXiv v1摘要](https://arxiv.org/abs/2612.41181) | 2026-12-24（arXiv UTC） | 五位作者、反事实滑落实验、主动遗忘机制；仅摘要核验；核验2026-12-29 |
 | [S204 Dexmal OpenDM官方仓库](https://github.com/dexmal/opendm) | 2026-12-28发布条目 | DM1-Flash 5B及vLLM-Omni适配；官方自报RoboChallenge Zero八任务对照；核验2026-12-29 |
+| [S205 Botao He 本人主页](https://botao.me/) | 未署整页更新日；履历列2026-01起实习 | 本科、博士在读、两位导师、访问及实习、DexHand项目合作；核验2026-12-30 |
+| [S206 UMD 官方博士开题公告](https://talks.cs.umd.edu/talks/4686) | 2026-08-31（报告日期） | 博士候选人及两位导师、接触与力度研究；核验2026-12-30 |
+| [S207 WUJI 60Hz 技术报告 v1](https://arxiv.org/html/2612.42549v1) | 2026-12-26（UTC） | WUJI署名、三相机推理、控制时钟及真机抛接；核验2026-12-30 |
+| [S208 DexHarness arXiv v1 摘要](https://arxiv.org/abs/2612.42300) | 2026-12-25（UTC） | 三位作者、两阶段工具及技能学习、DexBench对照；核验2026-12-30 |
+| [S209 RUA-RSI arXiv v1 摘要](https://arxiv.org/abs/2612.43061) | 2026-12-26（UTC） | 八位作者、仿真预演和640场景对照；核验2026-12-30 |
+| [S210 η₀-RL arXiv v1 摘要](https://arxiv.org/abs/2612.45317) | 2026-12-28（UTC） | OpenETA Team集体署名、纯仿真RLVR及多模拟器结果；核验2026-12-30 |
