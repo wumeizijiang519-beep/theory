@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 65,
-    "verified_relations": 330,
+    "core_profiles": 67,
+    "verified_relations": 344,
     "pending_items": 5,
-    "works": 88,
-    "source_references": 210,
-    "history_scope": "截至2026-12-30，三项上游各有当日新完成结果，各12000字符截断；只入库选取的一手核验线索；未返回及未入库部分、12月24–25独立结果与基线前历史待回填。"
+    "works": 90,
+    "source_references": 215,
+    "history_scope": "截至2026-12-31，三项上游均有当日新完成结果，各内容截断；仅选取经一手核验线索，未返回、未入库部分、12月24–25独立结果与基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -210,7 +210,8 @@
         "S18",
         "S37",
         "S186",
-        "S187"
+        "S187",
+        "S212"
       ]
     },
     {
@@ -478,7 +479,9 @@
       "sources": [
         "S37",
         "S186",
-        "S187"
+        "S187",
+        "S212",
+        "S211"
       ]
     },
     {
@@ -493,7 +496,8 @@
       "sources": [
         "S37",
         "S186",
-        "S187"
+        "S187",
+        "S212"
       ]
     },
     {
@@ -4252,6 +4256,149 @@
       ],
       "profile_level": "relationship_anchor",
       "identity_scope": "限于所引一手来源与具体关系"
+    },
+    {
+      "id": "person:nadun-ranawaka-arachchige",
+      "type": "person",
+      "name": "Nadun Ranawaka Arachchige",
+      "aliases": [
+        "Nadun Ranawaka Arachchige"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://nadunranawaka1.github.io/",
+      "sources": [
+        "S211"
+      ]
+    },
+    {
+      "id": "person:yuvan-sharma",
+      "type": "person",
+      "name": "Yuvan Sharma",
+      "aliases": [
+        "Yuvan Sharma"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://yuvansharma.github.io/",
+      "sources": [
+        "S212"
+      ]
+    },
+    {
+      "id": "person:danfei-xu",
+      "type": "person",
+      "name": "Danfei Xu",
+      "aliases": [
+        "Danfei Xu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S211"
+      ]
+    },
+    {
+      "id": "person:trevor-darrell",
+      "type": "person",
+      "name": "Trevor Darrell",
+      "aliases": [
+        "Trevor Darrell"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S212"
+      ]
+    },
+    {
+      "id": "organization:georgia-tech",
+      "type": "organization",
+      "name": "Georgia Tech",
+      "aliases": [
+        "Georgia Tech"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S211"
+      ]
+    },
+    {
+      "id": "organization:georgia-tech-rl2",
+      "type": "organization",
+      "name": "Robot Learning and Reasoning Lab (RL2)",
+      "aliases": [
+        "Robot Learning and Reasoning Lab (RL2)"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S211"
+      ]
+    },
+    {
+      "id": "organization:georgia-tech-research-institute",
+      "type": "organization",
+      "name": "Georgia Tech Research Institute",
+      "aliases": [
+        "Georgia Tech Research Institute"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S211"
+      ]
+    },
+    {
+      "id": "organization:uc-berkeley",
+      "type": "organization",
+      "name": "UC Berkeley",
+      "aliases": [
+        "UC Berkeley"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S212"
+      ]
+    },
+    {
+      "id": "organization:caltech",
+      "type": "organization",
+      "name": "Caltech",
+      "aliases": [
+        "Caltech"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S212"
+      ]
+    },
+    {
+      "id": "organization:berkeley-bair",
+      "type": "organization",
+      "name": "BAIR",
+      "aliases": [
+        "BAIR"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S212"
+      ]
+    },
+    {
+      "id": "organization:xiaomi-robotics",
+      "type": "organization",
+      "name": "Xiaomi Robotics",
+      "aliases": [
+        "Xiaomi Robotics"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S213"
+      ]
     }
   ],
   "profiles": [
@@ -5543,6 +5690,42 @@
       ],
       "checked_at": "2026-12-30",
       "first_seen": "2026-12-30",
+      "profile_status": "core"
+    },
+    {
+      "id": "nadun-ranawaka-arachchige",
+      "name": "Nadun Ranawaka Arachchige",
+      "aliases": [
+        "Nadun Ranawaka Arachchige"
+      ],
+      "group": "机器人学习",
+      "home": "https://nadunranawaka1.github.io/",
+      "education": "Georgia Tech计算机科学本科及硕士；本人2024-05宣布开始博士，现为博士在读，导师Danfei Xu。",
+      "academic": "Robot Learning and Reasoning Lab（RL2）；研究工业机器人学习的精度、吞吐量和安全（路线归纳）。",
+      "industry": "曾在Georgia Tech Research Institute从事应用机器人及农业自动化相关研究；2025-09宣布GEAR实习、2026-05宣布返回NVIDIA，本人现列NVIDIA GEAR研究实习生。具体每段结束日未公开。",
+      "sources": [
+        "S211"
+      ],
+      "checked_at": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "profile_status": "core"
+    },
+    {
+      "id": "yuvan-sharma",
+      "name": "Yuvan Sharma",
+      "aliases": [
+        "Yuvan Sharma"
+      ],
+      "group": "机器人学习",
+      "home": "https://yuvansharma.github.io/",
+      "education": "UC Berkeley计算机科学及天体物理本科；本科阶段BAIR科研由Trevor Darrell指导；现为Caltech计算与数学科学博士在读，正式博士导师未公开于所引主页。",
+      "academic": "从大规模人体数据学习灵巧操作，结合接触动力学与触觉（路线归纳）。",
+      "industry": "本人现列NVIDIA GEAR研究实习生，与Jim Fan和Yuke Zhu开展研究；不认定为正式学位指导或正式员工。具体实习起止未公开。",
+      "sources": [
+        "S212"
+      ],
+      "checked_at": "2026-12-31",
+      "first_seen": "2026-12-31",
       "profile_status": "core"
     }
   ],
@@ -10557,6 +10740,216 @@
       "last_verified": "2026-12-30",
       "subject_id": "person:botao-he",
       "object_id": "person:ji-zhang-cmu"
+    },
+    {
+      "key": "Nadun Ranawaka Arachchige|本科毕业|Georgia Tech|计算机科学；年份未公开",
+      "subject": "Nadun Ranawaka Arachchige",
+      "relation": "本科毕业",
+      "object": "Georgia Tech",
+      "period": "计算机科学；年份未公开",
+      "status": "verified",
+      "sources": [
+        "S211"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:nadun-ranawaka-arachchige",
+      "object_id": "organization:georgia-tech"
+    },
+    {
+      "key": "Nadun Ranawaka Arachchige|硕士毕业|Georgia Tech|计算机科学；年份未公开",
+      "subject": "Nadun Ranawaka Arachchige",
+      "relation": "硕士毕业",
+      "object": "Georgia Tech",
+      "period": "计算机科学；年份未公开",
+      "status": "verified",
+      "sources": [
+        "S211"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:nadun-ranawaka-arachchige",
+      "object_id": "organization:georgia-tech"
+    },
+    {
+      "key": "Nadun Ranawaka Arachchige|博士在读|Georgia Tech|2024-05宣布开始；非博士毕业",
+      "subject": "Nadun Ranawaka Arachchige",
+      "relation": "博士在读",
+      "object": "Georgia Tech",
+      "period": "2024-05宣布开始；非博士毕业",
+      "status": "verified",
+      "sources": [
+        "S211"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:nadun-ranawaka-arachchige",
+      "object_id": "organization:georgia-tech"
+    },
+    {
+      "key": "Danfei Xu|博士指导|Nadun Ranawaka Arachchige|2024起博士阶段；本人现列",
+      "subject": "Danfei Xu",
+      "relation": "博士指导",
+      "object": "Nadun Ranawaka Arachchige",
+      "period": "2024起博士阶段；本人现列",
+      "status": "verified",
+      "sources": [
+        "S211"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:danfei-xu",
+      "object_id": "person:nadun-ranawaka-arachchige"
+    },
+    {
+      "key": "Nadun Ranawaka Arachchige|实验室成员|Robot Learning and Reasoning Lab (RL2)|博士阶段；本人现列",
+      "subject": "Nadun Ranawaka Arachchige",
+      "relation": "实验室成员",
+      "object": "Robot Learning and Reasoning Lab (RL2)",
+      "period": "博士阶段；本人现列",
+      "status": "verified",
+      "sources": [
+        "S211"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:nadun-ranawaka-arachchige",
+      "object_id": "organization:georgia-tech-rl2"
+    },
+    {
+      "key": "Nadun Ranawaka Arachchige|历史研究经历|Georgia Tech Research Institute|博士前历史经历；起止未公开",
+      "subject": "Nadun Ranawaka Arachchige",
+      "relation": "历史研究经历",
+      "object": "Georgia Tech Research Institute",
+      "period": "博士前历史经历；起止未公开",
+      "status": "verified",
+      "sources": [
+        "S211"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:nadun-ranawaka-arachchige",
+      "object_id": "organization:georgia-tech-research-institute"
+    },
+    {
+      "key": "Nadun Ranawaka Arachchige|研究实习|NVIDIA GEAR|2025-09宣布实习；2026-05宣布返回；本人现列，非正式员工",
+      "subject": "Nadun Ranawaka Arachchige",
+      "relation": "研究实习",
+      "object": "NVIDIA GEAR",
+      "period": "2025-09宣布实习；2026-05宣布返回；本人现列，非正式员工",
+      "status": "verified",
+      "sources": [
+        "S211"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:nadun-ranawaka-arachchige",
+      "object_id": "organization:nvidia-gear"
+    },
+    {
+      "key": "Yuvan Sharma|本科毕业|UC Berkeley|计算机科学与天体物理；年份未公开",
+      "subject": "Yuvan Sharma",
+      "relation": "本科毕业",
+      "object": "UC Berkeley",
+      "period": "计算机科学与天体物理；年份未公开",
+      "status": "verified",
+      "sources": [
+        "S212"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:yuvan-sharma",
+      "object_id": "organization:uc-berkeley"
+    },
+    {
+      "key": "Yuvan Sharma|博士在读|Caltech|计算与数学科学；起始日未公开；非博士毕业",
+      "subject": "Yuvan Sharma",
+      "relation": "博士在读",
+      "object": "Caltech",
+      "period": "计算与数学科学；起始日未公开；非博士毕业",
+      "status": "verified",
+      "sources": [
+        "S212"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:yuvan-sharma",
+      "object_id": "organization:caltech"
+    },
+    {
+      "key": "Trevor Darrell|本科科研指导|Yuvan Sharma|UC Berkeley本科阶段BAIR研究；非博士导师",
+      "subject": "Trevor Darrell",
+      "relation": "本科科研指导",
+      "object": "Yuvan Sharma",
+      "period": "UC Berkeley本科阶段BAIR研究；非博士导师",
+      "status": "verified",
+      "sources": [
+        "S212"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:trevor-darrell",
+      "object_id": "person:yuvan-sharma"
+    },
+    {
+      "key": "Yuvan Sharma|历史科研经历|BAIR|UC Berkeley本科阶段",
+      "subject": "Yuvan Sharma",
+      "relation": "历史科研经历",
+      "object": "BAIR",
+      "period": "UC Berkeley本科阶段",
+      "status": "verified",
+      "sources": [
+        "S212"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:yuvan-sharma",
+      "object_id": "organization:berkeley-bair"
+    },
+    {
+      "key": "Yuvan Sharma|研究实习|NVIDIA GEAR|本人现列；起止未公开；非正式员工",
+      "subject": "Yuvan Sharma",
+      "relation": "研究实习",
+      "object": "NVIDIA GEAR",
+      "period": "本人现列；起止未公开；非正式员工",
+      "status": "verified",
+      "sources": [
+        "S212"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:yuvan-sharma",
+      "object_id": "organization:nvidia-gear"
+    },
+    {
+      "key": "Yuvan Sharma|研究合作|Jim Fan|NVIDIA GEAR实习阶段；非学位指导",
+      "subject": "Yuvan Sharma",
+      "relation": "研究合作",
+      "object": "Jim Fan",
+      "period": "NVIDIA GEAR实习阶段；非学位指导",
+      "status": "verified",
+      "sources": [
+        "S212"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:yuvan-sharma",
+      "object_id": "person:jim-fan"
+    },
+    {
+      "key": "Yuvan Sharma|研究合作|Yuke Zhu|NVIDIA GEAR实习阶段；非学位指导",
+      "subject": "Yuvan Sharma",
+      "relation": "研究合作",
+      "object": "Yuke Zhu",
+      "period": "NVIDIA GEAR实习阶段；非学位指导",
+      "status": "verified",
+      "sources": [
+        "S212"
+      ],
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "subject_id": "person:yuvan-sharma",
+      "object_id": "person:yuke-zhu"
     }
   ],
   "pending": [
@@ -12751,6 +13144,55 @@
       "affiliation_scope": "OpenETA Team集体署名；与已收录ETA0不同arXiv ID及RL报告，不将团队署名推定师承。",
       "first_seen": "2026-12-30",
       "last_verified": "2026-12-30"
+    },
+    {
+      "id": "report:robotics.xiaomi.com/xiaomi-robotics-2",
+      "title": "Xiaomi-Robotics-2: A Generalist Robot Foundation Model for the Real World",
+      "authors_focus": [
+        "Xiaomi Robotics"
+      ],
+      "summary": "异步预编码历史观测及动作并复用KV Cache，降低实时闭环推理关键路径；多源数据统一训练。",
+      "protocol": "官方六项复杂操作对照：同等微调数据（平均每项不足2小时）下平均成功率超过Xiaomi-Robotics-1及π0.5的两倍；工厂两台机器人连续20小时共折叠3294箱。企业自报，独立复现及长期成本未核实；权重与API为计划开放。",
+      "sources": [
+        "S213"
+      ],
+      "first_published": "2026-12-30",
+      "kind": "recent",
+      "venue": "企业官方技术介绍",
+      "affiliation_scope": "Xiaomi Robotics集体署名，不据此确定具名项目负责人。",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "arxiv:2612.46283",
+      "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+      "authors_focus": [
+        "Kangjie Chen",
+        "Xiangyu Li",
+        "Boyi Sun",
+        "Wenxuan Zeng",
+        "Choo Sin Wai",
+        "Dake Zhong",
+        "Puyi Wang",
+        "Jinlong Wang",
+        "Dongbin Zhang",
+        "Yu Zhang",
+        "Xianming Liu",
+        "Boyang Wang"
+      ],
+      "summary": "保存成功程序，按接触几何对齐复用技能，局部修复失败才调用语言模型。",
+      "protocol": "原始摘要：固定技能库六组仿真，相比Fast-RUA*成功率82.6%→95.9%（+13.3个百分点），共享成功样本壁钟耗时汇总加速8.44倍；在线构建库（含首次访问）3.70倍加速，95.8%→95.1%。作者仓库已列代码及评估记录，尚未独立复现。",
+      "sources": [
+        "S214",
+        "S215"
+      ],
+      "first_published": "2026-12-29",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "按原始作者署名；机构与具体贡献未进一步核验，不推断师承。",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31"
     }
   ],
   "sources": [
@@ -14643,6 +15085,51 @@
       "evidence": "OpenETA Team集体署名、纯仿真RLVR及多模拟器结果",
       "checked_at": "2026-12-30",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S211",
+      "title": "Nadun Ranawaka Arachchige 本人主页",
+      "url": "https://nadunranawaka1.github.io/",
+      "published": "未署整页更新日；动态列2024-05、2025-09、2026-05",
+      "evidence": "Georgia Tech本硕与博士在读、Danfei Xu导师、RL2及NVIDIA GEAR科研实习",
+      "checked_at": "2026-12-31",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S212",
+      "title": "Yuvan Sharma 本人主页",
+      "url": "https://yuvansharma.github.io/",
+      "published": "未署整页更新日",
+      "evidence": "UC Berkeley本科、Trevor Darrell本科科研指导、Caltech博士在读、GEAR科研实习及具名合作",
+      "checked_at": "2026-12-31",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S213",
+      "title": "Xiaomi-Robotics-2 官方技术介绍",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "published": "2026-12-30",
+      "evidence": "小米机器人集体署名、异步Prefill、六项任务对照、工厂20小时和3294箱",
+      "checked_at": "2026-12-31",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S214",
+      "title": "Instant-RUA arXiv v1 摘要",
+      "url": "https://arxiv.org/abs/2612.46283",
+      "published": "2026-12-29（UTC）",
+      "evidence": "十二位作者、技能库复用、六组仿真与LIBERO评估",
+      "checked_at": "2026-12-31",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S215",
+      "title": "Instant-RUA 作者代码仓库",
+      "url": "https://github.com/chenkangjie1123/Instant-RUA",
+      "published": "2026-12-29（项目公告）；2026-12-30（arXiv公告）",
+      "evidence": "作者仓库已发布控制器和评估记录；不等于独立复现",
+      "checked_at": "2026-12-31",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -14911,6 +15398,16 @@
       "new_works": 4,
       "new_sources": 6,
       "description": "历史补录Botao He及UMD两位博士共同导师、FAST Lab访问指导和Amazon FAR研究实习；Chenhao Li已入库，不重复。新增WUJI 60Hz、DexHarness、RUA-RSI及η₀-RL四项12月25–28日预印本；校正输入覆盖表的滞后日期。 截至2026-12-30，三项上游各有当日新完成结果，各12000字符截断；只入库选取的一手核验线索；未返回及未入库部分、12月24–25独立结果与基线前历史待回填。"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 14,
+      "new_pending_items": 0,
+      "new_works": 2,
+      "new_sources": 5,
+      "description": "历史补录Nadun Ranawaka Arachchige与Yuvan Sharma，区分博士指导、本科科研指导及GEAR研究合作；新增Xiaomi-Robotics-2与Instant-RUA（12月29–30日首次发布/提交）；已入库SuperSONIC和Lars Ankile不重复收录。 截至2026-12-31，三项上游均有当日新完成结果，各内容截断；仅选取经一手核验线索，未返回、未入库部分、12月24–25独立结果与基线前历史待回填。"
     }
   ]
 }

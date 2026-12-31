@@ -2,9 +2,17 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **65份核心人物档案、330条已证实关系、5项待核实记录、88项研究成果索引**。其中18项为历史代表成果或补录，70项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入65份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **67份核心人物档案、344条已证实关系、5项待核实记录、90项研究成果索引**。其中18项为历史代表成果或补录，72项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入67份完整人物档案。
 
 # 最近更新
+
+**2026年12月31日 增量核验**
+
+- 历史补录Nadun Ranawaka Arachchige与Yuvan Sharma，区分博士指导、本科科研指导及GEAR研究合作；新增Xiaomi-Robotics-2与Instant-RUA（12月29–30日首次发布/提交）；已入库SuperSONIC和Lars Ankile不重复收录。
+
+- 新增2份核心档案、14条已证实关系、2项成果及5份来源；原5项待核实不变。
+
+- 截至2026-12-31，三项上游均有当日新完成结果，各内容截断；仅选取经一手核验线索，未返回、未入库部分、12月24–25独立结果与基线前历史待回填。
 
 **2026年12月30日 增量核验**
 
@@ -177,9 +185,9 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2026-12-30，截断部分 | Botao He；Chenhao Li去重 |
-| 具身智能核心实验室每日介绍 | 2026-12-30，截断部分 | WUJI 60Hz、η₀-RL |
-| 国内外具身智能行业情报汇总 | 2026-12-30，截断部分 | WUJI 60Hz交叉去重、DexHarness、RUA-RSI |
+| 具身智能领域人物工作经历介绍 | 2026-12-31，截断部分 | Nadun、Yuvan；Lars Ankile去重 |
+| 具身智能核心实验室每日介绍 | 2026-12-31，截断部分 | Xiaomi-Robotics-2；SuperSONIC去重 |
+| 国内外具身智能行业情报汇总 | 2026-12-31，截断部分 | Xiaomi-Robotics-2交叉去重、Instant-RUA |
 
 **历史覆盖范围：** 截至2026-12-30，三项上游各有当日新完成结果，各12000字符截断；只入库选取的一手核验线索；未返回及未入库部分、12月24–25独立结果与基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
@@ -222,6 +230,8 @@
 | Bo Ai | NUS计算机本科、统计学第二专业，本科David Hsu指导；2024秋进入UCSD博士阶段，Hao Su与Henrik I. Christensen指导；2026-03-15宣布转往Stanford，现Stanford计算机博士一年级，Chelsea Finn指导；未取得博士学位。 | 跨本体迁移与机器人世界模型（研究路线归纳）；CORES共同作者。 | 2025-09-16宣布当年秋季赴Physical Intelligence实习；个人主页自报领导跨本体迁移研究，具体实习结束时间未署。 | [S192](https://albertboai.com/) [S193](https://albertboai.com/news/) [S196](https://arxiv.org/abs/2612.31577) |
 | 陈钱中 Qianzhong Chen | 2023浙江大学及UIUC机械工程本科双学位；2025获Stanford机械工程硕士；2025起Stanford航空航天工程博士在读，导师Mac Schwager。 | Stanford Multi-Robot Systems Lab（官方档案）；VLA、奖励模型、世界模型与RL（研究路线归纳）。本人列WEVO、SARM及SARM2。 | 本人2026-06动态称开始在Amazon Fauna任Applied Scientist Intern；履历标2026夏季实习，非正式员工、未确认与Amazon FAR同一团队。 | [S199](https://msl.stanford.edu/people/qianzhong) [S200](https://qianzhong-chen.github.io/) |
 | Botao He | 南京工程学院机器人工程本科2018-09至2022-07；2022-08起UMD计算机博士在读，Yiannis Aloimonos与Cornelia Fermüller共同指导；2026-08-31官方博士开题公告确认博士候选人。 | UMD Perception and Robotics Group；接触丰富的世界模型、力感知、灵巧操作（研究路线归纳）；2020-02至2022-08浙大FAST Lab访问学生，由Fei Gao指导；2023–2025与CMU Ji Zhang研究合作。 | 2025-05至08 Honda Research Institute USA科研实习；本人现列2026-01起Amazon FAR科研实习，DexHand团队由Jitendra Malik领导；非正式员工。 | [S205](https://botao.me/) [S206](https://talks.cs.umd.edu/talks/4686) |
+| Nadun Ranawaka Arachchige | Georgia Tech计算机科学本科及硕士；本人2024-05宣布开始博士，现为博士在读，导师Danfei Xu。 | Robot Learning and Reasoning Lab（RL2）；研究工业机器人学习的精度、吞吐量和安全（路线归纳）。 | 曾在Georgia Tech Research Institute从事应用机器人及农业自动化相关研究；2025-09宣布GEAR实习、2026-05宣布返回NVIDIA，本人现列NVIDIA GEAR研究实习生。具体每段结束日未公开。 | [S211](https://nadunranawaka1.github.io/) |
+| Yuvan Sharma | UC Berkeley计算机科学及天体物理本科；本科阶段BAIR科研由Trevor Darrell指导；现为Caltech计算与数学科学博士在读，正式博士导师未公开于所引主页。 | 从大规模人体数据学习灵巧操作，结合接触动力学与触觉（路线归纳）。 | 本人现列NVIDIA GEAR研究实习生，与Jim Fan和Yuke Zhu开展研究；不认定为正式学位指导或正式员工。具体实习起止未公开。 | [S212](https://yuvansharma.github.io/) |
 
 ## 视觉与操作
 
@@ -742,6 +752,20 @@ graph TD
 
 两位博士导师由UMD官方开题公告及本人主页支持；Fei Gao为访问研究指导而非学位导师。
 
+## Georgia Tech—Caltech—GEAR：工业学习与触觉操作
+
+```mermaid
+graph TD
+  DX[Danfei Xu] -->|博士指导| N[Nadun Ranawaka Arachchige]
+  TD[Trevor Darrell] -->|本科科研指导| Y[Yuvan Sharma]
+  N -->|博士在读| GT[Georgia Tech]
+  Y -->|博士在读| C[Caltech]
+  N -->|研究实习| G[NVIDIA GEAR]
+  Y -->|研究实习| G
+```
+
+图示仅为已证实的部分关系；两人共享实习机构不代表直接合作。Yuvan的正式博士导师未核实。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -782,6 +806,7 @@ graph TD
 | 跨本体规模化、物理验证与集群RL（分析） | Stanford/UCSD/PI研究路径、GroundedRUA论文团队及Figure | 三条路线分别针对异构本体泛化、执行时可靠性与真机经验规模化；不能据此推断共属团队或师承。 [S192](https://albertboai.com/) [S196](https://arxiv.org/abs/2612.31577) [S197](https://arxiv.org/abs/2612.41331) [S198](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) |
 | 自动化所—智源—星源智与高校—企业实习（分析） | Jiawei He、Haoyun Tang | 学术成果转化与后训练人才培养的不同职业路径，非两人有直接合作关系。 [S194](https://haoyunt.github.io/) [S195](https://jiaweihe.com/index.html) |
 | 接触力感知与灵巧操作（分析） | UMD Perception and Robotics Group—Amazon FAR：Botao He | 以力觉与接触表征连接人类示范、世界模型及机器人操作；企业实习不等于学位师承。 |
+| 工业机器人学习与触觉灵巧操作（分析） | Georgia Tech RL2—NVIDIA GEAR；UC Berkeley—Caltech—GEAR | Nadun偏向工业应用与吞吐、安全，Yuvan偏向人体数据、接触与触觉；共享实习机构不等于两人合作或师承。 |
 
 # 研究成果索引
 
@@ -859,6 +884,8 @@ graph TD
 | DexHarness: Harness Learning for Dexterous Manipulation；2026-12-25；预印本 | Dongjae Jeon、Hyunseung Kim、Kangwook Lee。三位作者为论文署名；不推定师承或企业任职。 | 固定模型权重，通过执行日志学习通用控制工具及任务技能库。原始摘要：15项DexBench任务平均成功率44.7%→76.3%（+31.6个百分点）；全文评测协议未复核。 | [S208](https://arxiv.org/abs/2612.42300) |
 | RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves；2026-12-26；预印本 | Yunbei Zhang、Janet Wang、Yue Yang、Peilin Meng、Yunhao Luo、Jihun Hamm、Nuno Vasconcelos、Yijiang Li。八位作者为论文署名；不推定师承或机构任职。 | 先构建物理仿真并预演，将失败修正写入可复用的执行工具与技能。原始摘要：640个LIBERO衍生保留场景，单次程序63.3%、实时交互67.8%、预演79.7%、复用经验83.6%；Franka 10/10对照5/10及0/10；样本有限，全文协议未复核。 | [S209](https://arxiv.org/abs/2612.43061) |
 | η₀-RL Towards General Embodied Intelligence；2026-12-28；预印本 | OpenETA Team。OpenETA Team集体署名；与已收录ETA0不同arXiv ID及RL报告，不将团队署名推定师承。 | 以Qwen3.8-27B为基础，无人工示教，纯仿真可验证奖励强化学习训练RUA。原始摘要：多模拟器成功率11.2%→79.3%（+68.1个百分点），报告零样本真机迁移；完整评测协议与具名贡献分工未复核。 | [S210](https://arxiv.org/abs/2612.45317) |
+| Xiaomi-Robotics-2: A Generalist Robot Foundation Model for the Real World；2026-12-30；企业官方技术介绍 | Xiaomi Robotics。Xiaomi Robotics集体署名，不据此确定具名项目负责人。 | 异步预编码历史观测及动作并复用KV Cache，降低实时闭环推理关键路径；多源数据统一训练。官方六项复杂操作对照：同等微调数据（平均每项不足2小时）下平均成功率超过Xiaomi-Robotics-1及π0.5的两倍；工厂两台机器人连续20小时共折叠3294箱。企业自报，独立复现及长期成本未核实；权重与API为计划开放。 | [S213](https://robotics.xiaomi.com/xiaomi-robotics-2.html) |
+| Instant-RUA: Less Reasoning through Skill and Program Reuse；2026-12-29；arXiv预印本 | Kangjie Chen、Xiangyu Li、Boyi Sun、Wenxuan Zeng、Choo Sin Wai、Dake Zhong、Puyi Wang、Jinlong Wang、Dongbin Zhang、Yu Zhang、Xianming Liu、Boyang Wang。按原始作者署名；机构与具体贡献未进一步核验，不推断师承。 | 保存成功程序，按接触几何对齐复用技能，局部修复失败才调用语言模型。原始摘要：固定技能库六组仿真，相比Fast-RUA*成功率82.6%→95.9%（+13.3个百分点），共享成功样本壁钟耗时汇总加速8.44倍；在线构建库（含首次访问）3.70倍加速，95.8%→95.1%。作者仓库已列代码及评估记录，尚未独立复现。 | [S214](https://arxiv.org/abs/2612.46283) [S215](https://github.com/chenkangjie1123/Instant-RUA) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -887,7 +914,7 @@ graph TD
 
 # 关系证据明细
 
-以下330条为截至2026年12月30日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下344条为截至2026年12月31日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -1042,6 +1069,13 @@ graph TD
 | Yiannis Aloimonos | 博士共同指导 | Botao He | 2022-08起博士阶段；2026-08-31官方确认 | [S205](https://botao.me/) [S206](https://talks.cs.umd.edu/talks/4686) |
 | Cornelia Fermüller | 博士共同指导 | Botao He | 2022-08起博士阶段；2026-08-31官方确认 | [S205](https://botao.me/) [S206](https://talks.cs.umd.edu/talks/4686) |
 | Fei Gao | 访问研究指导 | Botao He | 2020-02至2022-08；FAST Lab，非学位指导 | [S205](https://botao.me/) |
+| Nadun Ranawaka Arachchige | 本科毕业 | Georgia Tech | 计算机科学；年份未公开 | [S211](https://nadunranawaka1.github.io/) |
+| Nadun Ranawaka Arachchige | 硕士毕业 | Georgia Tech | 计算机科学；年份未公开 | [S211](https://nadunranawaka1.github.io/) |
+| Nadun Ranawaka Arachchige | 博士在读 | Georgia Tech | 2024-05宣布开始；非博士毕业 | [S211](https://nadunranawaka1.github.io/) |
+| Danfei Xu | 博士指导 | Nadun Ranawaka Arachchige | 2024起博士阶段；本人现列 | [S211](https://nadunranawaka1.github.io/) |
+| Yuvan Sharma | 本科毕业 | UC Berkeley | 计算机科学与天体物理；年份未公开 | [S212](https://yuvansharma.github.io/) |
+| Yuvan Sharma | 博士在读 | Caltech | 计算与数学科学；起始日未公开；非博士毕业 | [S212](https://yuvansharma.github.io/) |
+| Trevor Darrell | 本科科研指导 | Yuvan Sharma | UC Berkeley本科阶段BAIR研究；非博士导师 | [S212](https://yuvansharma.github.io/) |
 
 ## 学术机构、企业任职与创业
 
@@ -1144,6 +1178,11 @@ graph TD
 | Botao He | 研究实习 | Amazon FAR | 2026-01起；本人现列；非正式员工 | [S205](https://botao.me/) |
 | Botao He | 历史研究实习 | Honda Research Institute USA | 2025-05至08 | [S205](https://botao.me/) |
 | Botao He | 访问学生 | 浙江大学 FAST Lab | 2020-02至2022-08 | [S205](https://botao.me/) |
+| Nadun Ranawaka Arachchige | 实验室成员 | Robot Learning and Reasoning Lab (RL2) | 博士阶段；本人现列 | [S211](https://nadunranawaka1.github.io/) |
+| Nadun Ranawaka Arachchige | 历史研究经历 | Georgia Tech Research Institute | 博士前历史经历；起止未公开 | [S211](https://nadunranawaka1.github.io/) |
+| Nadun Ranawaka Arachchige | 研究实习 | NVIDIA GEAR | 2025-09宣布实习；2026-05宣布返回；本人现列，非正式员工 | [S211](https://nadunranawaka1.github.io/) |
+| Yuvan Sharma | 历史科研经历 | BAIR | UC Berkeley本科阶段 | [S212](https://yuvansharma.github.io/) |
+| Yuvan Sharma | 研究实习 | NVIDIA GEAR | 本人现列；起止未公开；非正式员工 | [S212](https://yuvansharma.github.io/) |
 
 ## 论文合作与项目角色
 
@@ -1233,6 +1272,8 @@ graph TD
 | Bo Ai | 共同作者 | Chelsea Finn | Scaling Embodiments for Robot Manipulation；arXiv:2612.31577 | [S196](https://arxiv.org/abs/2612.31577) |
 | Bo Ai | 共同作者 | Shresth Grover | Scaling Embodiments for Robot Manipulation；arXiv:2612.31577；作者主页标等贡献 | [S192](https://albertboai.com/) [S196](https://arxiv.org/abs/2612.31577) |
 | Botao He | 研究合作 | Ji Zhang | 2023–2025；CMU交互导航及自主系统 | [S205](https://botao.me/) |
+| Yuvan Sharma | 研究合作 | Jim Fan | NVIDIA GEAR实习阶段；非学位指导 | [S212](https://yuvansharma.github.io/) |
+| Yuvan Sharma | 研究合作 | Yuke Zhu | NVIDIA GEAR实习阶段；非学位指导 | [S212](https://yuvansharma.github.io/) |
 
 # 待核实关系与字段
 
@@ -1263,7 +1304,7 @@ graph TD
 
 # 来源索引
 
-S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。 S120–S129核验日期为2026年12月15日。 S149–S155核验日期为2026年12月19日。 S156–S160核验于2026-12-20；S160补证既有Max博士指导。 S161–S168核验于2026-12-21。 S174–S179核验于2026-12-23。 S180–S185核验于2026-12-26。 S186–S191核验于2026-12-27；S192–S198核验于2026-12-28。 S199–S204核验于2026-12-29。 S205–S210核验于2026-12-30。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。 S120–S129核验日期为2026年12月15日。 S149–S155核验日期为2026年12月19日。 S156–S160核验于2026-12-20；S160补证既有Max博士指导。 S161–S168核验于2026-12-21。 S174–S179核验于2026-12-23。 S180–S185核验于2026-12-26。 S186–S191核验于2026-12-27；S192–S198核验于2026-12-28。 S199–S204核验于2026-12-29。 S205–S210核验于2026-12-30。 S211–S215核验于2026-12-31。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -1477,3 +1518,8 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S208 DexHarness arXiv v1 摘要](https://arxiv.org/abs/2612.42300) | 2026-12-25（UTC） | 三位作者、两阶段工具及技能学习、DexBench对照；核验2026-12-30 |
 | [S209 RUA-RSI arXiv v1 摘要](https://arxiv.org/abs/2612.43061) | 2026-12-26（UTC） | 八位作者、仿真预演和640场景对照；核验2026-12-30 |
 | [S210 η₀-RL arXiv v1 摘要](https://arxiv.org/abs/2612.45317) | 2026-12-28（UTC） | OpenETA Team集体署名、纯仿真RLVR及多模拟器结果；核验2026-12-30 |
+| [S211 Nadun Ranawaka Arachchige 本人主页](https://nadunranawaka1.github.io/) | 未署整页更新日；动态列2024-05、2025-09、2026-05 | Georgia Tech本硕与博士在读、Danfei Xu导师、RL2及NVIDIA GEAR科研实习；核验2026-12-31 |
+| [S212 Yuvan Sharma 本人主页](https://yuvansharma.github.io/) | 未署整页更新日 | UC Berkeley本科、Trevor Darrell本科科研指导、Caltech博士在读、GEAR科研实习及具名合作；核验2026-12-31 |
+| [S213 Xiaomi-Robotics-2 官方技术介绍](https://robotics.xiaomi.com/xiaomi-robotics-2.html) | 2026-12-30 | 小米机器人集体署名、异步Prefill、六项任务对照、工厂20小时和3294箱；核验2026-12-31 |
+| [S214 Instant-RUA arXiv v1 摘要](https://arxiv.org/abs/2612.46283) | 2026-12-29（UTC） | 十二位作者、技能库复用、六组仿真与LIBERO评估；核验2026-12-31 |
+| [S215 Instant-RUA 作者代码仓库](https://github.com/chenkangjie1123/Instant-RUA) | 2026-12-29（项目公告）；2026-12-30（arXiv公告） | 作者仓库已发布控制器和评估记录；不等于独立复现；核验2026-12-31 |
