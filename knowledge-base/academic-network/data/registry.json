@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 67,
-    "verified_relations": 344,
+    "core_profiles": 69,
+    "verified_relations": 358,
     "pending_items": 5,
-    "works": 90,
-    "source_references": 215,
-    "history_scope": "截至2026-12-31，三项上游均有当日新完成结果，各内容截断；仅选取经一手核验线索，未返回、未入库部分、12月24–25独立结果与基线前历史待回填。"
+    "works": 93,
+    "source_references": 222,
+    "history_scope": "截至2027-01-01，三项上游均有当日新完成结果，各12000字符截断；仅入库选取的经一手来源核验线索；未返回、未入库部分、12月24–25独立结果与基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -4399,6 +4399,137 @@
       "sources": [
         "S213"
       ]
+    },
+    {
+      "id": "person:carmelo-sferrazza",
+      "type": "person",
+      "name": "Carmelo (Carlo) Sferrazza",
+      "aliases": [
+        "Carmelo Sferrazza",
+        "Carlo Sferrazza"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://sferrazza.cc/",
+      "sources": [
+        "S216",
+        "S217",
+        "S218"
+      ]
+    },
+    {
+      "id": "person:ganlin-yang",
+      "type": "person",
+      "name": "杨甘霖 Ganlin Yang",
+      "aliases": [
+        "Ganlin Yang",
+        "杨甘霖"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://ganlin-yang.github.io/",
+      "sources": [
+        "S219"
+      ]
+    },
+    {
+      "id": "person:raffaello-dandrea",
+      "type": "person",
+      "name": "Raffaello D’Andrea",
+      "aliases": [
+        "Raffaello D’Andrea",
+        "Raffaello D'Andrea"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S216",
+        "S222"
+      ]
+    },
+    {
+      "id": "organization:eth-zurich",
+      "type": "organization",
+      "name": "ETH Zurich",
+      "aliases": [
+        "ETH Zurich"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S216",
+        "S217",
+        "S218",
+        "S222"
+      ]
+    },
+    {
+      "id": "person:dong-liu-ustc",
+      "type": "person",
+      "name": "刘东 Dong Liu",
+      "aliases": [
+        "刘东",
+        "Dong Liu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S219"
+      ]
+    },
+    {
+      "id": "person:jifeng-dai",
+      "type": "person",
+      "name": "戴继峰 Jifeng Dai",
+      "aliases": [
+        "戴继峰",
+        "Jifeng Dai"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S219"
+      ]
+    },
+    {
+      "id": "person:wengang-zhou",
+      "type": "person",
+      "name": "周文刚 Wengang Zhou",
+      "aliases": [
+        "周文刚",
+        "Wengang Zhou"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S219"
+      ]
+    },
+    {
+      "id": "organization:ustc",
+      "type": "organization",
+      "name": "中国科学技术大学",
+      "aliases": [
+        "中国科学技术大学",
+        "USTC",
+        "中科大"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S219"
+      ]
+    },
+    {
+      "id": "person:thomas-bi",
+      "type": "person",
+      "name": "Thomas Bi",
+      "aliases": [
+        "Thomas Bi"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手来源及具体关系",
+      "sources": [
+        "S222"
+      ]
     }
   ],
   "profiles": [
@@ -5726,6 +5857,46 @@
       ],
       "checked_at": "2026-12-31",
       "first_seen": "2026-12-31",
+      "profile_status": "core"
+    },
+    {
+      "id": "carmelo-sferrazza",
+      "name": "Carmelo (Carlo) Sferrazza",
+      "aliases": [
+        "Carmelo Sferrazza",
+        "Carlo Sferrazza"
+      ],
+      "group": "机器人学习",
+      "home": "https://sferrazza.cc/",
+      "education": "ETH Zurich博士2021，导师Raffaello D’Andrea；之后UC Berkeley博士后，与Pieter Abbeel开展研究合作（不作学位导师认定）。",
+      "academic": "全身移动操作、触觉、高维控制与机器人学习（路线归纳）。ETH于2026-09-24公告任命，CLS于2026-12-14明确2027年夏季计划到岗。",
+      "industry": "本人现列Amazon FAR Member of Technical Staff，领导全身操作研究；ETH公告在2026-09称Senior Applied Scientist，不推断职级等价或变更日。",
+      "sources": [
+        "S216",
+        "S217",
+        "S218"
+      ],
+      "checked_at": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "profile_status": "core"
+    },
+    {
+      "id": "ganlin-yang",
+      "name": "杨甘霖 Ganlin Yang",
+      "aliases": [
+        "Ganlin Yang",
+        "杨甘霖"
+      ],
+      "group": "国内团队",
+      "home": "https://ganlin-yang.github.io/",
+      "education": "中国科学技术大学电子工程与信息科学硕士阶段2022-09至2024-06，导师刘东；2024-09起博士在读，导师戴继峰、周文刚。仅核验原站检索可见教育栏。",
+      "academic": "三维重建、神经渲染到InternVL多模态模型及具身视觉表示（路线归纳）。",
+      "industry": "企业实习及起止未独立核实，暂不入关系表。",
+      "sources": [
+        "S219"
+      ],
+      "checked_at": "2027-01-01",
+      "first_seen": "2027-01-01",
       "profile_status": "core"
     }
   ],
@@ -10950,6 +11121,218 @@
       "last_verified": "2026-12-31",
       "subject_id": "person:yuvan-sharma",
       "object_id": "person:yuke-zhu"
+    },
+    {
+      "key": "Raffaello D’Andrea|博士指导|Carmelo (Carlo) Sferrazza|2021博士毕业",
+      "subject": "Raffaello D’Andrea",
+      "relation": "博士指导",
+      "object": "Carmelo (Carlo) Sferrazza",
+      "period": "2021博士毕业",
+      "status": "verified",
+      "sources": [
+        "S216"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:raffaello-dandrea",
+      "object_id": "person:carmelo-sferrazza"
+    },
+    {
+      "key": "Carmelo (Carlo) Sferrazza|博士学位|ETH Zurich|2021",
+      "subject": "Carmelo (Carlo) Sferrazza",
+      "relation": "博士学位",
+      "object": "ETH Zurich",
+      "period": "2021",
+      "status": "verified",
+      "sources": [
+        "S216"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:carmelo-sferrazza",
+      "object_id": "organization:eth-zurich"
+    },
+    {
+      "key": "Carmelo (Carlo) Sferrazza|博士后研究合作|Pieter Abbeel|博士毕业后、Amazon任职前；非学位指导",
+      "subject": "Carmelo (Carlo) Sferrazza",
+      "relation": "博士后研究合作",
+      "object": "Pieter Abbeel",
+      "period": "博士毕业后、Amazon任职前；非学位指导",
+      "status": "verified",
+      "sources": [
+        "S216"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:carmelo-sferrazza",
+      "object_id": "person:pieter-abbeel"
+    },
+    {
+      "key": "Carmelo (Carlo) Sferrazza|历史博士后|UC Berkeley|博士毕业后、Amazon任职前，具体起止未公开",
+      "subject": "Carmelo (Carlo) Sferrazza",
+      "relation": "历史博士后",
+      "object": "UC Berkeley",
+      "period": "博士毕业后、Amazon任职前，具体起止未公开",
+      "status": "verified",
+      "sources": [
+        "S216"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:carmelo-sferrazza",
+      "object_id": "organization:uc-berkeley"
+    },
+    {
+      "key": "Carmelo (Carlo) Sferrazza|研究任职及全身操作研究负责人|Amazon FAR|本人现列；2026-09-24 ETH公告确认当时为Senior Applied Scientist",
+      "subject": "Carmelo (Carlo) Sferrazza",
+      "relation": "研究任职及全身操作研究负责人",
+      "object": "Amazon FAR",
+      "period": "本人现列；2026-09-24 ETH公告确认当时为Senior Applied Scientist",
+      "status": "verified",
+      "sources": [
+        "S216",
+        "S217"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:carmelo-sferrazza",
+      "object_id": "organization:amazon-far"
+    },
+    {
+      "key": "Carmelo (Carlo) Sferrazza|已公告任命（尚未到岗）|ETH Zurich|2026-09-23至24任命；2027夏季计划到岗",
+      "subject": "Carmelo (Carlo) Sferrazza",
+      "relation": "已公告任命（尚未到岗）",
+      "object": "ETH Zurich",
+      "period": "2026-09-23至24任命；2027夏季计划到岗",
+      "status": "verified",
+      "sources": [
+        "S217",
+        "S218"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:carmelo-sferrazza",
+      "object_id": "organization:eth-zurich"
+    },
+    {
+      "key": "刘东 Dong Liu|硕士指导|杨甘霖 Ganlin Yang|2022-09至2024-06",
+      "subject": "刘东 Dong Liu",
+      "relation": "硕士指导",
+      "object": "杨甘霖 Ganlin Yang",
+      "period": "2022-09至2024-06",
+      "status": "verified",
+      "sources": [
+        "S219"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:dong-liu-ustc",
+      "object_id": "person:ganlin-yang"
+    },
+    {
+      "key": "戴继峰 Jifeng Dai|博士指导|杨甘霖 Ganlin Yang|2024-09起",
+      "subject": "戴继峰 Jifeng Dai",
+      "relation": "博士指导",
+      "object": "杨甘霖 Ganlin Yang",
+      "period": "2024-09起",
+      "status": "verified",
+      "sources": [
+        "S219"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:jifeng-dai",
+      "object_id": "person:ganlin-yang"
+    },
+    {
+      "key": "周文刚 Wengang Zhou|博士指导|杨甘霖 Ganlin Yang|2024-09起",
+      "subject": "周文刚 Wengang Zhou",
+      "relation": "博士指导",
+      "object": "杨甘霖 Ganlin Yang",
+      "period": "2024-09起",
+      "status": "verified",
+      "sources": [
+        "S219"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:wengang-zhou",
+      "object_id": "person:ganlin-yang"
+    },
+    {
+      "key": "杨甘霖 Ganlin Yang|硕士阶段|中国科学技术大学|2022-09至2024-06",
+      "subject": "杨甘霖 Ganlin Yang",
+      "relation": "硕士阶段",
+      "object": "中国科学技术大学",
+      "period": "2022-09至2024-06",
+      "status": "verified",
+      "sources": [
+        "S219"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:ganlin-yang",
+      "object_id": "organization:ustc"
+    },
+    {
+      "key": "杨甘霖 Ganlin Yang|博士在读|中国科学技术大学|2024-09起",
+      "subject": "杨甘霖 Ganlin Yang",
+      "relation": "博士在读",
+      "object": "中国科学技术大学",
+      "period": "2024-09起",
+      "status": "verified",
+      "sources": [
+        "S219"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:ganlin-yang",
+      "object_id": "organization:ustc"
+    },
+    {
+      "key": "Carmelo (Carlo) Sferrazza|共同作者|Raffaello D’Andrea|QMimic；arXiv:2612.49114",
+      "subject": "Carmelo (Carlo) Sferrazza",
+      "relation": "共同作者",
+      "object": "Raffaello D’Andrea",
+      "period": "QMimic；arXiv:2612.49114",
+      "status": "verified",
+      "sources": [
+        "S222"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:carmelo-sferrazza",
+      "object_id": "person:raffaello-dandrea"
+    },
+    {
+      "key": "Thomas Bi|共同作者|Carmelo (Carlo) Sferrazza|QMimic；arXiv:2612.49114",
+      "subject": "Thomas Bi",
+      "relation": "共同作者",
+      "object": "Carmelo (Carlo) Sferrazza",
+      "period": "QMimic；arXiv:2612.49114",
+      "status": "verified",
+      "sources": [
+        "S222"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:thomas-bi",
+      "object_id": "person:carmelo-sferrazza"
+    },
+    {
+      "key": "Thomas Bi|共同作者|Raffaello D’Andrea|QMimic；arXiv:2612.49114",
+      "subject": "Thomas Bi",
+      "relation": "共同作者",
+      "object": "Raffaello D’Andrea",
+      "period": "QMimic；arXiv:2612.49114",
+      "status": "verified",
+      "sources": [
+        "S222"
+      ],
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "subject_id": "person:thomas-bi",
+      "object_id": "person:raffaello-dandrea"
     }
   ],
   "pending": [
@@ -13193,6 +13576,93 @@
       "affiliation_scope": "按原始作者署名；机构与具体贡献未进一步核验，不推断师承。",
       "first_seen": "2026-12-31",
       "last_verified": "2026-12-31"
+    },
+    {
+      "id": "arxiv:2612.49157",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "authors_focus": [
+        "Xuchuan Chen",
+        "Zekun Qi",
+        "Yintianrun Zhang",
+        "Ruixi Yu",
+        "Dairu Liu",
+        "Luyang Niu",
+        "Yuxuan Wan",
+        "Weiheng Liu",
+        "Zekai Li",
+        "Chenghuai Lin",
+        "Yingsheng Zhang",
+        "Zhuo Cao",
+        "He Wang",
+        "Li Yi"
+      ],
+      "summary": "手腕脚踝位姿预测与全身跟踪解耦，A-RTC保留动作块预测时坐标系。",
+      "protocol": "Unitree G1四项任务每项20次真机试验：GR00T N1.7 72.5%、无第一视角预训练47.5%、本法82.5%；同微调设置；四任务串联10%/0%/40%。相同checkpoint闭环仿真普通异步切换P95 116mm→10.6mm。作者自报。",
+      "sources": [
+        "S220"
+      ],
+      "first_published": "2026-12-30",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "清华、北大、Galbot；按论文署名，不推断师承。",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "arxiv:2612.47935",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "authors_focus": [
+        "Weifeng Lin",
+        "Xuecheng Wu",
+        "Ruiqi Yan",
+        "Chaojun Ni",
+        "Haotian Hou",
+        "Ganlong Zhao",
+        "Yuning Zhang",
+        "Yufei Liu",
+        "Hao Li",
+        "Huangxuan Lin",
+        "Xuanyao Tian",
+        "Yitao Huang",
+        "Siyuan Huang",
+        "Jianbo Liu",
+        "Xiaogang Wang",
+        "Hongsheng Li"
+      ],
+      "summary": "ReflexWAM处理常规操作，慢速VLM处理失败与精密步骤；Advisor和Judge降低调用开销。",
+      "protocol": "RoboDojo五维仿真：Turbo 80.1%，移除慢策略29.8%；Flash 71.5%。相同S2下每回合估算API成本RoboProbe $26.10、HexaShell $5.02、Turbo $3.42、Flash $1.52。调用S2时仿真暂停，不等于真机全成本。",
+      "sources": [
+        "S221"
+      ],
+      "first_published": "2026-12-30",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "CUHK MMLab、上海交大、北大、ACE Inc.；前四位共同一作。",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "arxiv:2612.49114",
+      "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+      "authors_focus": [
+        "Thomas Bi",
+        "Carmelo Sferrazza",
+        "Raffaello D’Andrea"
+      ],
+      "summary": "扩大HE-FastSAC并简化动作采样，在物理仿真中进行无模型off-policy RL。",
+      "protocol": "BONES-SEED 129514参考动作、仿真Unitree G1，单RTX 5090训练10分钟达到零失败自测；MimicNow报告15分钟，XMimic约1分钟但硬件及协议不同，非等算力排名；无真机迁移结论。",
+      "sources": [
+        "S222"
+      ],
+      "first_published": "2026-12-30",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "ETH动态系统与控制研究所（Bi、D’Andrea）及Amazon FAR（Sferrazza）；不推断Bi学位导师。",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01"
     }
   ],
   "sources": [
@@ -15130,6 +15600,69 @@
       "evidence": "作者仓库已发布控制器和评估记录；不等于独立复现",
       "checked_at": "2026-12-31",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S216",
+      "title": "Carmelo Sferrazza 本人主页",
+      "url": "https://sferrazza.cc/",
+      "published": "未署总更新日；2026-09任命动态",
+      "evidence": "ETH博士2021、D’Andrea博士指导、Berkeley博士后与Abbeel研究合作、Amazon FAR全身操作研究",
+      "checked_at": "2027-01-01",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S217",
+      "title": "ETH 教授任命公告",
+      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/09/eight-professors-appointed.html",
+      "published": "2026-09-24",
+      "evidence": "9月23–24日董事会任命；公告时Amazon FAR高级应用科学家",
+      "checked_at": "2027-01-01",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S218",
+      "title": "Max Planck ETH CLS 新教师公告",
+      "url": "https://www.learning-systems.org/news/two-new-cls-faculty-members-on-the-eth-zurich-side",
+      "published": "2026-12-14",
+      "evidence": "2027年夏季计划到岗，非现任已到岗",
+      "checked_at": "2027-01-01",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S219",
+      "title": "杨甘霖 本人主页（检索可见教育栏）",
+      "url": "https://ganlin-yang.github.io/",
+      "published": "未署更新日",
+      "evidence": "中科大硕士2022-09至2024-06，刘东指导；2024-09起博士，戴继峰、周文刚指导；直开失败，仅使用原站检索可见教育栏",
+      "checked_at": "2027-01-01",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S220",
+      "title": "AnthroVLA arXiv v1 全文",
+      "url": "https://arxiv.org/html/2612.49157v1",
+      "published": "2026-12-30（UTC提交）",
+      "evidence": "14位作者、清华北大Galbot署名、表1真机任务、表2动作块衔接",
+      "checked_at": "2027-01-01",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S221",
+      "title": "Reflex-RUA arXiv v1 全文",
+      "url": "https://arxiv.org/html/2612.47935v1",
+      "published": "2026-12-30（UTC提交）",
+      "evidence": "16位作者、四机构署名、四位共同一作、表2 API成本与表3消融",
+      "checked_at": "2027-01-01",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S222",
+      "title": "QMimic arXiv v1 全文",
+      "url": "https://arxiv.org/html/2612.49114v1",
+      "published": "2026-12-30（UTC提交）",
+      "evidence": "三位作者、ETH与Amazon FAR署名、仿真运动跟踪",
+      "checked_at": "2027-01-01",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -15408,6 +15941,16 @@
       "new_works": 2,
       "new_sources": 5,
       "description": "历史补录Nadun Ranawaka Arachchige与Yuvan Sharma，区分博士指导、本科科研指导及GEAR研究合作；新增Xiaomi-Robotics-2与Instant-RUA（12月29–30日首次发布/提交）；已入库SuperSONIC和Lars Ankile不重复收录。 截至2026-12-31，三项上游均有当日新完成结果，各内容截断；仅选取经一手核验线索，未返回、未入库部分、12月24–25独立结果与基线前历史待回填。"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 14,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 7,
+      "description": "历史补录Carmelo Sferrazza、杨甘霖；区分博士、博士后研究合作、硕士指导及已公告尚未到岗的ETH任命；新增AnthroVLA、Reflex-RUA、QMimic（12月30日UTC提交）；跨任务重复成果合并。 截至2027-01-01，三项上游均有当日新完成结果，各12000字符截断；仅入库选取的经一手来源核验线索；未返回、未入库部分、12月24–25独立结果与基线前历史待回填。"
     }
   ]
 }
