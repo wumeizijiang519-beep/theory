@@ -53,3 +53,4 @@ GitHub：逐讲 Markdown，路径 `lectures/NNN-topic.md`，保留 LaTeX、代�
 - 2026-12-30 · [第074讲：捕获点与人形机器人动态平衡](lectures/074-capture-point-dynamics.md)
 - 2026-12-31 · [第075讲：等变 Koopman 动力学](lectures/075-equivariant-koopman.md)
 - 2027-01-01 · [第076讲：事件保持采样与示教数据的选择偏差](lectures/076-event-preserving-demonstration-export.md)
+- 2027-01-02 · [第077讲：接触条件下的相对位姿传播与不确定性融合](lectures/077-contact-conditioned-pose-fusion.md)
