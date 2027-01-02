@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "学术人物与师承关系图谱",
   "created_at": "2026-12-04",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "timezone": "Asia/Shanghai",
   "coverage": {
-    "core_profiles": 69,
-    "verified_relations": 358,
+    "core_profiles": 71,
+    "verified_relations": 377,
     "pending_items": 5,
-    "works": 93,
-    "source_references": 222,
-    "history_scope": "截至2027-01-01，三项上游均有当日新完成结果，各12000字符截断；仅入库选取的经一手来源核验线索；未返回、未入库部分、12月24–25独立结果与基线前历史待回填。"
+    "works": 96,
+    "source_references": 228,
+    "history_scope": "截至2027-01-02，三项上游均有当日新完成结果，各12000字符截断；仅入库选取的经一手来源核验线索；未返回、未入库部分、12月24–25独立结果与基线前历史待回填。"
   },
   "identity_rules": [
     "本人或机构确认姓名别名；同名异人按主页与机构区分",
@@ -73,7 +73,8 @@
       "sources": [
         "S03",
         "S04",
-        "S40"
+        "S40",
+        "S225"
       ]
     },
     {
@@ -404,7 +405,8 @@
         "S130",
         "S186",
         "S187",
-        "S205"
+        "S205",
+        "S223"
       ]
     },
     {
@@ -481,7 +483,9 @@
         "S186",
         "S187",
         "S212",
-        "S211"
+        "S211",
+        "S223",
+        "S224"
       ]
     },
     {
@@ -1507,7 +1511,8 @@
       "sources": [
         "S83",
         "S86",
-        "S87"
+        "S87",
+        "S227"
       ]
     },
     {
@@ -1553,7 +1558,8 @@
         "S85",
         "S186",
         "S187",
-        "S188"
+        "S188",
+        "S223"
       ]
     },
     {
@@ -1992,7 +1998,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "限于所引一手资料与具体关系",
       "sources": [
-        "S103"
+        "S103",
+        "S225"
       ]
     },
     {
@@ -3860,7 +3867,9 @@
         "S192",
         "S193",
         "S199",
-        "S200"
+        "S200",
+        "S224",
+        "S225"
       ]
     },
     {
@@ -4358,7 +4367,8 @@
       "profile_level": "relationship_anchor",
       "identity_scope": "限于所引一手来源及具体关系",
       "sources": [
-        "S212"
+        "S212",
+        "S225"
       ]
     },
     {
@@ -4529,6 +4539,171 @@
       "identity_scope": "限于所引一手来源及具体关系",
       "sources": [
         "S222"
+      ]
+    },
+    {
+      "id": "person:sirui-eric-chen",
+      "type": "person",
+      "name": "陈思睿 Sirui Eric Chen",
+      "aliases": [
+        "Sirui Chen",
+        "Sirui Eric Chen",
+        "Chen Sirui Eric",
+        "陈思睿"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://ericcsr.github.io/",
+      "sources": [
+        "S223",
+        "S224"
+      ]
+    },
+    {
+      "id": "person:ria-doshi",
+      "type": "person",
+      "name": "Ria Doshi",
+      "aliases": [
+        "Ria Doshi"
+      ],
+      "profile_level": "core",
+      "identity_url": "https://riadoshi.github.io/",
+      "sources": [
+        "S225"
+      ]
+    },
+    {
+      "id": "person:c-karen-liu",
+      "type": "person",
+      "name": "C. Karen Liu",
+      "aliases": [
+        "C. Karen Liu",
+        "Karen Liu"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系",
+      "sources": [
+        "S223",
+        "S224",
+        "S226"
+      ]
+    },
+    {
+      "id": "person:jia-pan",
+      "type": "person",
+      "name": "Jia Pan",
+      "aliases": [
+        "Jia Pan"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系",
+      "sources": [
+        "S224"
+      ]
+    },
+    {
+      "id": "organization:university-of-hong-kong",
+      "type": "organization",
+      "name": "The University of Hong Kong",
+      "aliases": [
+        "HKU",
+        "香港大学",
+        "The University of Hong Kong"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系",
+      "sources": [
+        "S224"
+      ]
+    },
+    {
+      "id": "organization:wayve-ai",
+      "type": "organization",
+      "name": "Wayve AI",
+      "aliases": [
+        "Wayve AI"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系",
+      "sources": [
+        "S225"
+      ]
+    },
+    {
+      "id": "person:junyu-zhang",
+      "type": "person",
+      "name": "Junyu Zhang",
+      "aliases": [
+        "Junyu Zhang"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系",
+      "sources": [
+        "S226"
+      ]
+    },
+    {
+      "id": "person:jiayuan-mao",
+      "type": "person",
+      "name": "Jiayuan Mao",
+      "aliases": [
+        "Jiayuan Mao"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系",
+      "sources": [
+        "S226"
+      ]
+    },
+    {
+      "id": "person:zengyi-wo",
+      "type": "person",
+      "name": "Zengyi Wo",
+      "aliases": [
+        "Zengyi Wo"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系",
+      "sources": [
+        "S227"
+      ]
+    },
+    {
+      "id": "person:chenyang-si",
+      "type": "person",
+      "name": "Chenyang Si",
+      "aliases": [
+        "Chenyang Si"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系",
+      "sources": [
+        "S227"
+      ]
+    },
+    {
+      "id": "person:jeong-jung-kim",
+      "type": "person",
+      "name": "Jeong-Jung Kim",
+      "aliases": [
+        "Jeong-Jung Kim"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系",
+      "sources": [
+        "S228"
+      ]
+    },
+    {
+      "id": "person:dooyeol-koh",
+      "type": "person",
+      "name": "Dooyeol Koh",
+      "aliases": [
+        "Dooyeol Koh"
+      ],
+      "profile_level": "relationship_anchor",
+      "identity_scope": "限于所引一手证据与具体关系",
+      "sources": [
+        "S228"
       ]
     }
   ],
@@ -5897,6 +6072,46 @@
       ],
       "checked_at": "2027-01-01",
       "first_seen": "2027-01-01",
+      "profile_status": "core"
+    },
+    {
+      "id": "sirui-eric-chen",
+      "name": "陈思睿 Sirui Eric Chen",
+      "aliases": [
+        "Sirui Chen",
+        "Sirui Eric Chen",
+        "Chen Sirui Eric",
+        "陈思睿"
+      ],
+      "group": "机器人学习",
+      "home": "https://ericcsr.github.io/",
+      "education": "香港大学计算机科学学士2023；Stanford计算机科学博士2023起在读，CV预计2028毕业；博士导师C. Karen Liu。本科阶段Jia Pan指导（2020–2021），Stanford本科科研实习由Karen Liu指导（2021–2022）。",
+      "academic": "接触丰富操作、人形全身控制、解析动力学与人体示范结合（路线归纳）；CHIP、SONIC、SceneBot。",
+      "industry": "Honda Research Institute 2024夏季实习；NVIDIA GEAR 2025夏秋实习；Amazon FAR 2026实习，由Karen Liu与Guanya Shi指导。",
+      "sources": [
+        "S223",
+        "S224"
+      ],
+      "checked_at": "2027-01-02",
+      "first_seen": "2027-01-02",
+      "profile_status": "core"
+    },
+    {
+      "id": "ria-doshi",
+      "name": "Ria Doshi",
+      "aliases": [
+        "Ria Doshi"
+      ],
+      "group": "机器人学习",
+      "home": "https://riadoshi.github.io/",
+      "education": "UC Berkeley本科，Sergey Levine本科阶段指导；Stanford计算机科学博士在读，导师Jeannette Bohg；学位起止年份未披露。",
+      "academic": "跨本体策略、多机器人协同与持久记忆（路线归纳）；CrossFormer、CHORUS、RoboArchitect；本人主页列2026年11月Stanford报告。",
+      "industry": "Wayve AI机器学习研究实习（起止未披露）；自动驾驶模型研究。",
+      "sources": [
+        "S225"
+      ],
+      "checked_at": "2027-01-02",
+      "first_seen": "2027-01-02",
       "profile_status": "core"
     }
   ],
@@ -11333,6 +11548,293 @@
       "last_verified": "2027-01-01",
       "subject_id": "person:thomas-bi",
       "object_id": "person:raffaello-dandrea"
+    },
+    {
+      "key": "C. Karen Liu|博士指导|陈思睿 Sirui Eric Chen|2023起博士在读",
+      "subject": "C. Karen Liu",
+      "relation": "博士指导",
+      "object": "陈思睿 Sirui Eric Chen",
+      "period": "2023起博士在读",
+      "status": "verified",
+      "sources": [
+        "S223",
+        "S224"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:c-karen-liu",
+      "object_id": "person:sirui-eric-chen"
+    },
+    {
+      "key": "Jia Pan|本科科研指导|陈思睿 Sirui Eric Chen|2020–2021香港大学本科科研",
+      "subject": "Jia Pan",
+      "relation": "本科科研指导",
+      "object": "陈思睿 Sirui Eric Chen",
+      "period": "2020–2021香港大学本科科研",
+      "status": "verified",
+      "sources": [
+        "S224"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:jia-pan",
+      "object_id": "person:sirui-eric-chen"
+    },
+    {
+      "key": "C. Karen Liu|本科科研指导|陈思睿 Sirui Eric Chen|2021秋–2022夏Stanford本科科研实习",
+      "subject": "C. Karen Liu",
+      "relation": "本科科研指导",
+      "object": "陈思睿 Sirui Eric Chen",
+      "period": "2021秋–2022夏Stanford本科科研实习",
+      "status": "verified",
+      "sources": [
+        "S224"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:c-karen-liu",
+      "object_id": "person:sirui-eric-chen"
+    },
+    {
+      "key": "陈思睿 Sirui Eric Chen|学士毕业|The University of Hong Kong|2023",
+      "subject": "陈思睿 Sirui Eric Chen",
+      "relation": "学士毕业",
+      "object": "The University of Hong Kong",
+      "period": "2023",
+      "status": "verified",
+      "sources": [
+        "S224"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:sirui-eric-chen",
+      "object_id": "organization:university-of-hong-kong"
+    },
+    {
+      "key": "陈思睿 Sirui Eric Chen|博士在读|Stanford University|2023起；2028为CV预计而非毕业",
+      "subject": "陈思睿 Sirui Eric Chen",
+      "relation": "博士在读",
+      "object": "Stanford University",
+      "period": "2023起；2028为CV预计而非毕业",
+      "status": "verified",
+      "sources": [
+        "S224"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:sirui-eric-chen",
+      "object_id": "organization:stanford-university"
+    },
+    {
+      "key": "Jeannette Bohg|博士指导|Ria Doshi|在读；起始年份未披露",
+      "subject": "Jeannette Bohg",
+      "relation": "博士指导",
+      "object": "Ria Doshi",
+      "period": "在读；起始年份未披露",
+      "status": "verified",
+      "sources": [
+        "S225"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:jeannette-bohg",
+      "object_id": "person:ria-doshi"
+    },
+    {
+      "key": "Sergey Levine|本科科研指导|Ria Doshi|UC Berkeley本科阶段；年份未披露",
+      "subject": "Sergey Levine",
+      "relation": "本科科研指导",
+      "object": "Ria Doshi",
+      "period": "UC Berkeley本科阶段；年份未披露",
+      "status": "verified",
+      "sources": [
+        "S225"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:sergey-levine",
+      "object_id": "person:ria-doshi"
+    },
+    {
+      "key": "Ria Doshi|本科毕业|UC Berkeley|年份未披露",
+      "subject": "Ria Doshi",
+      "relation": "本科毕业",
+      "object": "UC Berkeley",
+      "period": "年份未披露",
+      "status": "verified",
+      "sources": [
+        "S225"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:ria-doshi",
+      "object_id": "organization:uc-berkeley"
+    },
+    {
+      "key": "Ria Doshi|博士在读|Stanford University|起始年份未披露",
+      "subject": "Ria Doshi",
+      "relation": "博士在读",
+      "object": "Stanford University",
+      "period": "起始年份未披露",
+      "status": "verified",
+      "sources": [
+        "S225"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:ria-doshi",
+      "object_id": "organization:stanford-university"
+    },
+    {
+      "key": "陈思睿 Sirui Eric Chen|科研实习|NVIDIA GEAR|2025夏季及秋季",
+      "subject": "陈思睿 Sirui Eric Chen",
+      "relation": "科研实习",
+      "object": "NVIDIA GEAR",
+      "period": "2025夏季及秋季",
+      "status": "verified",
+      "sources": [
+        "S223",
+        "S224"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:sirui-eric-chen",
+      "object_id": "organization:nvidia-gear"
+    },
+    {
+      "key": "陈思睿 Sirui Eric Chen|科研实习|Amazon FAR|2026；具体起止未披露",
+      "subject": "陈思睿 Sirui Eric Chen",
+      "relation": "科研实习",
+      "object": "Amazon FAR",
+      "period": "2026；具体起止未披露",
+      "status": "verified",
+      "sources": [
+        "S223"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:sirui-eric-chen",
+      "object_id": "organization:amazon-far"
+    },
+    {
+      "key": "Guanya Shi|企业实习指导|陈思睿 Sirui Eric Chen|2026 Amazon FAR",
+      "subject": "Guanya Shi",
+      "relation": "企业实习指导",
+      "object": "陈思睿 Sirui Eric Chen",
+      "period": "2026 Amazon FAR",
+      "status": "verified",
+      "sources": [
+        "S223"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:guanya-shi",
+      "object_id": "person:sirui-eric-chen"
+    },
+    {
+      "key": "C. Karen Liu|企业实习指导|陈思睿 Sirui Eric Chen|2026 Amazon FAR",
+      "subject": "C. Karen Liu",
+      "relation": "企业实习指导",
+      "object": "陈思睿 Sirui Eric Chen",
+      "period": "2026 Amazon FAR",
+      "status": "verified",
+      "sources": [
+        "S223"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:c-karen-liu",
+      "object_id": "person:sirui-eric-chen"
+    },
+    {
+      "key": "Ria Doshi|机器学习科研实习|Wayve AI|历史夏季；具体年份未披露",
+      "subject": "Ria Doshi",
+      "relation": "机器学习科研实习",
+      "object": "Wayve AI",
+      "period": "历史夏季；具体年份未披露",
+      "status": "verified",
+      "sources": [
+        "S225"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:ria-doshi",
+      "object_id": "organization:wayve-ai"
+    },
+    {
+      "key": "Junyu Zhang|共同作者|Jiayuan Mao|DreamOne；arXiv:2612.51192",
+      "subject": "Junyu Zhang",
+      "relation": "共同作者",
+      "object": "Jiayuan Mao",
+      "period": "DreamOne；arXiv:2612.51192",
+      "status": "verified",
+      "sources": [
+        "S226"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:junyu-zhang",
+      "object_id": "person:jiayuan-mao"
+    },
+    {
+      "key": "Junyu Zhang|共同作者|C. Karen Liu|DreamOne；arXiv:2612.51192",
+      "subject": "Junyu Zhang",
+      "relation": "共同作者",
+      "object": "C. Karen Liu",
+      "period": "DreamOne；arXiv:2612.51192",
+      "status": "verified",
+      "sources": [
+        "S226"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:junyu-zhang",
+      "object_id": "person:c-karen-liu"
+    },
+    {
+      "key": "Zengyi Wo|共同作者|Chenyang Si|RoboITT；arXiv:2612.51119",
+      "subject": "Zengyi Wo",
+      "relation": "共同作者",
+      "object": "Chenyang Si",
+      "period": "RoboITT；arXiv:2612.51119",
+      "status": "verified",
+      "sources": [
+        "S227"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:zengyi-wo",
+      "object_id": "person:chenyang-si"
+    },
+    {
+      "key": "Zengyi Wo|共同作者|王亮 Liang Wang|RoboITT；arXiv:2612.51119",
+      "subject": "Zengyi Wo",
+      "relation": "共同作者",
+      "object": "王亮 Liang Wang",
+      "period": "RoboITT；arXiv:2612.51119",
+      "status": "verified",
+      "sources": [
+        "S227"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:zengyi-wo",
+      "object_id": "person:liang-wang-casia"
+    },
+    {
+      "key": "Jeong-Jung Kim|共同作者|Dooyeol Koh|L²WAM；arXiv:2612.50474",
+      "subject": "Jeong-Jung Kim",
+      "relation": "共同作者",
+      "object": "Dooyeol Koh",
+      "period": "L²WAM；arXiv:2612.50474",
+      "status": "verified",
+      "sources": [
+        "S228"
+      ],
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "subject_id": "person:jeong-jung-kim",
+      "object_id": "person:dooyeol-koh"
     }
   ],
   "pending": [
@@ -13663,6 +14165,70 @@
       "affiliation_scope": "ETH动态系统与控制研究所（Bi、D’Andrea）及Amazon FAR（Sferrazza）；不推断Bi学位导师。",
       "first_seen": "2027-01-01",
       "last_verified": "2027-01-01"
+    },
+    {
+      "id": "arxiv:2612.51192",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "authors_focus": [
+        "Junyu Zhang",
+        "C. Karen Liu",
+        "Jiayuan Mao"
+      ],
+      "summary": "用WAM生成未来视频并以视觉理解筛选成功轨迹，视频监督微调策略；无需新增动作标签。非传统在线RL。",
+      "protocol": "原始摘要报告未见任务仿真及Franka真机泛化提升；本次未独立核对具体数值表与训练资源，暂不写入数值。",
+      "sources": [
+        "S226"
+      ],
+      "first_published": "2026-12-31",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "宾夕法尼亚大学、Princeton、Amazon FAR、UIUC、Stanford为论文署名；不从署名推断师承。",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "arxiv:2612.51119",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers (RoboITT)",
+      "authors_focus": [
+        "Zengyi Wo",
+        "Chenyang Si",
+        "Liang Wang"
+      ],
+      "summary": "失败轨迹复位回放，在错误前主动介入与错误发生时反应式介入，掩蔽重放动作与缺陷片段，迭代监督后训练。",
+      "protocol": "50项RoboTwin 2.0任务，π₀.₅ Clean 70.68→83.28%（+12.60pp），Random 43.74→57.14%（+13.40pp）；五项真机平均14→67→84%。依赖纠偏数据和复位；非直接RL奖励优化。",
+      "sources": [
+        "S227"
+      ],
+      "first_published": "2026-12-31",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "南京大学、Action Intelligence、Imperial College London、CASIA；论文署名与合作。",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "arxiv:2612.50474",
+      "title": "L²WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+      "authors_focus": [
+        "Jeong-Jung Kim",
+        "Dooyeol Koh",
+        "Changki Sung",
+        "Chang-Hyun Kim"
+      ],
+      "summary": "0.2B轻量潜变量WAM，循环共享动作Transformer、KV缓存与上一动作块warm-start，降低反复去噪计算。",
+      "protocol": "LIBERO四套40任务、每设置2000次rollout：97.7%，π₀.₅ 96.9%，OpenVLA-OFT 97.1%，LoopedWAM 96.1%；14.3ms模型推理而非实际闭环70Hz。20Hz扰动测试恢复87%（+11pp）；不同预训练条件不等同等算力比较。",
+      "sources": [
+        "S228"
+      ],
+      "first_published": "2026-12-31",
+      "version": "v1",
+      "kind": "recent",
+      "venue": "arXiv预印本",
+      "affiliation_scope": "四位作者均署名KIMM AI Machinery部门；不推断导师。",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02"
     }
   ],
   "sources": [
@@ -15663,6 +16229,60 @@
       "evidence": "三位作者、ETH与Amazon FAR署名、仿真运动跟踪",
       "checked_at": "2027-01-01",
       "evidence_status": "verified"
+    },
+    {
+      "id": "S223",
+      "title": "陈思睿本人主页",
+      "url": "https://ericcsr.github.io/",
+      "published": "未标注；含2026年实习",
+      "evidence": "博士导师、企业实习与科研指导",
+      "checked_at": "2027-01-02",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S224",
+      "title": "陈思睿本人CV",
+      "url": "https://ericcsr.github.io/cv/",
+      "published": "未标注；含2026年成果",
+      "evidence": "HKU学士、Stanford博士在读、本科科研指导及实习",
+      "checked_at": "2027-01-02",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S225",
+      "title": "Ria Doshi本人主页",
+      "url": "https://riadoshi.github.io/",
+      "published": "未标注；含2026年11月动态",
+      "evidence": "博士及本科指导、Wayve实习、研究成果",
+      "checked_at": "2027-01-02",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S226",
+      "title": "DreamOne arXiv v1",
+      "url": "https://arxiv.org/html/2612.51192v1",
+      "published": "2026-12-31（UTC提交）",
+      "evidence": "作者、五机构署名、视频自训练与仿真和Franka实验",
+      "checked_at": "2027-01-02",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S227",
+      "title": "RoboITT arXiv v1",
+      "url": "https://arxiv.org/html/2612.51119v1",
+      "published": "2026-12-31（UTC提交）",
+      "evidence": "作者、四机构署名、失败纠偏与仿真及真机结果",
+      "checked_at": "2027-01-02",
+      "evidence_status": "verified"
+    },
+    {
+      "id": "S228",
+      "title": "L²WAM arXiv v1",
+      "url": "https://arxiv.org/html/2612.50474v1",
+      "published": "2026-12-31（UTC提交）",
+      "evidence": "四位作者、KIMM署名、LIBERO/RoboTwin与延迟",
+      "checked_at": "2027-01-02",
+      "evidence_status": "verified"
     }
   ],
   "updates": [
@@ -15951,6 +16571,16 @@
       "new_works": 3,
       "new_sources": 7,
       "description": "历史补录Carmelo Sferrazza、杨甘霖；区分博士、博士后研究合作、硕士指导及已公告尚未到岗的ETH任命；新增AnthroVLA、Reflex-RUA、QMimic（12月30日UTC提交）；跨任务重复成果合并。 截至2027-01-01，三项上游均有当日新完成结果，各12000字符截断；仅入库选取的经一手来源核验线索；未返回、未入库部分、12月24–25独立结果与基线前历史待回填。"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "daily_increment",
+      "new_core_profiles": 2,
+      "new_verified_relations": 19,
+      "new_pending_items": 0,
+      "new_works": 3,
+      "new_sources": 6,
+      "description": "历史补录陈思睿和Ria Doshi；区分博士、本科科研及企业实习指导；新增DreamOne、RoboITT、L²WAM（2026-12-31 UTC提交），跨任务重复报道合并。 截至2027-01-02，三项上游均有当日新完成结果，各12000字符截断；仅入库选取的经一手来源核验线索；未返回、未入库部分、12月24–25独立结果与基线前历史待回填。"
     }
   ]
 }

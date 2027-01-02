@@ -2,9 +2,17 @@
 
 以可核验的人物、机构和论文为线索，连接教育背景、导师与学生、研究路线、实验室归属、共同作者和创业关系。用于理解具身智能的研究传承与合作网络，并持续吸收三项既有任务中的新证据。
 
-**首版核验日期：2026年12月4日。** 已建立 **69份核心人物档案、358条已证实关系、5项待核实记录、93项研究成果索引**。其中18项为历史代表成果或补录，75项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入69份完整人物档案。
+**首版核验日期：2026年12月4日。** 已建立 **71份核心人物档案、377条已证实关系、5项待核实记录、96项研究成果索引**。其中18项为历史代表成果或补录，78项为近期成果（含企业技术报告及开源项目）；“首次入库”不等于“今天发生”。图中辅助导师、共同作者和机构节点不计入71份完整人物档案。
 
 # 最近更新
+
+**2027年1月2日 增量核验**
+
+- 历史补录陈思睿和Ria Doshi；区分博士、本科科研及企业实习指导；新增DreamOne、RoboITT、L²WAM（2026-12-31 UTC提交），跨任务重复报道合并。
+
+- 新增2份核心档案、19条已证实关系、3项成果及6份来源；原5项待核实不变。
+
+- 截至2027-01-02，三项上游均有当日新完成结果，各12000字符截断；仅入库选取的经一手来源核验线索；未返回、未入库部分、12月24–25独立结果与基线前历史待回填。
 
 **2027年1月1日 增量核验**
 
@@ -193,15 +201,15 @@
 
 | 输入任务 | 已读取的当期结果 | 入库内容 |
 | --- | --- | --- |
-| 具身智能领域人物工作经历介绍 | 2027-01-01，截断部分 | 杨甘霖教育与师承 |
-| 具身智能核心实验室每日介绍 | 2027-01-01，截断部分 | Sferrazza及QMimic、AnthroVLA、Reflex-RUA |
-| 国内外具身智能行业情报汇总 | 2027-01-01，截断部分 | 跨任务AnthroVLA、Reflex-RUA、QMimic去重 |
+| 具身智能领域人物工作经历介绍 | 2027-01-02，12000字符截断 | 陈思睿、Ria Doshi教育与指导 |
+| 具身智能核心实验室每日介绍 | 2027-01-02，12000字符截断 | DreamOne、RoboITT交叉线索 |
+| 国内外具身智能行业情报汇总 | 2027-01-02，12000字符截断 | DreamOne、RoboITT、L²WAM；跨任务去重 |
 
-**历史覆盖范围：** 截至2027-01-01，三项上游均有当日新完成结果，各12000字符截断；仅入库选取的经一手来源核验线索；未返回、未入库部分、12月24–25独立结果与基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
+**历史覆盖范围：** 截至2027-01-02，三项上游均有当日新完成结果，各12000字符截断；仅入库选取的经一手来源核验线索；未返回、未入库部分、12月24–25独立结果与基线前历史待回填。 本库从2026年12月4日建立独立去重基线，历史补录不算当日新发生。
 
 # 核心人物档案
 
-现职以各条来源所列核验日期（2026年12月4–30日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
+现职以各条来源所列核验日期（2026年12月4日–2027年1月2日）核对的本人、大学或企业页面为准；旧CV只支持历史教育和任职。起止时间未公开的职务保留核验日期，不补写猜测的离任时间。
 
 ## 机器人学习
 
@@ -241,6 +249,8 @@
 | Nadun Ranawaka Arachchige | Georgia Tech计算机科学本科及硕士；本人2024-05宣布开始博士，现为博士在读，导师Danfei Xu。 | Robot Learning and Reasoning Lab（RL2）；研究工业机器人学习的精度、吞吐量和安全（路线归纳）。 | 曾在Georgia Tech Research Institute从事应用机器人及农业自动化相关研究；2025-09宣布GEAR实习、2026-05宣布返回NVIDIA，本人现列NVIDIA GEAR研究实习生。具体每段结束日未公开。 | [S211](https://nadunranawaka1.github.io/) |
 | Yuvan Sharma | UC Berkeley计算机科学及天体物理本科；本科阶段BAIR科研由Trevor Darrell指导；现为Caltech计算与数学科学博士在读，正式博士导师未公开于所引主页。 | 从大规模人体数据学习灵巧操作，结合接触动力学与触觉（路线归纳）。 | 本人现列NVIDIA GEAR研究实习生，与Jim Fan和Yuke Zhu开展研究；不认定为正式学位指导或正式员工。具体实习起止未公开。 | [S212](https://yuvansharma.github.io/) |
 | Carmelo (Carlo) Sferrazza | ETH Zurich博士2021，导师Raffaello D’Andrea；之后UC Berkeley博士后，与Pieter Abbeel开展研究合作（不作学位导师认定）。 | 全身移动操作、触觉、高维控制与机器人学习（路线归纳）。ETH于2026-09-24公告任命，CLS于2026-12-14明确2027年夏季计划到岗。 | 本人现列Amazon FAR Member of Technical Staff，领导全身操作研究；ETH公告在2026-09称Senior Applied Scientist，不推断职级等价或变更日。 | [S216](https://sferrazza.cc/) [S217](https://ethz.ch/en/news-and-events/eth-news/news/2026/09/eight-professors-appointed.html) [S218](https://www.learning-systems.org/news/two-new-cls-faculty-members-on-the-eth-zurich-side) |
+| 陈思睿 Sirui Eric Chen | 香港大学计算机科学学士2023；Stanford计算机科学博士2023起在读，CV预计2028毕业；博士导师C. Karen Liu。本科阶段Jia Pan指导（2020–2021），Stanford本科科研实习由Karen Liu指导（2021–2022）。 | 接触丰富操作、人形全身控制、解析动力学与人体示范结合（路线归纳）；CHIP、SONIC、SceneBot。 | Honda Research Institute 2024夏季实习；NVIDIA GEAR 2025夏秋实习；Amazon FAR 2026实习，由Karen Liu与Guanya Shi指导。 | [S223](https://ericcsr.github.io/) [S224](https://ericcsr.github.io/cv/) |
+| Ria Doshi | UC Berkeley本科，Sergey Levine本科阶段指导；Stanford计算机科学博士在读，导师Jeannette Bohg；学位起止年份未披露。 | 跨本体策略、多机器人协同与持久记忆（路线归纳）；CrossFormer、CHORUS、RoboArchitect；本人主页列2026年11月Stanford报告。 | Wayve AI机器学习研究实习（起止未披露）；自动驾驶模型研究。 | [S225](https://riadoshi.github.io/) |
 
 ## 视觉与操作
 
@@ -792,6 +802,21 @@ graph TD
 
 注：虚线表示已公告、尚未到岗的任命；共著与科研合作不推断师承。
 
+## Stanford—Berkeley—GEAR与FAR：控制和跨本体学习
+
+```mermaid
+graph TD
+  K[C. Karen Liu] -->|博士指导| C[陈思睿]
+  P[Jia Pan] -->|本科科研指导| C
+  C -->|2025科研实习| G[NVIDIA GEAR]
+  C -->|2026科研实习| F[Amazon FAR]
+  B[Jeannette Bohg] -->|博士指导| R[Ria Doshi]
+  L[Sergey Levine] -->|本科科研指导| R
+  R -->|历史实习| W[Wayve AI]
+```
+
+两条独立训练路径，企业实习不是正式任职。证据：[S223](https://ericcsr.github.io/) [S224](https://ericcsr.github.io/cv/) [S225](https://riadoshi.github.io/)。
+
 # 学术路线与跨团队合作
 
 这里的“路线”是按研究主题归纳的导航标签，不代表排他的正式派系；同一人物可以横跨多条路线。共同作者关系只说明具体论文合作，不能单独证明导师、雇佣或长期固定团队关系。
@@ -834,6 +859,7 @@ graph TD
 | 接触力感知与灵巧操作（分析） | UMD Perception and Robotics Group—Amazon FAR：Botao He | 以力觉与接触表征连接人类示范、世界模型及机器人操作；企业实习不等于学位师承。 |
 | 工业机器人学习与触觉灵巧操作（分析） | Georgia Tech RL2—NVIDIA GEAR；UC Berkeley—Caltech—GEAR | Nadun偏向工业应用与吞吐、安全，Yuvan偏向人体数据、接触与触觉；共享实习机构不等于两人合作或师承。 |
 | 人形全身控制及多模态具身模型（分析） | ETH—Berkeley—Amazon FAR；中科大—多模态模型 | 前者连接触觉、动态系统控制与无模型RL；后者连接视觉表示、VLM及具身推理；研究路线非事实边。 |
+| 接触丰富控制与跨本体策略（分析） | 陈思睿；Ria Doshi | 前者连接解析控制、人形运动与企业实习；后者连接跨本体和协同策略；仅研究主题归纳。 |
 
 # 研究成果索引
 
@@ -916,6 +942,9 @@ graph TD
 | AnthroVLA: Towards Human-Like Whole-Body Intelligence；2026-12-30；预印本 | Xuchuan Chen、Zekun Qi、Yintianrun Zhang、Ruixi Yu、Dairu Liu、Luyang Niu、Yuxuan Wan、Weiheng Liu、Zekai Li、Chenghuai Lin、Yingsheng Zhang、Zhuo Cao、He Wang、Li Yi。清华、北大、Galbot；按论文署名，不推断师承。 | 手腕脚踝位姿预测与全身跟踪解耦，A-RTC保留动作块预测时坐标系。 Unitree G1四项任务每项20次真机试验：GR00T N1.7 72.5%、无第一视角预训练47.5%、本法82.5%；同微调设置；四任务串联10%/0%/40%。相同checkpoint闭环仿真普通异步切换P95 116mm→10.6mm。作者自报。 | [S220](https://arxiv.org/html/2612.49157v1) |
 | Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies；2026-12-30；预印本 | Weifeng Lin、Xuecheng Wu、Ruiqi Yan、Chaojun Ni、Haotian Hou、Ganlong Zhao、Yuning Zhang、Yufei Liu、Hao Li、Huangxuan Lin、Xuanyao Tian、Yitao Huang、Siyuan Huang、Jianbo Liu、Xiaogang Wang、Hongsheng Li。CUHK MMLab、上海交大、北大、ACE Inc.；前四位共同一作。 | ReflexWAM处理常规操作，慢速VLM处理失败与精密步骤；Advisor和Judge降低调用开销。 RoboDojo五维仿真：Turbo 80.1%，移除慢策略29.8%；Flash 71.5%。相同S2下每回合估算API成本RoboProbe $26.10、HexaShell $5.02、Turbo $3.42、Flash $1.52。调用S2时仿真暂停，不等于真机全成本。 | [S221](https://arxiv.org/html/2612.47935v1) |
 | QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning；2026-12-30；预印本 | Thomas Bi、Carmelo Sferrazza、Raffaello D’Andrea。ETH动态系统与控制研究所（Bi、D’Andrea）及Amazon FAR（Sferrazza）；不推断Bi学位导师。 | 扩大HE-FastSAC并简化动作采样，在物理仿真中进行无模型off-policy RL。 BONES-SEED 129514参考动作、仿真Unitree G1，单RTX 5090训练10分钟达到零失败自测；MimicNow报告15分钟，XMimic约1分钟但硬件及协议不同，非等算力排名；无真机迁移结论。 | [S222](https://arxiv.org/html/2612.49114v1) |
+| DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models；2026-12-31（UTC）；预印本 | Junyu Zhang、C. Karen Liu、Jiayuan Mao；宾夕法尼亚大学、Princeton、Amazon FAR、UIUC、Stanford为论文署名；不从署名推断师承。 | 用WAM生成未来视频并以视觉理解筛选成功轨迹，视频监督微调策略；无需新增动作标签。非传统在线RL。 原始摘要报告未见任务仿真及Franka真机泛化提升；本次未独立核对具体数值表与训练资源，暂不写入数值。 | [S226](https://arxiv.org/html/2612.51192v1) |
+| It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers (RoboITT)；2026-12-31（UTC）；预印本 | Zengyi Wo、Chenyang Si、Liang Wang；南京大学、Action Intelligence、Imperial College London、CASIA；论文署名与合作。 | 失败轨迹复位回放，在错误前主动介入与错误发生时反应式介入，掩蔽重放动作与缺陷片段，迭代监督后训练。 50项RoboTwin 2.0任务，π₀.₅ Clean 70.68→83.28%（+12.60pp），Random 43.74→57.14%（+13.40pp）；五项真机平均14→67→84%。依赖纠偏数据和复位；非直接RL奖励优化。 | [S227](https://arxiv.org/html/2612.51119v1) |
+| L²WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation；2026-12-31（UTC）；预印本 | Jeong-Jung Kim、Dooyeol Koh、Changki Sung、Chang-Hyun Kim；四位作者均署名KIMM AI Machinery部门；不推断导师。 | 0.2B轻量潜变量WAM，循环共享动作Transformer、KV缓存与上一动作块warm-start，降低反复去噪计算。 LIBERO四套40任务、每设置2000次rollout：97.7%，π₀.₅ 96.9%，OpenVLA-OFT 97.1%，LoopedWAM 96.1%；14.3ms模型推理而非实际闭环70Hz。20Hz扰动测试恢复87%（+11pp）；不同预训练条件不等同等算力比较。 | [S228](https://arxiv.org/html/2612.50474v1) |
 
 **机构消歧：** SageVLA-D0 署名中的“Physical Intelligence Team”属于上海人工智能实验室，与美国 Physical Intelligence 公司分别建档。项目负责人或共同作者身份不自动等于该机构的正式雇员。[S35](https://arxiv.org/html/2612.02556v1)
 
@@ -944,7 +973,7 @@ graph TD
 
 # 关系证据明细
 
-以下358条为截至2027年1月1日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
+以下377条为截至2027年1月2日的累计已证实记录。师承、博士后、本科研究指导、项目贡献、企业职务和论文共著分别保留；同一对人物可以拥有不同关系。
 
 ## 教育与指导
 
@@ -1114,6 +1143,15 @@ graph TD
 | 周文刚 Wengang Zhou | 博士指导 | 杨甘霖 Ganlin Yang | 2024-09起 | [S219](https://ganlin-yang.github.io/) |
 | 杨甘霖 Ganlin Yang | 硕士阶段 | 中国科学技术大学 | 2022-09至2024-06 | [S219](https://ganlin-yang.github.io/) |
 | 杨甘霖 Ganlin Yang | 博士在读 | 中国科学技术大学 | 2024-09起 | [S219](https://ganlin-yang.github.io/) |
+| C. Karen Liu | 博士指导 | 陈思睿 Sirui Eric Chen | 2023起博士在读 | [S223](https://ericcsr.github.io/) [S224](https://ericcsr.github.io/cv/) |
+| Jia Pan | 本科科研指导 | 陈思睿 Sirui Eric Chen | 2020–2021香港大学本科科研 | [S224](https://ericcsr.github.io/cv/) |
+| C. Karen Liu | 本科科研指导 | 陈思睿 Sirui Eric Chen | 2021秋–2022夏Stanford本科科研实习 | [S224](https://ericcsr.github.io/cv/) |
+| 陈思睿 Sirui Eric Chen | 学士毕业 | The University of Hong Kong | 2023 | [S224](https://ericcsr.github.io/cv/) |
+| 陈思睿 Sirui Eric Chen | 博士在读 | Stanford University | 2023起；2028为CV预计而非毕业 | [S224](https://ericcsr.github.io/cv/) |
+| Jeannette Bohg | 博士指导 | Ria Doshi | 在读；起始年份未披露 | [S225](https://riadoshi.github.io/) |
+| Sergey Levine | 本科科研指导 | Ria Doshi | UC Berkeley本科阶段；年份未披露 | [S225](https://riadoshi.github.io/) |
+| Ria Doshi | 本科毕业 | UC Berkeley | 年份未披露 | [S225](https://riadoshi.github.io/) |
+| Ria Doshi | 博士在读 | Stanford University | 起始年份未披露 | [S225](https://riadoshi.github.io/) |
 
 ## 学术机构、企业任职与创业
 
@@ -1225,6 +1263,11 @@ graph TD
 | Carmelo (Carlo) Sferrazza | 历史博士后 | UC Berkeley | 博士毕业后、Amazon任职前，具体起止未公开 | [S216](https://sferrazza.cc/) |
 | Carmelo (Carlo) Sferrazza | 研究任职及全身操作研究负责人 | Amazon FAR | 本人现列；2026-09-24 ETH公告确认当时为Senior Applied Scientist | [S216](https://sferrazza.cc/) [S217](https://ethz.ch/en/news-and-events/eth-news/news/2026/09/eight-professors-appointed.html) |
 | Carmelo (Carlo) Sferrazza | 已公告任命（尚未到岗） | ETH Zurich | 2026-09-23至24任命；2027夏季计划到岗 | [S217](https://ethz.ch/en/news-and-events/eth-news/news/2026/09/eight-professors-appointed.html) [S218](https://www.learning-systems.org/news/two-new-cls-faculty-members-on-the-eth-zurich-side) |
+| 陈思睿 Sirui Eric Chen | 科研实习 | NVIDIA GEAR | 2025夏季及秋季 | [S223](https://ericcsr.github.io/) [S224](https://ericcsr.github.io/cv/) |
+| 陈思睿 Sirui Eric Chen | 科研实习 | Amazon FAR | 2026；具体起止未披露 | [S223](https://ericcsr.github.io/) |
+| Guanya Shi | 企业实习指导 | 陈思睿 Sirui Eric Chen | 2026 Amazon FAR | [S223](https://ericcsr.github.io/) |
+| C. Karen Liu | 企业实习指导 | 陈思睿 Sirui Eric Chen | 2026 Amazon FAR | [S223](https://ericcsr.github.io/) |
+| Ria Doshi | 机器学习科研实习 | Wayve AI | 历史夏季；具体年份未披露 | [S225](https://riadoshi.github.io/) |
 
 ## 论文合作与项目角色
 
@@ -1319,6 +1362,11 @@ graph TD
 | Carmelo (Carlo) Sferrazza | 共同作者 | Raffaello D’Andrea | QMimic；arXiv:2612.49114 | [S222](https://arxiv.org/html/2612.49114v1) |
 | Thomas Bi | 共同作者 | Carmelo (Carlo) Sferrazza | QMimic；arXiv:2612.49114 | [S222](https://arxiv.org/html/2612.49114v1) |
 | Thomas Bi | 共同作者 | Raffaello D’Andrea | QMimic；arXiv:2612.49114 | [S222](https://arxiv.org/html/2612.49114v1) |
+| Junyu Zhang | 共同作者 | Jiayuan Mao | DreamOne；arXiv:2612.51192 | [S226](https://arxiv.org/html/2612.51192v1) |
+| Junyu Zhang | 共同作者 | C. Karen Liu | DreamOne；arXiv:2612.51192 | [S226](https://arxiv.org/html/2612.51192v1) |
+| Zengyi Wo | 共同作者 | Chenyang Si | RoboITT；arXiv:2612.51119 | [S227](https://arxiv.org/html/2612.51119v1) |
+| Zengyi Wo | 共同作者 | 王亮 Liang Wang | RoboITT；arXiv:2612.51119 | [S227](https://arxiv.org/html/2612.51119v1) |
+| Jeong-Jung Kim | 共同作者 | Dooyeol Koh | L²WAM；arXiv:2612.50474 | [S228](https://arxiv.org/html/2612.50474v1) |
 
 # 待核实关系与字段
 
@@ -1349,7 +1397,7 @@ graph TD
 
 # 来源索引
 
-S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。 S120–S129核验日期为2026年12月15日。 S149–S155核验日期为2026年12月19日。 S156–S160核验于2026-12-20；S160补证既有Max博士指导。 S161–S168核验于2026-12-21。 S174–S179核验于2026-12-23。 S180–S185核验于2026-12-26。 S186–S191核验于2026-12-27；S192–S198核验于2026-12-28。 S199–S204核验于2026-12-29。 S205–S210核验于2026-12-30。 S211–S215核验于2026-12-31。 S216–S222核验于2027-01-01。
+S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–S65核验于2026-12-06。来源时间不等于核验日期。旧CV不支持现任判断。 S66–S70核验于2026-12-07。 S71–S76核验于2026-12-08。 S77–S82核验日期为2026年12月9日。 S83–S90核验日期为2026年12月10日。 S91–S96核验日期为2026年12月11日。 S97–S102核验日期为2026年12月12日。 S103–S110核验日期为2026年12月13日。 S111–S119核验日期为2026年12月14日。 S120–S129核验日期为2026年12月15日。 S149–S155核验日期为2026年12月19日。 S156–S160核验于2026-12-20；S160补证既有Max博士指导。 S161–S168核验于2026-12-21。 S174–S179核验于2026-12-23。 S180–S185核验于2026-12-26。 S186–S191核验于2026-12-27；S192–S198核验于2026-12-28。 S199–S204核验于2026-12-29。 S205–S210核验于2026-12-30。 S211–S215核验于2026-12-31。 S216–S222核验于2027-01-01。 S223–S228核验于2027-01-02。
 
 | 编号与原始材料 | 来源时间 | 支持范围 |
 | --- | --- | --- |
@@ -1575,3 +1623,9 @@ S01–S48首核于2026-12-04；S49–S57核验于2026-12-05；S41复核及S58–
 | [S220 AnthroVLA arXiv v1 全文](https://arxiv.org/html/2612.49157v1) | 2026-12-30（UTC提交） | 14位作者、清华北大Galbot署名、表1真机任务、表2动作块衔接；核验2027-01-01 |
 | [S221 Reflex-RUA arXiv v1 全文](https://arxiv.org/html/2612.47935v1) | 2026-12-30（UTC提交） | 16位作者、四机构署名、四位共同一作、表2 API成本与表3消融；核验2027-01-01 |
 | [S222 QMimic arXiv v1 全文](https://arxiv.org/html/2612.49114v1) | 2026-12-30（UTC提交） | 三位作者、ETH与Amazon FAR署名、仿真运动跟踪；核验2027-01-01 |
+| [S223 陈思睿本人主页](https://ericcsr.github.io/) | 未标注；含2026年实习 | 博士导师、企业实习与科研指导；核验2027-01-02 |
+| [S224 陈思睿本人CV](https://ericcsr.github.io/cv/) | 未标注；含2026年成果 | HKU学士、Stanford博士在读、本科科研指导及实习；核验2027-01-02 |
+| [S225 Ria Doshi本人主页](https://riadoshi.github.io/) | 未标注；含2026年11月动态 | 博士及本科指导、Wayve实习、研究成果；核验2027-01-02 |
+| [S226 DreamOne arXiv v1](https://arxiv.org/html/2612.51192v1) | 2026-12-31（UTC提交） | 作者、五机构署名、视频自训练与仿真和Franka实验；核验2027-01-02 |
+| [S227 RoboITT arXiv v1](https://arxiv.org/html/2612.51119v1) | 2026-12-31（UTC提交） | 作者、四机构署名、失败纠偏与仿真及真机结果；核验2027-01-02 |
+| [S228 L²WAM arXiv v1](https://arxiv.org/html/2612.50474v1) | 2026-12-31（UTC提交） | 四位作者、KIMM署名、LIBERO/RoboTwin与延迟；核验2027-01-02 |
